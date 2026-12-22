@@ -1,0 +1,95 @@
+---
+title: "Protótipo multimídia"
+description: "Crie um protótipo clicável com suas próprias imagens em uma tarefa de protótipo multimídia e teste-o com participantes."
+---
+
+Uma **Media prototype task** permite testar designs que ainda não foram desenvolvidos. Você envia suas telas como imagens, conecta-as em um fluxo no canvas, e os participantes navegam por ele como em uma interface real.
+
+## Quando usar
+
+Recorra a um protótipo multimídia quando for testar:
+
+- Telas estáticas exportadas do Figma, do Sketch ou de qualquer ferramenta de design.
+- Um conjunto de imagens que representa um fluxo ainda não desenvolvido.
+- Iterações iniciais de design, antes de ter um protótipo funcional.
+
+Um protótipo multimídia aceita somente imagens. Para testar um protótipo do Figma pelo link, use uma [tarefa de protótipo do Figma](/pt-br/source).
+
+## Crie o protótipo
+
+<Steps>
+  <Step title="Abra o canvas">
+    No bloco, clique em **Add prototype**.
+  </Step>
+  <Step title="Selecione um modo">
+    Em **Select mode**, escolha **Interactive** ou **Sequential** e clique em **Continue**. Consulte [Modos](#modos).
+  </Step>
+  <Step title="Importe seus designs">
+    Clique em **Import designs** e escolha suas imagens. Adicione mais depois com **Import Files** na barra lateral **Frames**. Um protótipo comporta até 35 frames.
+  </Step>
+  <Step title="Configure o fluxo">
+    Em um fluxo interativo, escolha o frame inicial, depois o frame final, e conecte os frames com áreas de interação. Em um fluxo sequencial, arraste os frames na barra lateral **Frames** para a ordem em que os participantes devem vê-los.
+  </Step>
+  <Step title="Visualize a prévia e salve">
+    Abra a aba **Preview** para percorrer um fluxo interativo clicando, como um participante faria. Depois, clique em **Save**.
+  </Step>
+</Steps>
+
+A execução termina quando os participantes chegam ao frame final, por isso uma tarefa de protótipo multimídia não tem condição de parada. Você ainda escreve uma [tarefa](/pt-br/mission) e um [cenário](/pt-br/test-scenario), como em qualquer bloco de tarefa.
+
+## Modos
+
+| Modo | Como funciona | Escolha quando |
+|---|---|---|
+| **Interactive** (recomendado) | Um protótipo interativo com áreas clicáveis e caminhos diferentes. | Você quer um fluxo realista, com ramificações. |
+| **Sequential** | Uma sequência linear de frames que os participantes veem em ordem. | Você quer um percurso simples e rápido. |
+
+## Fluxos interativos
+
+Um fluxo interativo precisa de pelo menos 2 frames. Depois que você os importa, a Uxia pede que você escolha o frame inicial e, em seguida, o frame final, que ficam marcados como **Start** e **End**.
+
+Para conectar frames, clique no ícone de alvo na barra de ferramentas (**Create interaction areas**), desenhe uma área em um frame e conecte-a ao frame para o qual ela leva. Depois, escolha a ação que a aciona.
+
+Uma lista de pendências no canvas mostra o que falta: um início e um fim, pelo menos uma conexão de saída em cada frame e um caminho de cada frame até o fim. A aba **Preview** fica disponível assim que um frame inicial é definido.
+
+## Ações
+
+| Ação | Use para |
+|---|---|
+| **Click** | Botões, links ou qualquer elemento que leve a outro frame ao ser clicado. |
+| **Input** | Campos de texto ou barras de busca. Simula a digitação antes de passar para o próximo frame. |
+| **Scroll / Swipe** | Páginas longas, carrosséis ou conteúdo deslizável. Defina a direção: para cima, para baixo, para a esquerda, para a direita ou qualquer uma. |
+| **Wait** | Frames que mudam automaticamente após um intervalo. Defina o tempo de espera em milissegundos. |
+| **Drag** | Controles deslizantes ou objetos que o usuário precisa arrastar de um ponto a outro. |
+| **Hover** | Elementos que revelam informações extras ou mudam quando o cursor passa sobre eles. |
+
+## Controles do canvas
+
+- **Click mode.** Quando ativado, arraste os frames para reposicioná-los. Quando desativado, arraste para se mover pelo canvas.
+- **Create interaction areas.** Desenhe regiões interativas em um frame e conecte-as à próxima etapa. Somente no modo interativo.
+- **Zoom.** Use o menu de zoom na barra de ferramentas (aumentar, diminuir, 50%, 100%, 200%), faça o gesto de pinça no trackpad ou role enquanto mantém pressionada a tecla Ctrl ou Cmd.
+- **Fit all images in view.** Ajuste a visualização para mostrar todos os frames no canvas.
+- **Pan.** Role com o trackpad ou a roda do mouse, arraste o canvas quando o click mode estiver desativado ou mantenha pressionada a **Spacebar** e arraste.
+
+Na barra lateral **Frames**, você também pode renomear e remover frames, além de ir direto para um deles.
+
+## Perguntas frequentes
+
+<AccordionGroup>
+  <Accordion title="Como crio uma rolagem de tela cheia?">
+    Crie uma área de interação que cubra o frame inteiro, atribua a ela a ação **Scroll / Swipe** e conecte-a ao próximo frame, que mostra a tela já rolada.
+  </Accordion>
+  <Accordion title="Como simulo a digitação de texto?">
+    Crie uma interação **Input** sobre o campo vazio e conecte-a a um frame em que o campo apareça preenchido. Em formulários com vários campos, você pode preencher todos em uma única etapa ou criar frames separados para uma experiência mais realista.
+  </Accordion>
+  <Accordion title="A ordem dos frames importa?">
+    Em um fluxo sequencial, sim: os participantes veem os frames na ordem da barra lateral **Frames**. Em um fluxo interativo, não: o caminho é definido pelas áreas de interação e suas conexões, não pelos números dos frames.
+  </Accordion>
+  <Accordion title="Os participantes veem os efeitos de transição?">
+    Não. As animações de transição em **Preview** servem apenas para criar e revisar o protótipo. Os participantes vivenciam somente as interações e os frames resultantes.
+  </Accordion>
+</AccordionGroup>
+
+<Card title="Próximo: Tarefa" icon="arrow-right" href="/pt-br/mission">
+  Diga aos participantes o que eles devem tentar realizar.
+</Card>

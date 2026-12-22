@@ -1,0 +1,92 @@
+---
+title: "Resultados de participantes humanos"
+description: "Analise as sessões de participantes humanos na fase Analyze: métricas de sucesso, gravações, transcrições, notas e respostas da pesquisa."
+---
+
+Quando pessoas fazem seu teste por meio de um [link de teste](/pt-br/test-links) ou de um [painel humano](/pt-br/human-panel), as sessões delas aparecem na fase [Analyze](/pt-br/analyze-results). Cada sessão inclui uma gravação de tela, a voz do participante, uma transcrição automática e as respostas, para que você veja o comportamento real ao lado do que seus participantes de IA fizeram.
+
+## Mude para os resultados humanos
+
+Na parte superior da fase Analyze, abra o menu de tipo de participante e escolha **Human participants**. Escolha **AI participants** para voltar. As duas visualizações são separadas: não há uma visualização combinada, então alterne entre elas para comparar.
+
+No modo de participantes humanos, o filtro ao lado do menu lista seus links de teste com o número de participantes de cada um. Selecione os links que quiser e clique em **Filter**. A seleção se aplica a todos os blocos.
+
+Se você ainda não criou um link, o bloco mostra **No links created yet** com um botão **Create link**.
+
+Os blocos de verificação de acessibilidade não têm resultados humanos, porque não envolvem participantes.
+
+## Blocos de tarefa
+
+A aba **Sessions** começa com uma linha de métricas:
+
+| Métrica | O que mostra |
+|---|---|
+| **Total Testers** | Participantes incluídos nas métricas. Gravações com falha são excluídas. |
+| **Success Rate** | Proporção de sessões que concluíram o fluxo. |
+| **Drop-off** | Proporção de sessões que abandonaram o fluxo. |
+| **Misclick Rate** | Proporção de cliques fora das áreas interativas válidas. Não é exibida para sites em produção. |
+| **Avg. Duration** | Tempo médio das sessões bem-sucedidas. |
+
+Abaixo, uma tabela lista cada sessão com **Clips**, **Participant**, **Status**, **Task duration**, **Responded At** e **Actions**.
+
+| Status | Significado |
+|---|---|
+| **Completed** | O participante terminou o fluxo e respondeu a todas as perguntas. |
+| **Abandoned** | O participante saiu do fluxo antes de terminá-lo. |
+| **Missing questions** | O participante terminou, mas deixou algumas perguntas sem resposta. |
+| **Processing** | A gravação ou a transcrição ainda está sendo preparada. |
+| **Recording failed** | Não foi possível capturar a sessão. |
+| **Transcript failed** | A gravação existe, mas não foi possível gerar a transcrição. |
+| **In progress** | O participante ainda está fazendo o teste. |
+
+Em **Actions**, **Download clip** salva a gravação de **Screen view** ou **Camera view**, e **Delete recording** remove permanentemente a sessão e os dados dela.
+
+Clique em uma sessão para abrir o player. A aba **Transcripts** acompanha o vídeo; clique em uma linha para ir até aquele momento. Selecione um trecho de texto para destacá-lo e clique em **Add note** para salvá-lo. Suas notas aparecem na aba **Notes**.
+
+Para tarefas com protótipo multimídia, a aba **Frames** mostra cada tela com os cliques dos participantes em um mapa de calor, além da taxa de cliques errados e do tempo médio naquela tela.
+
+## Blocos de pesquisa
+
+Os resultados da pesquisa têm duas abas, assim como para os participantes de IA. **Responses** agrupa as respostas por pergunta, e **Participants** mostra as respostas de cada pessoa. Ao lado de cada resposta, **Play recording** abre a sessão no momento em que o participante respondeu. Consulte [Resultados da pesquisa](/pt-br/survey-results).
+
+## Blocos de card sorting
+
+Os card sortings feitos por participantes humanos usam as mesmas visualizações de resultados que os dos participantes de IA. Consulte [Resultados do card sorting](/pt-br/card-sorting-results).
+
+## Limites por plano
+
+| Plano | Sessões humanas nos resultados |
+|---|---|
+| Free | Não disponível |
+| Starter | Não incluídas |
+| Pro | As primeiras 10 sessões por teste |
+| Custom | Ilimitadas |
+
+No Pro, as sessões depois das 10 primeiras aparecem desfocadas com **Upgrade to unlock**.
+
+## Por que combinar participantes de IA e humanos
+
+<Tip>
+  Os participantes de IA entregam resultados em minutos e permitem fazer quantas rodadas você precisar. Os participantes humanos acrescentam profundidade emocional, contexto vivido e o comportamento imprevisível que só pessoas reais trazem. Use participantes de IA para iterar rápido e delimitar os problemas. Depois, use sessões humanas para confirmar as descobertas, revelar casos extremos e conquistar a confiança dos stakeholders.
+</Tip>
+
+## Perguntas frequentes
+
+<AccordionGroup>
+  <Accordion title="Preciso usar participantes de IA primeiro?">
+    Não. Você pode recrutar participantes humanos em qualquer teste na fase [Recruit](/pt-br/recruit-participants), com ou sem participantes de IA.
+  </Accordion>
+  <Accordion title="Os participantes podem usar qualquer dispositivo?">
+    Os participantes precisam de um navegador de desktop compatível com gravação de tela. A captura da tela e do microfone acontece no navegador, sem downloads. A câmera do rosto só é obrigatória quando o link de teste a solicita.
+  </Accordion>
+  <Accordion title="Como as transcrições são geradas?">
+    Automaticamente, a partir do áudio de cada sessão. A sessão mostra **Processing** até que a gravação e a transcrição estejam prontas.
+  </Accordion>
+  <Accordion title="Quantos participantes humanos devo incluir?">
+    Depende dos seus objetivos. Para testes de usabilidade, de cinco a oito participantes costumam revelar os problemas mais acionáveis. Para comparar segmentos, recrute mais e use um link de teste por segmento para poder filtrar por ele.
+  </Accordion>
+</AccordionGroup>
+
+<Card title="Próximo: Ask AI" icon="arrow-right" href="/pt-br/ask-ai">
+  Faça perguntas sobre seus resultados em linguagem natural.
+</Card>

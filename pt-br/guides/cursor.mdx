@@ -1,0 +1,77 @@
+---
+title: "Conecte a Uxia ao Cursor via MCP"
+sidebarTitle: "Cursor"
+description: "Conecte a Uxia ao Cursor via MCP para criar testes e levar resultados, transcrições e insights de UX para o Cursor Chat."
+---
+
+import { RegionalUrl } from "/snippets/regional-url.jsx";
+
+O servidor MCP da Uxia conecta seu espaço de trabalho ao Cursor para que você leve resultados de testes, transcrições e insights de UX para suas conversas de programação e design.
+
+## Antes de começar
+
+Você precisa de:
+
+- Uma conta da Uxia. Os créditos e os [limites do plano](/pt-br/account/plans-and-credits) do seu espaço de trabalho se aplicam a tudo o que o Cursor criar ou lançar.
+- A versão mais recente do Cursor.
+- Acesso ao espaço de trabalho da Uxia cujos dados você quer usar.
+
+<Steps>
+  <Step title="Abra a configuração de MCP do Cursor">
+    No Cursor, abra **Customize** e adicione um servidor MCP personalizado ou abra `~/.cursor/mcp.json` diretamente.
+  </Step>
+  <Step title="Adicione a configuração do servidor da Uxia">
+    Cole a seguinte configuração JSON:
+
+    <RegionalUrl block value={"{\n  \"mcpServers\": {\n    \"Uxia\": {\n      \"type\": \"http\",\n      \"url\": \"https://platform.uxia.app/api/mcp-v2/mcp\",\n      \"headers\": {}\n    }\n  }\n}"} />
+
+    <Visibility for="agents">
+    Use the endpoint for the account region: US uses `https://platform.uxia.app`; EU uses `https://eu.uxia.app`.
+    ```json
+    {
+      "mcpServers": {
+        "Uxia": {
+          "type": "http",
+          "url": "https://platform.uxia.app/api/mcp-v2/mcp",
+          "headers": {}
+        }
+      }
+    }
+    ```
+    </Visibility>
+
+    Se você já tiver servidores MCP configurados, adicione a entrada `Uxia` dentro do objeto `mcpServers` existente.
+  </Step>
+  <Step title="Autentique a Uxia">
+    Abra **Customize** no Cursor, encontre **Uxia** e use o botão de alternância para habilitá-la. Quando o Cursor chamar o servidor pela primeira vez, uma janela do navegador será aberta. Entre na Uxia e clique em **Authorize**.
+  </Step>
+  <Step title="Comece a fazer perguntas">
+    Abra o Cursor Chat e faça perguntas relacionadas à Uxia, como:
+
+    - _"Liste meus cinco testes mais recentes da Uxia."_
+    - _"Resuma os insights do teste do fluxo de checkout."_
+    - _"Quais são os maiores problemas de usabilidade no último teste do site?"_
+  </Step>
+</Steps>
+
+<Note>
+  As conexões da Uxia usam as mesmas permissões da sua conta da Uxia. Para desconectar, desabilite ou remova o servidor da Uxia no Cursor.
+</Note>
+
+## O que você pode fazer com a Uxia no Cursor
+
+Depois de conectar, o Cursor pode usar seus dados da Uxia como contexto enquanto você trabalha:
+
+- Criar um teste para o fluxo que você acabou de desenvolver e lançá-lo depois que você aprovar o custo em créditos.
+- Revisar transcrições de testes e descobertas da pesquisa com usuários.
+- Resumir insights e pontuações de benchmarks.
+- Transformar problemas de usabilidade em tarefas de implementação.
+- Comparar o feedback de vários testes para identificar padrões recorrentes.
+
+## Solução de problemas
+
+Se a Uxia não aparecer como conectada no Cursor, confirme que a URL é exatamente <RegionalUrl value="https://platform.uxia.app/api/mcp-v2/mcp" />, salve a configuração do servidor MCP e reinicie o Cursor. Se a autenticação não abrir automaticamente, desabilite e habilite de novo o servidor da Uxia em **Customize**.
+
+<Card title="Primeiros passos com o MCP" icon="plug" href="/pt-br/integrations/mcp">
+  Saiba mais sobre o acesso ao MCP da Uxia, os clientes compatíveis e a configuração geral.
+</Card>

@@ -1,0 +1,90 @@
+---
+title: "Criar seu teste"
+description: "Crie um teste não moderado, adicione blocos de tarefa, pesquisa, card sorting e acessibilidade e deixe tudo pronto para recrutar participantes."
+---
+
+Um teste é uma sequência de **blocos**. Os participantes passam pelos blocos em ordem: por exemplo, uma tarefa no seu fluxo de cadastro e, depois, uma pesquisa sobre a experiência. Você cria o teste na fase **Build** e depois avança para **Recruit**.
+
+## Criar um teste
+
+<Steps>
+  <Step title="Abra a caixa de diálogo de criação">
+    Clique em **Create test** na barra lateral, na página Home, na página **Tests** ou dentro de um projeto.
+  </Step>
+  <Step title="Escolha Unmoderated test">
+    Selecione **Unmoderated test**: os participantes fazem o teste por conta própria, e você recebe insights, caminhos e cliques. (Para entrevistas ao vivo conduzidas por um moderador de IA, consulte [Testes moderados por IA](/pt-br/ai-moderated-tests).)
+  </Step>
+  <Step title="Dê um nome e escolha um projeto">
+    Digite um **Title** (até 72 caracteres) e escolha um **Project** ou **No project**. Você também pode criar um novo projeto aqui. Clique em **Create test** para abrir o editor.
+  </Step>
+</Steps>
+
+## Adicionar blocos
+
+Em um teste vazio, o seletor **Add a block** abre automaticamente. Depois, use **Add new block** no fim do canvas ou **Add new block here** entre dois blocos para inserir um bloco em uma posição específica.
+
+| Seção | Bloco | Use para |
+|---|---|---|
+| **Task** | **Live website task** | Testar um site em produção, uma plataforma ou um protótipo em código por URL |
+| | **Figma prototype task** | Testar um protótipo do Figma pelo link de compartilhamento |
+| | **Media prototype task** | Montar e testar um protótipo com suas próprias imagens |
+| **Research** | **Survey** | Fazer perguntas de diferentes tipos |
+| | **Card sorting** | Ver como os participantes agrupam e nomeiam seu conteúdo |
+| **Audits** | **Accessibility check** | Verificar suas telas segundo a WCAG 2.2 AA ou AAA |
+
+Cada bloco tem sua própria página: [Bloco de tarefa](/pt-br/task-block), [Bloco de pesquisa](/pt-br/survey-block), [Bloco de card sorting](/pt-br/card-sorting) e [Bloco de verificação de acessibilidade](/pt-br/accessibility-block).
+
+<Tip>
+  Quando você adiciona um segundo bloco do mesmo tipo, a Uxia preenche a fonte (URL ou protótipo) com a do bloco anterior. Assim, testar vários fluxos do mesmo produto leva segundos.
+</Tip>
+
+### Limites por teste
+
+| | Plano Free | Planos pagos |
+|---|---|---|
+| Blocos de tarefa (os três tipos somados) | 1 | 3 |
+| Blocos de pesquisa | 1 | 3 |
+| Perguntas de pesquisa (no teste inteiro) | 5 | 30 |
+| Blocos de verificação de acessibilidade | Não disponível | 1 (até 5 frames) |
+| Blocos de card sorting | Sem limite | Sem limite |
+
+Quando você atinge um limite, o bloco fica desativado no seletor. No plano Free, os blocos bloqueados exibem um selo **Upgrade**.
+
+## Organizar seus blocos
+
+A barra lateral esquerda lista todos os blocos em ordem, com o título e um breve resumo: o texto da tarefa ou o número de perguntas, cartões ou frames.
+
+- Para reordenar, arraste um bloco na barra lateral ou use **Move up** / **Move down** no menu **…** do bloco.
+- Para copiar um bloco com todas as configurações, escolha **Duplicate** no menu **…**.
+- Para excluir um bloco, escolha **Delete** no menu **…**.
+
+<Warning>
+  A exclusão de um bloco é imediata e não pode ser desfeita.
+</Warning>
+
+Suas alterações são salvas automaticamente enquanto você trabalha.
+
+### A ordem importa
+
+Os participantes fazem os blocos na ordem que você define. Duas configurações dependem dela:
+
+- Em um bloco de pesquisa posicionado depois de uma tarefa, cada pergunta pode ser limitada aos participantes de IA que concluíram a tarefa, com **Only ask testers who complete the flow**. É assim que você faz perguntas pós-tarefa. Consulte [Bloco de pesquisa](/pt-br/survey-block).
+- Uma tarefa de site em produção ou do Figma que usa a mesma URL de uma tarefa anterior pode usar **Continue from where participants left the previous task**, para que os participantes continuem na mesma sessão do navegador.
+
+## Corrigir problemas antes de recrutar
+
+Os campos obrigatórios são verificados enquanto você trabalha. Quando falta algo em um bloco (uma URL, uma tarefa, um cenário, uma pergunta), ele é marcado com um ícone de alerta vermelho na barra lateral, e o campo mostra o que é necessário, como *"You need to describe the task"*.
+
+O contador vermelho de problemas no cabeçalho lista todos os problemas pendentes por bloco. Clique em um item para ir direto até ele.
+
+## Começar a recrutar
+
+Quando os blocos estiverem prontos, clique em **Start recruiting**. A Uxia verifica todos os blocos; se faltar algo, ela leva você ao primeiro problema. Caso contrário, a fase **Recruit** é aberta, e nela você escolhe os participantes.
+
+<Note>
+  Você pode continuar editando os blocos até lançar os participantes de IA. Antes de os participantes de IA começarem, a Uxia faz uma rápida [revisão do teste](/pt-br/recruit-participants#revisão-do-teste) para identificar tarefas ou perguntas pouco claras.
+</Note>
+
+<Card title="Próximo: Recrutar participantes" icon="arrow-right" href="/pt-br/recruit-participants">
+  Escolha participantes de IA, convide seus próprios participantes ou solicite um painel humano.
+</Card>

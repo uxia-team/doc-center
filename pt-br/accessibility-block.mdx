@@ -1,0 +1,85 @@
+---
+title: "Bloco de verificação de acessibilidade"
+sidebarTitle: "Visão geral"
+description: "Audite suas telas de acordo com a WCAG 2.2 AA ou AAA ainda na etapa de design. Sem necessidade de participantes."
+---
+
+O bloco **Accessibility check** audita suas telas de acordo com a WCAG 2.2 antes de você escrever código. Você envia suas telas e escolhe um nível de conformidade como meta. Em seguida, a Uxia verifica cada tela, critério por critério. Ela sinaliza o que é atendido, o que não é e o que precisa de revisão humana, e etiqueta cada problema como uma provável correção de design ou de código.
+
+Como a auditoria é feita em telas estáticas, e não em uma versão em funcionamento, você identifica os problemas de acessibilidade na etapa de design. É aí que custa menos corrigi-los, em vez de descobri-los tarde, no QA ou depois do lançamento.
+
+## O que ele verifica
+
+- **Critérios de sucesso da WCAG 2.2** nos níveis AA ou AAA. Os níveis são cumulativos, então uma auditoria AA também cobre o nível A. Consulte [Nível de conformidade WCAG](/pt-br/wcag-conformance-level).
+- **Os quatro princípios da WCAG**: Perceptível, Operável, Compreensível e Robusto. Isso inclui contraste, alternativas em texto, tamanho das áreas de toque, visibilidade do foco e rótulos.
+- **Suporte à baixa visão**, com uma [simulação de visão](/pt-br/vision-simulation) que mostra cada tela com daltonismo, visão embaçada e perda de campo visual.
+- **Escopo de design e de código**. Alguns critérios não podem ser confirmados a partir de uma captura de tela, como o comportamento do teclado. A Uxia os marca para revisão e os etiqueta como **Code**, para que sua equipe de engenharia possa verificá-los.
+
+## Quando usar
+
+**Revisão de design antes do desenvolvimento.** Audite as telas antes do handoff, para que os problemas de acessibilidade apareçam no design, e não no QA ou depois que o código for publicado.
+
+**Divisão do trabalho entre design e engenharia.** Cada problema que exige trabalho é etiquetado como **Design** ou **Code**. As duas equipes ganham um checklist compartilhado e uma forma clara de dividir o trabalho.
+
+**Revisões motivadas por conformidade.** Verifique suas telas com base em um padrão reconhecido: AA como a referência legal mais comum, ou AAA quando você busca a cobertura mais alta.
+
+**Acompanhamento do progresso ao longo do tempo.** Audite as telas atualizadas depois das correções e veja as contagens de Passed, Failed e Review evoluírem na direção certa.
+
+## Adicione o bloco
+
+<Steps>
+  <Step title="Abra o seletor de blocos">
+    Na fase **Build**, abra **Add a block**. Em **Audits**, escolha **Accessibility check**.
+  </Step>
+  <Step title="Escolha um nível de conformidade">
+    Mantenha **Recommended** (AA) ou mude para **Advanced** (AAA). Consulte [Nível de conformidade WCAG](/pt-br/wcag-conformance-level).
+  </Step>
+  <Step title="Adicione seus frames">
+    Envie até 5 telas como capturas em imagem (PNG, JPEG, WebP ou GIF). Você pode adicionar a URL em produção de cada tela para ter verificações extras no nível do código. Consulte [Frames](/pt-br/frame-upload).
+  </Step>
+  <Step title="Lance a auditoria">
+    Clique em **Start recruiting**. Se o teste não tiver outros blocos, você lança a auditoria direto do resumo da fase Recruit. Consulte [Execute a auditoria](/pt-br/frame-upload#execute-a-auditoria).
+  </Step>
+</Steps>
+
+## Limites e créditos
+
+| | Plano Free | Planos pagos (Starter, Pro, Custom) |
+|---|---|---|
+| Bloco de verificação de acessibilidade | Não disponível | 1 por teste |
+| Frames | Não disponível | Até 5 por teste, de 100 MB cada |
+| Custo | Não disponível | 10 créditos por frame |
+
+- No plano Free, o bloco mostra um selo **Upgrade** no seletor. Ao clicar nele, abre-se a caixa de diálogo de planos **Upgrade to use accessibility**.
+- Um teste pode ter apenas um bloco de verificação de acessibilidade. Depois que você adiciona um, ele fica desativado no seletor. Também não é possível duplicar o bloco.
+- O custo depende só do número de frames. Por exemplo, uma auditoria de 4 telas custa 40 créditos, sejam quais forem os participantes do teste.
+- Em um teste com [variantes A/B](/pt-br/ab-variants), o custo por frame se aplica a cada variante.
+
+## Combine com outros blocos
+
+Uma verificação de acessibilidade pode ficar no mesmo teste que blocos de tarefa, de pesquisa e de card sorting. Ela não precisa de participantes:
+
+- **Participantes de IA.** A auditoria é executada quando você lança os participantes de IA. Os créditos dos frames são somados ao total do lançamento.
+- **Participantes humanos.** Os participantes que entram por um [link de teste](/pt-br/test-links) ou pelo [painel humano](/pt-br/human-panel) pulam o bloco. Se você recrutar só participantes humanos, a auditoria não é executada.
+- **Somente acessibilidade.** Se o teste não tiver outros blocos, não há ninguém para recrutar. A fase Recruit avisa isso, e você lança a auditoria pelo resumo dela.
+
+Os resultados aparecem na fase **Analyze** como um bloco próprio, ao lado dos seus outros resultados.
+
+<Note>
+  A Uxia ajuda você a identificar problemas cedo, mas não substitui uma auditoria legal formal de acessibilidade, a revisão de um especialista nem uma certificação.
+</Note>
+
+<CardGroup cols={2}>
+  <Card title="Nível de conformidade WCAG" icon="gauge" href="/pt-br/wcag-conformance-level">
+    Escolha entre AA e AAA.
+  </Card>
+  <Card title="Frames" icon="image" href="/pt-br/frame-upload">
+    Envie as telas que a Uxia vai auditar.
+  </Card>
+  <Card title="Avaliação de critérios" icon="list-checks" href="/pt-br/criteria-evaluation">
+    Consulte os resultados critério por critério.
+  </Card>
+  <Card title="Simulação de visão" icon="eye" href="/pt-br/vision-simulation">
+    Veja suas telas em diferentes condições de visão.
+  </Card>
+</CardGroup>

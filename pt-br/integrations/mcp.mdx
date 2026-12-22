@@ -1,0 +1,138 @@
+---
+title: "Conecte a Uxia ao Claude, Cursor e outras ferramentas de IA via MCP"
+sidebarTitle: "Primeiros passos"
+description: "Use o servidor MCP da Uxia para criar e lançar testes, gerenciar públicos e ver resultados no Claude Code, Cursor, Codex, v0 e outras ferramentas MCP."
+---
+
+import { RegionalUrl } from "/snippets/regional-url.jsx";
+
+O servidor MCP da Uxia permite que suas ferramentas de IA favoritas conversem diretamente com seu espaço de trabalho da Uxia. Depois de conectados, Claude Code, Cursor, Codex, v0 e outros clientes do [Model Context Protocol](https://modelcontextprotocol.io) podem trabalhar com a Uxia no mesmo chat em que você escreve código ou itera no design, sem copiar e colar nem trocar de contexto.
+
+## O que você pode fazer
+
+- **Criar e lançar testes.** Descreva o que você quer testar, e sua ferramenta de IA configura o teste para você: a tarefa, as perguntas de acompanhamento e o público. Lançar um teste consome créditos, então o assistente mostra uma prévia do custo e pede sua aprovação antes de lançar.
+- **Gerenciar públicos.** Liste seus públicos, crie novos e escolha os participantes de IA de um teste.
+- **Consultar resultados e insights.** Traga para a conversa insights, citações de participantes, transcrições, caminhos de navegação, respostas de pesquisas, pontuações de benchmarks e descobertas de acessibilidade. Confira o andamento e seus créditos restantes.
+
+Tudo acontece com sua conta da Uxia, então valem os mesmos acessos aos espaços de trabalho, os mesmos créditos e os mesmos [limites do plano](/pt-br/account/plans-and-credits).
+
+## Configuração
+
+Conectar a Uxia leva três etapas: escolher a ferramenta de IA que você quer usar, registrar o servidor MCP da Uxia e entrar na sua conta para autorizar a conexão.
+
+<Steps>
+  <Step title="Escolha sua ferramenta de IA">
+    Clientes compatíveis de imediato:
+
+    | Cliente | Tipo | Observações |
+    | --- | --- | --- |
+    | **Claude Code** | CLI / IDE | Recomendado para engenheiros que trabalham no terminal ou no VS Code. |
+    | **Cursor** | IDE | Suporte nativo a MCP: traz os dados da Uxia para o chat do Cursor. |
+    | **Codex** | CLI | Para fluxos de trabalho com o OpenAI Codex CLI. |
+    | **v0** | Web | Leve os insights da Uxia para a geração de designs do v0. |
+    | **Microsoft Copilot** | Microsoft 365 Copilot, Teams | Adicione a Uxia a um agente do Copilot Studio. |
+    | **Outros** | Qualquer cliente MCP | Use o transporte HTTP genérico para o Claude Desktop, agentes personalizados e outros clientes. |
+
+    Você também pode conectar ferramentas que não são de programação, como **Claude Desktop**, **ChatGPT** e **Microsoft Copilot**. Consulte os guias do [Claude](/pt-br/guides/claude-code), [ChatGPT e Codex](/pt-br/guides/chatgpt-codex), [Cursor](/pt-br/guides/cursor), [Lovable](/pt-br/guides/lovable), [Antigravity](/pt-br/guides/antigravity) e [Microsoft Copilot](/pt-br/guides/microsoft-copilot).
+  </Step>
+  <Step title="Registre o servidor MCP da Uxia">
+    Adicione o servidor com a configuração da ferramenta escolhida.
+
+    #### Claude Code
+
+    Execute este comando no seu terminal:
+
+    <RegionalUrl block value={"claude mcp add uxia --scope user --transport http https://platform.uxia.app/api/mcp-v2/mcp"} />
+
+    <Visibility for="agents">
+    Use the endpoint for the account region: US uses `https://platform.uxia.app`; EU uses `https://eu.uxia.app`.
+    ```bash
+    claude mcp add uxia --scope user --transport http https://platform.uxia.app/api/mcp-v2/mcp
+    ```
+    </Visibility>
+
+    #### Cursor
+
+    No Cursor, abra **Customize** e adicione um servidor MCP personalizado ou edite `~/.cursor/mcp.json` diretamente. Adicione esta entrada ao objeto `mcpServers`:
+
+    <RegionalUrl block value={"{\n  \"mcpServers\": {\n    \"Uxia\": {\n      \"type\": \"http\",\n      \"url\": \"https://platform.uxia.app/api/mcp-v2/mcp\",\n      \"headers\": {}\n    }\n  }\n}"} />
+
+    <Visibility for="agents">
+    Use the endpoint for the account region: US uses `https://platform.uxia.app`; EU uses `https://eu.uxia.app`.
+    ```json
+    {
+      "mcpServers": {
+        "Uxia": {
+          "type": "http",
+          "url": "https://platform.uxia.app/api/mcp-v2/mcp",
+          "headers": {}
+        }
+      }
+    }
+    ```
+    </Visibility>
+
+    #### Codex
+
+    Execute este comando no seu terminal:
+
+    <RegionalUrl block value={"codex mcp add uxia --url https://platform.uxia.app/api/mcp-v2/mcp"} />
+
+    <Visibility for="agents">
+    Use the endpoint for the account region: US uses `https://platform.uxia.app`; EU uses `https://eu.uxia.app`.
+    ```bash
+    codex mcp add uxia --url https://platform.uxia.app/api/mcp-v2/mcp
+    ```
+    </Visibility>
+
+    #### Microsoft Copilot
+
+    No Copilot Studio, abra a página **Tools** do seu agente e selecione **Add a tool** › **New tool** › **Model Context Protocol**. Use <RegionalUrl value="https://platform.uxia.app/api/mcp-v2/mcp" /> como **Server URL** e **OAuth 2.0** com **Dynamic discovery** para a autenticação. Consulte o [guia do Microsoft Copilot](/pt-br/guides/microsoft-copilot) para ver todas as etapas, inclusive como usar o agente no Microsoft 365 Copilot e no Teams.
+
+    #### Outros
+
+    Adicione um novo servidor MCP HTTP e cole a URL abaixo.
+
+    <RegionalUrl block value={"https://platform.uxia.app/api/mcp-v2/mcp"} />
+
+    <Visibility for="agents">
+    Use the endpoint for the account region: US uses `https://platform.uxia.app`; EU uses `https://eu.uxia.app`.
+    ```text
+    https://platform.uxia.app/api/mcp-v2/mcp
+    ```
+    </Visibility>
+  </Step>
+  <Step title="Autentique-se">
+    Na primeira vez que seu cliente chamar o servidor MCP da Uxia, você será redirecionado para entrar na Uxia e clicar em **Authorize**. Depois disso, sua ferramenta de IA terá acesso com escopo definido aos testes, públicos e resultados do seu espaço de trabalho.
+  </Step>
+  <Step title="Experimente">
+    Na sua ferramenta de IA, peça algo como:
+
+    - _"Liste meus últimos 5 testes da Uxia."_
+    - _"Resuma os insights do teste do fluxo de checkout."_
+    - _"Crie um teste na Uxia para o fluxo de cadastro em www.example.com com 5 participantes de IA."_
+    - _"Quais foram os principais problemas de usabilidade no meu último teste de site em produção?"_
+
+    Seu cliente vai chamar o servidor MCP da Uxia, buscar os dados relevantes e responder com contexto real do seu espaço de trabalho.
+  </Step>
+</Steps>
+
+## Páginas relacionadas
+
+<CardGroup cols={2}>
+  <Card title="Transcrições" icon="scroll-text" href="/pt-br/test-transcripts">
+    Entenda os dados que sua ferramenta de IA pode acessar via MCP: transcrições, insights e pontuações de benchmarks.
+  </Card>
+
+  <Card title="Planos e créditos" icon="credit-card" href="/pt-br/account/plans-and-credits">
+    Veja quantos créditos os testes custam quando você os lança via MCP.
+  </Card>
+
+  <Card title="Espaços de trabalho" icon="users" href="/pt-br/account/workspaces">
+    Gerencie o acesso e as permissões da equipe: as conexões MCP respeitam os mesmos escopos.
+  </Card>
+
+  <Card title="Segurança" icon="shield-check" href="/pt-br/account/security/data-privacy">
+    Saiba como a Uxia lida com autenticação, acesso a dados e revogação em integrações como o MCP.
+  </Card>
+</CardGroup>

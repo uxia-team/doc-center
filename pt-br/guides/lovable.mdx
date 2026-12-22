@@ -1,0 +1,30 @@
+---
+title: "Lovable"
+description: "Conecte a Uxia ao Lovable via MCP para testar os apps que você cria."
+---
+
+import { RegionalUrl } from "/snippets/regional-url.jsx";
+
+## Configuração
+
+1. No Lovable, acesse **Settings \> Connectors \> Personal connectors**.
+2. Clique em **New MCP server**.
+3. Digite **Uxia** como nome.
+4. Cole a URL do servidor:
+   <RegionalUrl block value={"https://platform.uxia.app/api/mcp-v2/mcp"} />
+
+   <Visibility for="agents">
+   Use the endpoint for the account region: US uses `https://platform.uxia.app`; EU uses `https://eu.uxia.app`.
+   ```plaintext
+   https://platform.uxia.app/api/mcp-v2/mcp
+   ```
+   </Visibility>
+5. No primeiro uso, uma janela do navegador será aberta automaticamente. Entre com sua conta da Uxia para autorizar o acesso.
+
+## Uso
+
+Depois de conectar, você pode pedir ao Lovable para conversar diretamente com a Uxia:
+
+```plaintext
+Crie um novo teste para testar meu novo app em www.example.com
+```

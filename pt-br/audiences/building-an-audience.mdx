@@ -1,0 +1,75 @@
+---
+title: "Criar um público"
+sidebarTitle: "Criar um público"
+description: "Crie um público na Uxia passo a passo: defina filtros ou use o Quick Fill, gere participantes de IA e escolha quem faz seu teste na fase Recruit."
+---
+
+Esta página mostra, na prática, como criar um público e revisar seus participantes de IA. Para entender os conceitos por trás disso (as três camadas e como funcionam os participantes de IA), consulte [Públicos](/pt-br/audiences/overview).
+
+## Onde criar um público
+
+Você pode criar um público em dois lugares:
+
+- **AI Audience** na barra lateral. Clique em **Create audience** para criar um público que você pode reutilizar em qualquer teste.
+- **A fase Recruit de um teste.** Abra **AI participants** e clique em **Create audience**. Quando você terminar, o novo público será adicionado ao teste.
+
+Cada público aparece como um card com nome, número de participantes, faixa etária e distribuição de gênero. No menu do card, você pode usar **View participants**, **Review filters**, **Rename**, **Clone** ou **Delete**. A clonagem copia os critérios e os filtros, mas não os participantes gerados, então você vai gerar um novo conjunto na cópia. É útil quando você quer uma variação de um segmento existente.
+
+## Definir os filtros
+
+No editor, dê um nome ao público e ative os filtros no seletor à direita. Os filtros ativos ficam reunidos à esquerda. Os novos públicos já começam com os três filtros principais ativos:
+
+- **Age**: qualquer faixa entre 18 e 100 anos
+- **Gender**: masculino, feminino ou ambos
+- **Languages**: o padrão é inglês, com a opção de corresponder a qualquer um ou a todos os idiomas selecionados
+
+Além desses, um conjunto maior de filtros permite refinar o segmento: país de residência e nacionalidade, familiaridade com tecnologia, escolaridade, estado civil e situação profissional, setor, cargo e renda familiar ou pessoal. Há também o campo de texto livre **Custom Details**, para estilo de vida, motivações, rotinas ou outras características. Você não precisa preencher tudo: o que ficar em branco é preenchido automaticamente para manter cada participante de IA coerente.
+
+<Note>
+  Os filtros avançados e o Quick Fill dependem do plano. Nos planos inferiores, você verá o aviso **Unlock more audience filters** no lugar em que eles apareceriam.
+</Note>
+
+### Quick Fill
+
+Se preferir não definir os filtros manualmente, o **Quick Fill** (no canto superior direito) faz isso por você de duas maneiras:
+
+- **Smart URL**: cole a URL de um produto ou site. A Uxia extrai o conteúdo da página, deduz para quem é o produto e propõe um conjunto de filtros adequado para você revisar e ajustar.
+- **Manual**: descreva seus usuários-alvo em texto livre (um esboço do público) e deixe a Uxia traduzir isso em filtros.
+
+Se você continuar sem definir nenhum filtro, a Uxia avisa que vai gerar participantes aleatórios.
+
+## Gerar participantes de IA
+
+Quando os filtros estiverem prontos, clique em **Populate audience** e confirme. A Uxia salva o público e começa a gerar, em segundo plano, participantes de IA que atendem aos seus critérios.
+
+<Warning>
+  Depois que os participantes são gerados, os filtros e os detalhes do público ficam **bloqueados**. Para alterá-los, crie um novo público. Clonar um existente é a maneira mais rápida de reutilizar os mesmos critérios.
+</Warning>
+
+Para revisar o resultado, escolha **View participants** no card do público. Cada participante de IA aparece como um card com duas visualizações:
+
+- uma visualização **demográfica e de estilo de vida**: nacionalidade, país, idiomas, familiaridade com tecnologia, escolaridade, setor, cargo, situação profissional, renda e uma breve descrição. Os campos que você definiu têm um estilo diferente dos que a Uxia preencheu.
+- uma visualização de **perfil psicológico**: o gráfico de radar OCEAN e uma narrativa das motivações e do estilo de tomada de decisão do participante
+
+Os participantes de IA criados com enriquecimento têm o selo **Enriched**. Se algum não for bem o que você quer, **Replace tester** o troca por um novo perfil que ainda atende a todos os seus critérios. **Review Audience Filters** abre um painel lateral com os filtros usados para criar o público.
+
+## Escolher os participantes de um teste
+
+Você escolhe quem faz um teste na fase Recruit, não no próprio público. Inclua até três públicos e depois:
+
+- use **Distribute evenly** para dividir o número de participantes igualmente entre os públicos, ou
+- use **Handpick participants** para escolher participantes de IA específicos de cada público.
+
+O número de participantes de IA que você pode usar depende do seu plano. Consulte [Participantes de IA](/pt-br/ai-participants) para ver o fluxo completo.
+
+## Próximos passos
+
+<CardGroup cols={2}>
+  <Card title="Participantes de IA" href="/pt-br/ai-participants">
+    Adicione públicos a um teste, defina o número de participantes e lance.
+  </Card>
+
+  <Card title="Enriquecimento de público" href="/pt-br/audiences/enrichment">
+    Vá além com participantes de IA criados a partir das suas próprias personas, entrevistas e pesquisas.
+  </Card>
+</CardGroup>

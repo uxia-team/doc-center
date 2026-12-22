@@ -1,0 +1,79 @@
+---
+title: "Ask AI"
+description: "Faça perguntas sobre todo o seu teste em linguagem natural e receba respostas vinculadas aos insights, citações e telas que as embasam."
+---
+
+Quando os resultados estiverem prontos, o **Ask AI** permite que você os questione em linguagem natural, em vez de vasculhar cada transcrição manualmente. Pergunte quais foram os maiores pontos de atrito, por que os participantes abandonaram em determinada etapa ou como um público se saiu em comparação com outro, e receba uma resposta baseada nos resultados do seu teste.
+
+Ele é mais útil para as perguntas de acompanhamento que uma página de resultados não consegue prever, principalmente entre blocos: "As respostas da pesquisa confirmam o que aconteceu na tarefa?"
+
+<Note>
+  O Ask AI responde a perguntas sobre o teste inteiro. Para conversar com um participante de IA sobre as respostas dele ou sobre um momento específico, use [Conversar com participantes](/pt-br/chat-with-testers).
+</Note>
+
+## Abra o Ask AI
+
+<Steps>
+  <Step title="Abra a fase Analyze">
+    O Ask AI fica disponível quando o teste termina de analisar os resultados. Até lá, ao passar o cursor sobre **Chat**, você vê "Chat will be available once the test finishes analyzing results."
+  </Step>
+  <Step title="Mude a barra lateral para Chat">
+    Na parte superior da barra lateral, mude de **Blocks** para **Chat**. Volte para **Blocks** a qualquer momento para retornar aos resultados.
+  </Step>
+  <Step title="Faça sua pergunta">
+    Digite na caixa com o texto "Ask anything about this test..." e pressione Enter. Pressione Shift+Enter para criar uma nova linha.
+  </Step>
+</Steps>
+
+A barra lateral do Chat tem um botão **Start new chat** e uma lista das suas conversas recentes. Passe o cursor sobre uma conversa e abra o menu dela para usar **Rename** ou **Delete**. A exclusão de uma conversa é permanente.
+
+## Comece por uma sugestão
+
+Uma nova conversa oferece até quatro sugestões com base nos blocos do seu teste. A primeira é sempre **Summarize this test**. As outras pedem os principais problemas de um bloco de tarefa, um resumo das respostas de um bloco de pesquisa ou as maiores prioridades de uma verificação de acessibilidade, além de **Compare the blocks** quando o teste tem mais de um bloco. Se não for possível carregar sugestões personalizadas, você verá sugestões gerais: **Biggest issues**, **Quotes from confused testers** e **What should we fix first?**
+
+## Siga as evidências
+
+As respostas são fundamentadas nos seus resultados e mostram as fontes. Uma resposta pode incluir cards de:
+
+- **Insights** de um bloco de tarefa
+- **Citações** de participantes
+- **Perguntas da pesquisa** e as respostas a elas
+- **Telas** (frames) de um protótipo ou site
+- **Critérios de acessibilidade** de uma verificação de acessibilidade
+
+Clique em um card para ir até aquela evidência nos resultados. Abaixo de uma resposta, **Continue** sugere perguntas de acompanhamento que você pode enviar com um clique.
+
+Se uma resposta parecer errada ou pouco útil, clique em **Report an issue** abaixo da conversa e conte o que deu errado. Se uma resposta parar no meio, você verá "This conversation was interrupted." Clique em **Regenerate** para tentar de novo.
+
+<Tip>
+  O Ask AI abrange blocos de tarefa, de pesquisa e de verificação de acessibilidade. Os resultados de card sorting ainda não estão incluídos; veja-os em [Resultados do card sorting](/pt-br/card-sorting-results).
+</Tip>
+
+## Exemplos de perguntas
+
+- "Quais participantes mencionaram o preço e o que disseram?"
+- "Resuma a confusão em torno da etapa de checkout."
+- "Em que os participantes com pouca familiaridade com tecnologia tiveram mais dificuldade?"
+- "As respostas da pesquisa confirmam o que aconteceu na tarefa?"
+- "Quais falhas de acessibilidade devemos corrigir primeiro, e em quais telas?"
+- "O que devemos corrigir antes da próxima rodada de testes?"
+
+## Disponibilidade e limites
+
+| | Plano Free | Planos pagos |
+|---|---|---|
+| Mensagens do Ask AI | A primeira mensagem em cada teste é gratuita | Ilimitadas |
+| Conversas por teste | 1 | Ilimitadas |
+
+No plano Free, o chat mostra "Your first Ask AI message is free. Upgrade to send more." Depois dessa mensagem, faça upgrade para continuar conversando ou iniciar outra conversa. Consulte [Planos e créditos](/pt-br/account/plans-and-credits).
+
+O Ask AI não está disponível para quem visualiza seus resultados por meio de um [link compartilhado](/pt-br/share-and-export).
+
+<CardGroup cols={2}>
+  <Card title="Conversar com participantes" icon="message-circle" href="/pt-br/chat-with-testers">
+    Aprofunde as respostas de um participante de IA.
+  </Card>
+  <Card title="Analisar resultados" icon="chart-bar" href="/pt-br/analyze-results">
+    Conheça a fase Analyze.
+  </Card>
+</CardGroup>

@@ -1,0 +1,53 @@
+---
+title: "Restrições dos participantes de IA na Uxia"
+sidebarTitle: "Restrições dos participantes de IA"
+description: "Controle o que os participantes de IA podem acessar e fazer: um destino por bloco de tarefa, testes em staging e limites para cada sessão."
+---
+
+Os participantes de IA são os participantes sintéticos que a Uxia executa no seu produto. Eles só agem nos destinos que você indica e dentro dos limites do teste que você configura: é você quem decide o que eles podem acessar, em qual ambiente atuam e até onde uma sessão pode ir. Esta página apresenta os controles disponíveis para manter os participantes de IA em um escopo bem definido.
+
+## Os participantes só agem no destino que você configura
+
+Cada bloco de tarefa é executado em um destino fornecido por você, e os participantes permanecem nele.
+
+- **Um destino por bloco de tarefa.** Cada bloco de tarefa é executado na sua própria URL, protótipo do Figma ou protótipo multimídia. Os participantes navegam somente nesse destino.
+- **Sem desvios.** Os participantes não rastreiam páginas além dos seus destinos, não seguem links para domínios não relacionados nem acessam URLs externas que você não configurou.
+- **Raio de impacto limitado.** Como a sessão fica restrita ao produto que você pretende testar, não há exposição a sistemas ou sites fora desse escopo.
+
+## Teste em staging ou UAT
+
+Você escolhe o ambiente em que os participantes atuam e, assim, pode manter todas as sessões longe da produção.
+
+- **Você escolhe o endpoint.** Direcione os participantes para uma URL de staging, UAT ou pré-produção, e esse será o único lugar em que eles vão atuar.
+- **A produção permanece intacta.** Como os participantes só agem no ambiente que você fornece, testar uma versão que não é de produção mantém as sessões longe de sistemas em produção e de dados de usuários reais.
+- **Dados de teste pré-carregados.** Recomendamos usar staging ou UAT com dados pré-carregados que não sejam de produção em qualquer fluxo que leia ou grave informações confidenciais.
+
+## Limite o que uma sessão pode fazer
+
+A [tarefa](/pt-br/mission) e a [condição de parada](/pt-br/stop-condition) que você define em cada bloco de tarefa determinam até onde um participante vai.
+
+- **Restrinja a tarefa** à ação específica que você quer observar. Os participantes agem para concluir essa tarefa e nada mais.
+- **Defina uma condição de parada** que encerre a sessão no ponto que você escolher. Se não quiser que os participantes concluam uma ação que grava dados (enviar um formulário, fazer um pedido, alterar uma configuração), encerre a sessão antes dessa etapa, por exemplo, na tela de revisão ou de confirmação.
+- **A interação permanece no destino.** Os participantes só preenchem e enviam formulários no produto que você está testando, e somente quando a tarefa exige. Eles nunca enviam dados para sites externos.
+
+## Mantenha o teste apenas observacional
+
+Quando você quiser que os participantes olhem, mas não efetivem alterações:
+
+- Elabore a tarefa em torno da navegação e da avaliação, em vez da conclusão de uma etapa transacional, e use uma condição de parada que encerre a sessão antes de qualquer ação de envio ou confirmação.
+- Quando um fluxo realmente precisar gravar dados (carrinhos, reservas, cadastros, configurações), forneça a cada participante uma conta própria e dedicada, para que as sessões fiquem isoladas e nunca entrem em conflito. Consulte [Credenciais dos participantes](/pt-br/tester-credentials).
+
+## Restrinja o escopo de credenciais e arquivos
+
+- **As credenciais** de fluxos com acesso restrito ficam limitadas ao teste em que foram adicionadas e são criptografadas em repouso. Elas nunca são enviadas ao modelo de IA: são injetadas com segurança na sessão do navegador e inseridas diretamente nos campos correspondentes. Use contas de teste dedicadas e troque ou remova as credenciais após uma execução. Consulte [Credenciais dos participantes](/pt-br/tester-credentials).
+- **Os arquivos** que você fornece para etapas de upload ficam limitados ao teste. O participante de IA vê apenas o nome e o tipo de cada arquivo; é o navegador que anexa o arquivo em si. Use documentos sintéticos em vez de documentos reais. Consulte [Arquivos para participantes](/pt-br/tester-files).
+
+## Visibilidade total de cada ação
+
+Cada participante de IA gera uma transcrição passo a passo do que viu, das decisões que tomou e das ações que realizou durante a sessão. Você pode verificar exatamente o que aconteceu e onde. Consulte [Transcrições](/pt-br/test-transcripts).
+
+Para saber como a Uxia armazena e protege os dados envolvidos em um teste, consulte [Privacidade de dados](/pt-br/account/security/data-privacy).
+
+<Card title="Próximo: Privacidade de dados" icon="lock" href="/pt-br/account/security/data-privacy">
+  Como a Uxia armazena e protege os dados envolvidos em um teste.
+</Card>

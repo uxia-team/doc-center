@@ -1,0 +1,51 @@
+---
+title: "SSO e provisionamento de usuários na Uxia"
+sidebarTitle: "SSO"
+description: "Configure SSO, SCIM, criação de contas JIT, domínios verificados, logs de auditoria e streaming de logs para sua organização."
+---
+
+Para organizações com requisitos mais rigorosos de gerenciamento de identidade e acesso, a aba **SSO and provisioning** da página Organization é onde você configura os recursos de identidade corporativa.
+
+Dependendo do seu plano e dos recursos ativados, essa aba pode permitir que você:
+
+- Adicione e gerencie domínios verificados da organização.
+- Verifique se um domínio está configurado, pendente, ausente, com falha ou verificado.
+- Abra o painel de administração de SSO.
+- Abra o painel de provisionamento para configurar o SCIM.
+- Ative ou desative a opção **automatic account creation (JIT)**.
+- Ative ou desative a permissão para convites de domínios externos.
+- Abra a configuração dos logs de auditoria.
+- Abra a configuração do streaming de logs.
+
+## Login único (SSO)
+
+O SSO permite que sua equipe faça login na Uxia usando o provedor de identidade que sua empresa já utiliza, como Okta, Microsoft Entra ID (antigo Azure AD) ou Google Workspace. Isso significa que:
+
+- Os membros da equipe se autenticam por um sistema que sua equipe de TI já gerencia e no qual confia.
+- Você mantém o controle centralizado de quem tem acesso à Uxia.
+- Remover um membro da equipe do seu provedor de identidade impede que ele faça login por esse provedor. Com o SCIM, isso também desativa a conta dele na Uxia e encerra as sessões ativas.
+
+## Provisionamento com SCIM
+
+O SCIM (System for Cross-domain Identity Management) automatiza o provisionamento e o desprovisionamento de usuários em toda a sua organização. Quando você adiciona ou remove um usuário no seu provedor de identidade, essa alteração é refletida automaticamente na Uxia, sem necessidade de gerenciar licenças de usuário manualmente.
+
+## Criação de contas just-in-time (JIT)
+
+Com o JIT ativado, novos usuários de um domínio verificado podem fazer login via SSO e ter a conta na Uxia criada automaticamente no primeiro acesso, sem necessidade de convite manual.
+
+## Logs de auditoria e streaming de logs
+
+Os logs de auditoria registram as principais ações realizadas na sua organização. O streaming de logs encaminha esses eventos para seu SIEM ou sua plataforma de observabilidade, para que sua equipe de segurança possa monitorar a atividade junto com o restante da infraestrutura.
+
+<Note>
+  SSO, SCIM, JIT, logs de auditoria e streaming de logs estão disponíveis no plano Custom. Se o SSO ou o provisionamento não estiver ativado para sua organização, a página vai orientar você a entrar em contato com a Uxia. Escreva para [hello@uxia.app](mailto:hello@uxia.app) para configurar a autenticação corporativa.
+</Note>
+
+<CardGroup cols={2}>
+  <Card title="Enterprise Auth" icon="key-round" href="/pt-br/integrations/enterprise-auth">
+    Provedores de identidade, provisionamento e gerenciamento de acesso para a Uxia.
+  </Card>
+  <Card title="Pessoas e convites" icon="user-plus" href="/pt-br/account/people">
+    Gerencie usuários, funções e acesso aos espaços de trabalho.
+  </Card>
+</CardGroup>

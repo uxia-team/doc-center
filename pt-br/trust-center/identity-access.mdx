@@ -1,0 +1,40 @@
+---
+title: "Identidade e acesso"
+sidebarTitle: "Identidade e acesso"
+description: "Login único com SAML e OIDC, provisionamento com SCIM e como o acesso de usuários à Uxia é concedido, monitorado e removido."
+icon: "key-round"
+---
+
+Você pode gerenciar o acesso à Uxia no seu próprio provedor de identidade. SSO, SCIM, criação de contas JIT, logs de auditoria e streaming de logs estão disponíveis no plano Custom.
+
+## Login único
+
+Sua equipe pode fazer login pelo seu provedor de identidade usando SAML ou OIDC. Entre os provedores compatíveis estão Okta, Microsoft Entra ID e Google Workspace.
+
+Você também pode verificar os domínios da sua organização e controlar se convites de domínios externos são permitidos.
+
+## Concessão de acesso
+
+| Método | Como funciona |
+|---|---|
+| **SCIM** | Os usuários que você adiciona ou atualiza no seu provedor de identidade são criados ou atualizados automaticamente na Uxia. |
+| **Criação de contas JIT** | Novos usuários de um domínio verificado recebem uma conta na primeira vez que fazem login via SSO. |
+| **Convites** | Os administradores do espaço de trabalho convidam as pessoas diretamente e atribuem a função delas. |
+
+As funções do espaço de trabalho controlam quem pode gerenciar pessoas e configurações. Com seu provedor de identidade, você também pode mapear funções e controlar o acesso aos espaços de trabalho em um só lugar.
+
+## Remoção de acesso
+
+- **Com SCIM.** Quando você remove um usuário no seu provedor de identidade, a conta dele na Uxia é desativada e as sessões ativas são encerradas.
+- **Somente com SSO.** Quando você remove um usuário no seu provedor de identidade, ele não consegue mais fazer login por esse provedor. Um administrador do espaço de trabalho também deve removê-lo da Uxia para encerrar o acesso imediatamente.
+- **Sem SSO.** Um administrador do espaço de trabalho remove o usuário do espaço de trabalho, e ele perde o acesso aos testes e resultados desse espaço.
+
+## Monitoramento de acesso
+
+Os logs de auditoria registram as principais ações realizadas na sua organização. O streaming de logs encaminha esses eventos para seu SIEM ou sua plataforma de observabilidade, para que sua equipe de segurança possa monitorá-los junto com o restante da infraestrutura.
+
+Para ver os detalhes de configuração, consulte [SSO e provisionamento de usuários](/pt-br/account/security/sso).
+
+<Card title="Próximo: Testes em áreas com login" icon="log-in" href="/pt-br/trust-center/authenticated-testing">
+  As duas formas de testar fluxos autenticados e como reconhecer os participantes de IA.
+</Card>

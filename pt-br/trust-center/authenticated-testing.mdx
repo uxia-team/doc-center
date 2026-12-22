@@ -1,0 +1,45 @@
+---
+title: "Testes em áreas com login"
+sidebarTitle: "Testes em áreas com login"
+description: "As duas formas de testar com a Uxia produtos que exigem credenciais, e como autorizar e reconhecer os participantes de IA."
+icon: "log-in"
+---
+
+Há duas formas de testar um produto que exige login. Você escolhe uma para cada teste.
+
+## Credenciais
+
+Você pode inserir credenciais na seção **Credentials** de um bloco de tarefa, criada especificamente para isso.
+
+- As credenciais são armazenadas com segurança e criptografadas em repouso.
+- Elas são descriptografadas somente nos casos em que são necessárias.
+- Recomendamos não inserir credenciais confidenciais ou potencialmente perigosas e trocá-las imediatamente após a conclusão do teste.
+
+Consulte [Credenciais dos participantes](/pt-br/tester-credentials) para ver como configurar.
+
+## Sessão de login interativa
+
+Você mesmo pode preparar o estado do teste pela interface da Uxia e fazer login como faria normalmente. Nós capturamos a sessão autenticada, portanto não armazenamos nenhuma credencial.
+
+Todos os participantes de IA do teste usam essa sessão autenticada. Ela é criptografada enquanto está armazenada e excluída automaticamente uma hora depois que você a salva.
+
+Consulte [Sessão de login interativa](/pt-br/tester-credentials#sessão-de-login-interativa) para ver como configurar.
+
+## Autorize e reconheça os participantes de IA
+
+Podemos compartilhar nossos endereços IP com você, para que sua equipe os inclua em uma lista de permissões e facilite a passagem dos participantes de IA por logins e proteções contra bots.
+
+Todas as solicitações de navegação dos participantes de IA levam os mesmos cabeçalhos, para que possam ser facilmente reconhecidas e detectadas nos seus logs e ferramentas de segurança.
+
+Para obter os endereços IP e os detalhes dos cabeçalhos, escreva para [hello@uxia.app](mailto:hello@uxia.app).
+
+## Configuração recomendada
+
+- Teste em um ambiente de staging ou UAT com dados sintéticos.
+- Use contas de teste dedicadas, somente com as permissões necessárias para a tarefa.
+
+Para mais orientações, consulte [IA responsável](/pt-br/trust-center/ai#configuração-recomendada).
+
+<Card title="Próximo: Proteção de dados" icon="database" href="/pt-br/trust-center/data-protection">
+  Residência, retenção e exclusão de dados, e seus direitos.
+</Card>

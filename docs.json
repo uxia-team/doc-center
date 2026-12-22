@@ -1126,6 +1126,224 @@
             "href": "https://platform.uxia.app"
           }
         }
+      },
+      {
+        "language": "pt-BR",
+        "tabs": [
+          {
+            "tab": "Central de ajuda",
+            "icon": "book-open",
+            "pages": [
+              {
+                "group": "Primeiros passos",
+                "icon": "rocket",
+                "expanded": true,
+                "pages": [
+                  "pt-br/introduction",
+                  "pt-br/quickstart",
+                  "pt-br/how-it-works"
+                ]
+              },
+              {
+                "group": "Testes não moderados",
+                "icon": "mouse-pointer-click",
+                "pages": [
+                  "pt-br/unmoderated-tests",
+                  "pt-br/build-your-test",
+                  {
+                    "group": "Recrutar participantes",
+                    "pages": [
+                      "pt-br/recruit-participants",
+                      "pt-br/ai-participants",
+                      "pt-br/test-links",
+                      "pt-br/human-panel"
+                    ]
+                  },
+                  {
+                    "group": "Analisar resultados",
+                    "pages": [
+                      "pt-br/analyze-results",
+                      "pt-br/human-insights",
+                      "pt-br/ask-ai",
+                      "pt-br/chat-with-testers",
+                      "pt-br/share-and-export"
+                    ]
+                  },
+                  "pt-br/ab-variants"
+                ]
+              },
+              {
+                "group": "Blocos",
+                "icon": "blocks",
+                "pages": [
+                  {
+                    "group": "Bloco de tarefa",
+                    "icon": "mouse-pointer-click",
+                    "pages": [
+                      "pt-br/task-block",
+                      "pt-br/source",
+                      "pt-br/media-canvas",
+                      "pt-br/mission",
+                      "pt-br/test-scenario",
+                      "pt-br/stop-condition",
+                      "pt-br/research-goal",
+                      "pt-br/sus",
+                      "pt-br/uxia-q-score",
+                      "pt-br/tester-credentials",
+                      "pt-br/tester-files",
+                      "pt-br/unsupported-flows",
+                      {
+                        "group": "Resultados da tarefa",
+                        "pages": [
+                          "pt-br/results",
+                          "pt-br/test-transcripts",
+                          "pt-br/analytics",
+                          "pt-br/benchmark-results"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "Bloco de pesquisa",
+                    "icon": "clipboard-list",
+                    "pages": [
+                      "pt-br/survey-block",
+                      "pt-br/question-types",
+                      "pt-br/survey-results"
+                    ]
+                  },
+                  {
+                    "group": "Bloco de card sorting",
+                    "icon": "layers",
+                    "pages": [
+                      "pt-br/card-sorting",
+                      "pt-br/card-sorting-results"
+                    ]
+                  },
+                  {
+                    "group": "Bloco de verificação de acessibilidade",
+                    "icon": "person-standing",
+                    "pages": [
+                      "pt-br/accessibility-block",
+                      "pt-br/wcag-conformance-level",
+                      "pt-br/frame-upload",
+                      {
+                        "group": "Resultados de acessibilidade",
+                        "pages": [
+                          "pt-br/criteria-evaluation",
+                          "pt-br/vision-simulation"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Testes moderados por IA",
+                "icon": "mic",
+                "pages": [
+                  "pt-br/ai-moderated-tests"
+                ]
+              },
+              {
+                "group": "Públicos",
+                "icon": "users-round",
+                "pages": [
+                  "pt-br/audiences/overview",
+                  "pt-br/audiences/building-an-audience",
+                  "pt-br/audiences/enrichment"
+                ]
+              },
+              "pt-br/account/projects",
+              {
+                "group": "Conta e planos",
+                "icon": "settings",
+                "pages": [
+                  "pt-br/account/plans-and-credits",
+                  "pt-br/account/workspaces",
+                  "pt-br/account/people",
+                  "pt-br/account/usage"
+                ]
+              },
+              {
+                "group": "Integrações",
+                "icon": "plug",
+                "pages": [
+                  "pt-br/integrations/overview",
+                  "pt-br/integrations/figma",
+                  "pt-br/integrations/enterprise-auth",
+                  "pt-br/integrations/webhooks",
+                  "pt-br/integrations/jira",
+                  "pt-br/integrations/notion",
+                  "pt-br/integrations/linear",
+                  "pt-br/integrations/slack",
+                  {
+                    "group": "MCP",
+                    "pages": [
+                      "pt-br/integrations/mcp",
+                      "pt-br/guides/claude-code",
+                      "pt-br/guides/chatgpt-codex",
+                      "pt-br/guides/lovable",
+                      "pt-br/guides/antigravity",
+                      "pt-br/guides/cursor",
+                      "pt-br/guides/microsoft-copilot"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Segurança",
+                "icon": "shield-check",
+                "pages": [
+                  "pt-br/account/security/data-privacy",
+                  "pt-br/account/security/ai-participant-restrictions",
+                  "pt-br/account/security/sso",
+                  "pt-br/account/security/policies"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Central de confiança",
+            "icon": "shield-check",
+            "groups": [
+              {
+                "group": "Central de confiança",
+                "pages": [
+                  "pt-br/trust-center/overview",
+                  "pt-br/trust-center/compliance",
+                  "pt-br/trust-center/documents"
+                ]
+              },
+              {
+                "group": "Segurança",
+                "pages": [
+                  "pt-br/trust-center/controls",
+                  "pt-br/trust-center/identity-access",
+                  "pt-br/trust-center/authenticated-testing",
+                  "pt-br/trust-center/incident-response"
+                ]
+              },
+              {
+                "group": "Privacidade e IA",
+                "pages": [
+                  "pt-br/trust-center/data-protection",
+                  "pt-br/trust-center/ai",
+                  "pt-br/trust-center/subprocessors",
+                  "pt-br/trust-center/human-participants"
+                ]
+              }
+            ]
+          }
+        ],
+        "navbar": {
+          "links": [],
+          "primary": {
+            "type": "button",
+            "label": "Começar",
+            "href": "https://platform.uxia.app"
+          }
+        }
       }
     ]
   },

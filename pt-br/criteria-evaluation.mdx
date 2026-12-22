@@ -1,0 +1,90 @@
+---
+title: "Avaliação de critérios"
+description: "Consulte os resultados da verificação de acessibilidade por frame, filtre os critérios da WCAG e avance nas correções e na verificação manual."
+---
+
+Quando a auditoria terminar, abra a fase **Analyze** e selecione o bloco de verificação de acessibilidade na barra lateral. O bloco tem duas abas: **Results**, explicada aqui, e [**Vision Simulation**](/pt-br/vision-simulation).
+
+## Escolha um frame
+
+As miniaturas dos seus frames ficam na parte superior. Clique em uma para selecioná-la; o resumo e a tabela passam a mostrar os resultados só daquele frame. Clique de novo na miniatura selecionada para abrir uma prévia maior.
+
+Se um frame não for uma interface digital, a Uxia o ignora e mostra um aviso no lugar dos resultados: **Photograph Detected**, **Artwork Detected**, **Document Detected** ou **Non-UI Content Detected**.
+
+## O cartão de resumo
+
+O cartão de resumo no cabeçalho do bloco mostra **Conformance Level Tested**, por exemplo *A & AA*, seguido de três contagens:
+
+| Status | Significado |
+|---|---|
+| **Passed** | O critério é atendido ou não se aplica a este frame |
+| **Failed** | O critério não é atendido |
+| **Review** | Uma pessoa precisa checar o critério para confirmar a conformidade |
+
+Clique em uma contagem para filtrar a tabela por aquele status. Clique de novo para limpar o filtro. O ícone de informação ao lado das contagens mostra quantos itens Failed e Review se enquadram em cada **Review Scope**. Quando todos os critérios do frame são atendidos, o cartão mostra **Fully Compliant** no lugar das contagens.
+
+## Filtre os critérios
+
+Acima da tabela:
+
+- **Search success criteria...** encontra critérios por código, nome, nível ou categoria.
+- **Status** filtra por Passed, Failed ou Review.
+- **Review Scope** filtra por **Design** ou **Code**.
+- **Level** filtra por A, AA ou AAA.
+
+O contador à direita mostra **Showing X of Y criteria**. Quando há filtros ativos, o cartão de resumo conta só os critérios correspondentes.
+
+## Leia a tabela
+
+| Coluna | O que mostra |
+|---|---|
+| **WCAG Code** | O número do critério, por exemplo 1.4.3 |
+| **Success Criterion** | O nome dele, por exemplo Contrast (Minimum) |
+| **WCAG Level** | A, AA ou AAA |
+| **Category** | O princípio da WCAG: Perceivable, Operable, Understandable ou Robust |
+| **Status** | Passed, Failed ou Review |
+| **Review Scope** | Onde está o problema ou a correção, para itens Failed e Review |
+
+**Review Scope** indica quem deve agir. **Design** significa que o problema ou a correção está na camada de design: layout, contraste, textos, tamanhos. **Code** significa que está na implementação: semântica, rótulos, comportamento do teclado. Alguns critérios precisam de revisão nos dois.
+
+## Abra um critério
+
+Clique em uma linha, ou em **See More**, para abrir o painel **Success criterion details**. Ele mostra:
+
+- Uma descrição do critério em linguagem simples, com status, nível, escopo e categoria.
+- O frame. Se a Uxia localizou os elementos envolvidos, ative **Show Affected Elements** para destacá-los com um contorno. Clique no frame para ampliá-lo.
+- **How To Fix** para um critério Failed, **How To Verify** para um em Review ou **Guidance** para um que foi atendido. Quando disponíveis, os **Findings:** da Uxia para este frame aparecem primeiro.
+- Uma **Checklist** com as etapas para corrigir ou verificar o critério.
+- Um **Contrast Checker** para os critérios de contraste (1.4.3, 1.4.6 e 1.4.11). Selecione no frame a cor do texto ou do elemento e a cor de fundo, ou digite os códigos hexadecimais. O verificador mostra a taxa de contraste, **Pass** ou **Fail**, e a taxa exigida.
+- **WCAG Criteria**, que abre a explicação do critério no W3C.
+
+<Tip>
+  O Contrast Checker aplica o requisito para texto de tamanho normal. Texto grande só precisa de 3:1 no nível AA e de 4,5:1 no nível AAA.
+</Tip>
+
+## Marque critérios como atendidos
+
+Depois de checar por conta própria um item Failed ou Review, marque-o como atendido de uma destas formas:
+
+- Clique em **Mark as Passed** na linha da tabela ou no painel.
+- Marque todos os itens da **Checklist** no painel. A Uxia confirma com *"All verification items completed. Success criteria passed!"*
+
+O critério passa a aparecer como **Manually Verified** no painel. Para desfazer, clique em **Reset Status**. As alterações manuais se aplicam só ao frame selecionado e são salvas com os resultados.
+
+<Tip>
+  Use os resultados como um checklist. Resolva primeiro os itens **Failed** e depois divida os itens **Review** entre design e engenharia usando as etiquetas de escopo.
+</Tip>
+
+## Compartilhe e discuta os resultados
+
+- As pessoas que abrem um [link de resultados compartilhado](/pt-br/share-and-export) veem os mesmos resultados, em modo somente leitura. Elas não podem marcar critérios nem os itens do checklist.
+- O relatório em PDF (planos Pro e Custom) pode incluir a auditoria. Por padrão, ele lista os itens Failed e Review.
+- O [Ask AI](/pt-br/ask-ai) pode responder a perguntas sobre a auditoria e incluir links para critérios específicos. Clique no cartão de um critério para abrir os detalhes dele.
+
+<Note>
+  **Fully Compliant** significa que todos os critérios que a Uxia avaliou foram atendidos naquele frame. Não é uma auditoria legal nem uma certificação.
+</Note>
+
+<Card title="Próximo: Simulação de visão" icon="arrow-right" href="/pt-br/vision-simulation">
+  Veja como seus frames se saem em diferentes condições de visão.
+</Card>

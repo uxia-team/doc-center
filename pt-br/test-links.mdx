@@ -1,0 +1,95 @@
+---
+title: "Links de teste"
+description: "Convide seus próprios participantes com um link de teste, escolha as opções de gravação e idioma e veja como é a experiência deles."
+---
+
+Os links de teste trazem seus próprios participantes para um teste: clientes, usuários, um painel que você gerencia ou colegas. Envie o link por qualquer canal, como e-mail, Slack ou uma newsletter. Os participantes não precisam de conta, e os participantes humanos custam 0 créditos.
+
+Os links de teste estão disponíveis nos planos pagos. Os participantes fazem os mesmos blocos que seus [participantes de IA](/pt-br/ai-participants), então você pode comparar os dois grupos em [Analyze](/pt-br/analyze-results).
+
+<Note>
+  No plano Starter, você pode criar links de teste, mas os resultados humanos não estão incluídos. O Pro mostra as 10 primeiras sessões por teste, e o Custom mostra todas. Consulte [Resultados de participantes humanos](/pt-br/human-insights#limites-por-plano).
+</Note>
+
+## Criar um link de teste
+
+<Steps>
+  <Step title="Abra Test links">
+    Na fase [Recruit](/pt-br/recruit-participants), clique em **Test links** e depois em **Create link**.
+  </Step>
+  <Step title="Configure o link">
+    Em **Create Test Link**, dê ao link um **Link name**, como *Público da newsletter*, e escolha as configurações abaixo. Depois, clique em **Create**.
+  </Step>
+  <Step title="Compartilhe o link">
+    Clique em **Copy link** e envie o link aos participantes. Use **Preview** para testar você mesmo a experiência do participante; as sessões de pré-visualização não são salvas.
+  </Step>
+</Steps>
+
+Crie um link por grupo ou canal, até 10 links por teste. Cada link tem suas próprias configurações, e em Analyze você pode filtrar os resultados por link.
+
+## Configurações do link
+
+| Configuração | O que faz |
+|---|---|
+| **Link name** | Identifica o link em Recruit e no filtro de Analyze. Obrigatório. |
+| **Show interactive areas after an invalid click** | Destaca as áreas clicáveis quando um participante clica fora delas. Aparece em protótipos multimídia com áreas interativas. Ativada por padrão. |
+| **Face camera** | *"Screen recording is always required. Enable this to also require face camera permission before participants can start."* |
+| **Default language** | O idioma que os participantes veem. A Uxia traduz suas tarefas, cenários e perguntas automaticamente. Escolha entre inglês, espanhol, coreano, alemão, francês, chinês, português (Brasil), português (Portugal) e italiano. |
+| **Participants can choose language in the session** | Adiciona um seletor de idioma à tela de boas-vindas. |
+
+Se estiver disponível no seu espaço de trabalho, **Allow 3rd Party human participants** permite que participantes de um painel de recrutamento externo registrem a conclusão do teste. Cole o **Completion link** do seu recrutador, e os participantes verão um botão **Confirm your participation** ao terminar.
+
+## Gerenciar seus links
+
+A tabela **Test links** mostra **Link**, **Default language**, **Status** e a configuração de **Face camera** de cada link. No menu **…** de um link:
+
+- **Stop** encerra o link. Os participantes que o abrirem verão *"This test is unavailable"* e *"No longer accepting responses."*
+- **Activate** reabre um link encerrado.
+- **Edit settings** altera as configurações do link. As alterações valem para participantes futuros.
+
+Se seu teste tiver [variantes A/B](/pt-br/ab-variants), cada link terá uma URL por variante.
+
+## A experiência do participante
+
+Os participantes precisam de um navegador para computador compatível com gravação de tela.
+
+<Steps>
+  <Step title="Boas-vindas e consentimento">
+    Os participantes escolhem um idioma, se o link permitir. Eles aceitam os Terms & Conditions e confirmam que a tela, o microfone e a câmera podem ser gravados.
+  </Step>
+  <Step title="Antes de começar">
+    Eles leem duas instruções curtas: **Think out loud** e **Device & permissions**.
+  </Step>
+  <Step title="Verificação do dispositivo">
+    Eles ligam o microfone e dizem algumas palavras para testá-lo, além da câmera, se **Face camera** estiver ativada. Depois, clicam em **Start test** e compartilham a tela. Testes com uma tarefa de site em produção exigem o compartilhamento da tela inteira.
+  </Step>
+  <Step title="Os blocos">
+    Os participantes passam pelos blocos em ordem. Em uma tarefa, eles leem as instruções e clicam em **Start task**; um site em produção abre em outra aba. Eles clicam em **Finish task** quando terminam ou em **Abandon task** para desistir. Pesquisas e benchmarks são respondidos na tela, e o card sorting é feito arrastando e soltando.
+  </Step>
+  <Step title="Teste concluído">
+    O upload da gravação é feito, e os participantes veem **Test completed**. Com um link de conclusão, eles também veem **Confirm your participation**.
+  </Step>
+</Steps>
+
+Bom saber:
+
+- As sessões têm limite de 60 minutos. Os participantes recebem um aviso quando faltam 5 minutos e 1 minuto; depois, a sessão é enviada automaticamente.
+- Os blocos de verificação de acessibilidade são ignorados. Eles não precisam de participantes.
+- O mesmo navegador não pode enviar um link de teste duas vezes. Uma segunda tentativa mostra *"This test was already submitted."*
+- No plano Custom, o logotipo da Uxia fica oculto na sessão.
+
+## O que é gravado
+
+- **Gravação de tela** do teste como o participante o vê.
+- **Áudio do microfone** com o que ele pensa em voz alta.
+- **Face camera**, quando exigida pelo link.
+- **Cliques e navegação** no seu protótipo.
+- **Transcrições**, geradas automaticamente a partir do áudio.
+
+<Tip>
+  No convite, peça aos participantes que usem um computador, informe quanto tempo o teste leva, aproximadamente, e sugira um lugar silencioso para pensar em voz alta. Isso evita gravações com falha ou sem som.
+</Tip>
+
+<Card title="Próximo: Resultados de participantes humanos" icon="arrow-right" href="/pt-br/human-insights">
+  Assista às gravações, leia as transcrições e analise os resultados humanos.
+</Card>

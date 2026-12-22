@@ -1,0 +1,126 @@
+---
+title: "Tarefa"
+description: "Escreva o campo Task: a única coisa concreta que os participantes tentam fazer em um bloco de tarefa, com dicas, avisos e um exemplo completo."
+---
+
+O campo **Task** (antes chamado de *mission*) é a única coisa concreta que os participantes tentam fazer. É o campo mais importante de um [bloco de tarefa](/pt-br/task-block): ele define o objetivo da sessão e mantém o feedback de cada participante focado e acionável.
+
+A tarefa é obrigatória e aceita até 500 caracteres. Quanto mais específica e detalhada ela for, mais os resultados se concentram no fluxo que você quer analisar.
+
+## Escreva uma única tarefa concreta
+
+Uma boa tarefa descreve um objetivo com um estado final claro:
+
+> _"Mude seu plano do gratuito para o premium usando um cartão de crédito."_
+
+> _"Encontre e compre dois ingressos para a sessão de hoje às 21h."_
+
+> _"Reserve uma mesa para dois no primeiro restaurante em Populares perto de você."_
+
+## Dicas para tarefas eficazes
+
+<Tip>
+  **Comece com um verbo de ação.** Cadastre-se, compre, reserve, faça upload, envie. Descreva o que realizar, não o que avaliar: evite verbos como "teste", "explore" ou "verifique".
+</Tip>
+
+<Tip>
+  **Indique um único alvo.** Se a tela puder mostrar vários itens que se encaixam, aponte para exatamente um: "o primeiro produto em Novidades", um item pelo nome ou um horário específico. Evite "qualquer produto".
+</Tip>
+
+<Tip>
+  **Priorize o objetivo, não os passos.** Escreva "Encontre um plano que caiba no seu orçamento e assine" em vez de "Clique em Preços, selecione Pro e preencha seus dados". Instruções passo a passo treinam os participantes a seguir orientações em vez de revelar onde seu design falha.
+</Tip>
+
+<Tip>
+  **Não diga aos participantes como dar feedback.** Os participantes de IA já compartilham pensamentos, reações e feedback ao longo de cada sessão, então frases como "pense em voz alta" ou "compartilhe sua primeira impressão" são removidas antes da execução do teste.
+
+  Em vez de: "Dê uma olhada rápida na página, compartilhe sua primeira impressão, depois compre um notebook e conte o que está pensando."
+
+  Escreva: "Compre o primeiro notebook do catálogo de notebooks."
+
+  Para pedir opiniões, adicione um [bloco de pesquisa](/pt-br/survey-block) depois da tarefa.
+</Tip>
+
+<Tip>
+  **Evite linguagem que induza a resposta.** Não mencione elementos da interface ("clique no botão azul"), não insinue um caminho correto ("encontre o jeito fácil de…") nem sinalize o que os participantes devem sentir ("repare como é simples…"). Uma redação neutra é tudo.
+</Tip>
+
+## Um objetivo por tarefa
+
+Tarefas compostas geram resultados confusos. Para testar vários fluxos, adicione um bloco de tarefa para cada um: até 3 em um teste nos planos pagos e 1 no plano Free. Quando uma tarefa de site em produção ou de protótipo do Figma usa a mesma URL de uma anterior, você pode ativar **Continue from where participants left the previous task** para que os participantes continuem de onde pararam.
+
+## Refine com o botão Tips
+
+Os campos **Task**, **Scenario** e **Stop condition** têm, cada um, um botão **Tips**: o ícone de varinha no canto superior direito do campo.
+
+<Steps>
+  <Step title="Escreva uma primeira versão">
+    As dicas precisam de pelo menos 15 caracteres de texto.
+  </Step>
+  <Step title="Clique em Tips">
+    A Uxia sugere versões reescritas e explica o que cada uma melhora. Use as setas para navegar entre elas.
+  </Step>
+  <Step title="Aplique uma delas">
+    Clique em **Use this version** para substituir seu texto ou feche as sugestões para manter o seu. Para receber novas dicas, edite o texto primeiro.
+  </Step>
+</Steps>
+
+## Avisos abaixo da tarefa
+
+Nas tarefas de site em produção e de protótipo do Figma, a Uxia mostra um aviso abaixo do campo **Task** quando seu texto menciona:
+
+- um login social, que os participantes de IA não conseguem concluir;
+- um fluxo de cadastro ou registro, que não pode exigir códigos de verificação, e-mails de validação nem 2FA;
+- instruções para pensar em voz alta ou dar feedback (na tarefa ou na condição de parada), que são removidas antes da execução do teste.
+
+Clique em **Learn more** no aviso para ver uma breve explicação ou consulte [Fluxos que os participantes de IA não conseguem concluir](/pt-br/unsupported-flows) para conhecer alternativas.
+
+## Exemplo
+
+Suponha que seu objetivo de negócio seja:
+
+> **_"Entender se os clientes conseguem contratar com sucesso um novo plano de celular."_**
+
+Pode ser tentador testar a jornada inteira com uma só tarefa:
+
+<Warning>
+  **Ampla demais**
+
+  _"Encontre um plano de celular que atenda às suas necessidades, contrate-o e fale com o suporte se tiver alguma dúvida."_
+</Warning>
+
+Embora pareça uma jornada de cliente realista, ela combina várias tarefas:
+
+- Encontrar o plano certo
+- Concluir a compra
+- Pedir ajuda
+
+Se os participantes tiverem dificuldade, será muito mais difícil saber qual parte da experiência causou o atrito.
+
+Em vez disso, divida o objetivo em blocos de tarefa separados no mesmo teste:
+
+**Bloco de tarefa 1: Encontrar um plano adequado**
+
+<Check>
+  _"Encontre um plano de celular que inclua cerca de 10 GB de dados por mês e adicione-o ao carrinho."_
+</Check>
+
+**Bloco de tarefa 2: Contratar o plano**
+
+<Check>
+  _"Compre o plano de celular que está no carrinho e adicione mais um produto ao pedido."_
+</Check>
+
+Ative **Continue from where participants left the previous task** aqui, para que os participantes mantenham o plano que adicionaram ao carrinho.
+
+**Bloco de tarefa 3: Obter ajuda**
+
+<Check>
+  _"Descubra como entrar em contato com o atendimento ao cliente para tirar uma dúvida sobre sua assinatura."_
+</Check>
+
+Cada tarefa mede um objetivo claro do usuário. Isso facilita a interpretação dos resultados e mostra exatamente onde os participantes encontram atrito.
+
+<Card title="Próximo: Cenário" icon="arrow-right" href="/pt-br/test-scenario">
+  Dê à tarefa um contexto plausível para que os participantes se comportem como usuários reais.
+</Card>

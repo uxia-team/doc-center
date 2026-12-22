@@ -1,0 +1,95 @@
+---
+title: "Conecte a Uxia ao Microsoft Copilot via MCP"
+sidebarTitle: "Microsoft Copilot"
+description: "Adicione a Uxia a um agente do Copilot Studio via MCP e use-o no Microsoft 365 Copilot e no Teams para criar testes e consultar resultados."
+---
+
+import { RegionalUrl } from "/snippets/regional-url.jsx";
+
+O Microsoft Copilot se conecta a servidores MCP por meio de agentes que você cria no [Microsoft Copilot Studio](https://copilotstudio.microsoft.com). Adicione a Uxia como ferramenta em um agente do Copilot Studio e use esse agente no Microsoft 365 Copilot e no Microsoft Teams para criar testes, conferir o andamento e levar os resultados da Uxia para suas conversas.
+
+## Antes de começar
+
+Você precisa de:
+
+- Uma conta da Uxia. Os créditos e os [limites do plano](/pt-br/account/plans-and-credits) do seu espaço de trabalho se aplicam a tudo o que o Copilot criar ou lançar.
+- Acesso ao Copilot Studio, com permissão para criar ou editar um agente.
+- Para usar o agente no Microsoft 365 Copilot, uma licença do Microsoft 365 Copilot.
+
+<Note>
+  O Copilot Studio se conecta a servidores MCP por meio de conectores do Power Platform. Se a sua organização tiver políticas de dados para conectores, talvez seu administrador precise permitir a conexão com a Uxia.
+</Note>
+
+## Adicionar a Uxia ao seu agente
+
+<Steps>
+  <Step title="Abra o assistente de integração do MCP">
+    No Copilot Studio, abra seu agente e acesse a página **Tools** dele. Selecione **Add a tool**, depois **New tool** e então **Model Context Protocol**.
+  </Step>
+  <Step title="Insira os detalhes do servidor da Uxia">
+    Preencha os campos obrigatórios:
+
+    | Campo | Valor |
+    | --- | --- |
+    | **Server name** | `Uxia` |
+    | **Server description** | `Creates and launches Uxia usability tests, manages audiences, and reads test results, insights, and transcripts.` |
+    | **Server URL** | <RegionalUrl value="https://platform.uxia.app/api/mcp-v2/mcp" /> |
+
+    O Copilot usa a descrição para decidir quando chamar a Uxia, então mantenha-a clara e específica.
+  </Step>
+  <Step title="Configure a autenticação">
+    Selecione **OAuth 2.0** como tipo de autenticação e **Dynamic discovery** como tipo de OAuth 2.0. A Uxia oferece suporte ao registro dinâmico de clientes, então não há mais nada para preencher. Selecione **Create** e depois **Next**.
+  </Step>
+  <Step title="Conecte e adicione a Uxia ao agente">
+    Na caixa de diálogo **Add tool**, selecione **Create a new connection**. Uma janela do navegador será aberta: entre na Uxia e clique em **Authorize**. Depois, selecione **Add to agent**.
+  </Step>
+  <Step title="Escolha quais ferramentas da Uxia o agente pode usar (opcional)">
+    Na aba **Tools** do agente, selecione **Uxia** para ver as ferramentas que ela oferece. Todas as ferramentas vêm ativadas por padrão. Para limitar o agente (por exemplo, para que ele apenas consulte resultados), desative **Allow all** e desative as ferramentas de que você não precisa.
+  </Step>
+</Steps>
+
+Teste o agente no chat de teste do Copilot Studio antes de compartilhá-lo. Peça algo como *"Liste meus cinco testes mais recentes da Uxia."*
+
+## Usar a Uxia no Microsoft 365 Copilot e no Teams
+
+<Steps>
+  <Step title="Publique seu agente">
+    Publique o agente no Copilot Studio. Você precisa publicá-lo pelo menos uma vez para que ele fique disponível no Teams e no Microsoft 365 Copilot.
+  </Step>
+  <Step title="Adicione o canal Teams and Microsoft 365 Copilot">
+    Selecione **Channels** no menu superior e depois o bloco **Teams and Microsoft 365 Copilot**. Confira se **Make agent available in Microsoft 365 Copilot** está selecionado e selecione **Add channel**.
+  </Step>
+  <Step title="Instale o agente">
+    No mesmo painel, selecione **See agent in Teams** e depois **Add**.
+  </Step>
+  <Step title="Comece a fazer perguntas">
+    No Microsoft 365 Copilot, digite **@**, escolha seu agente e faça perguntas sobre seus testes da Uxia, por exemplo:
+
+    - _"Resuma os insights do teste do fluxo de checkout."_
+    - _"Quais são os maiores problemas de usabilidade no meu último teste?"_
+    - _"Crie um teste na Uxia para o fluxo de cadastro em www.example.com com 5 participantes de IA."_
+  </Step>
+</Steps>
+
+<Note>
+  Por padrão, o Copilot Studio usa **end user credentials**: cada pessoa que usa o agente entra na Uxia com a própria conta na primeira vez que o agente chama a Uxia e só vê os espaços de trabalho a que tem acesso na Uxia. Mantenha esse padrão se você compartilhar o agente com sua equipe.
+</Note>
+
+## O que você pode fazer com a Uxia no Microsoft Copilot
+
+- Criar um teste para um fluxo e lançá-lo depois que você aprovar o custo em créditos. Lançar um teste consome créditos, então o agente mostra uma prévia do custo e pede sua aprovação antes.
+- Conferir o andamento de um teste e seus créditos restantes.
+- Resumir insights, pontuações de benchmarks e respostas de pesquisas.
+- Trazer citações e transcrições de participantes para uma conversa ou um chat do Teams.
+- Comparar o feedback de vários testes para identificar padrões recorrentes.
+
+## Solução de problemas
+
+- **A Uxia não aparece como ferramenta.** Confirme que a URL do servidor é exatamente <RegionalUrl value="https://platform.uxia.app/api/mcp-v2/mcp" /> e que as políticas de dados da sua organização permitem a conexão.
+- **A opção Model Context Protocol não está disponível.** Talvez o assistente de integração do MCP ainda não esteja habilitado no seu ambiente do Copilot Studio. Entre em contato com seu administrador da Microsoft.
+- **Você precisa entrar novamente.** Sua autorização da Uxia expirou ou foi revogada. Entre na Uxia e clique em **Authorize** outra vez.
+- **O agente no Teams não reflete suas últimas alterações.** Publique o agente novamente no Copilot Studio e digite **Start over** no chat para começar uma nova conversa.
+
+<Card title="Primeiros passos com o MCP" icon="plug" href="/pt-br/integrations/mcp">
+  Saiba mais sobre o acesso ao MCP da Uxia, os clientes compatíveis e a configuração geral.
+</Card>

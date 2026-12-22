@@ -1,0 +1,83 @@
+---
+title: "Recrutar participantes"
+sidebarTitle: "Visão geral"
+description: "Escolha participantes de IA, links de teste ou um painel humano e lance seu teste. Veja o que a revisão verifica antes de os participantes de IA começarem."
+---
+
+É na fase **Recruit** que você decide quem faz seu teste. Para abri-la, clique em **Start recruiting** em Build. A Uxia verifica seus blocos primeiro; se faltar um campo obrigatório, ela leva você ao primeiro problema. A etapa **Recruit** no cabeçalho fica desativada até que o teste tenha pelo menos um bloco.
+
+Quando você vem de Build, a visualização de participantes de IA abre primeiro. Se você quer apenas pessoas, clique em **Recruit human participants only** para ir aos métodos de recrutamento.
+
+## Escolher um método de recrutamento
+
+| Método | O que faz | Custo | Planos |
+|---|---|---|---|
+| [**AI participants**](/pt-br/ai-participants) | Execute seus testes com participantes sintéticos dos seus [públicos](/pt-br/audiences/overview). | Créditos, por bloco | Todos os planos |
+| [**Test links**](/pt-br/test-links) | Envie um link para pessoas com quem você já tem contato, por qualquer canal que você use. | 0 créditos | Planos pagos |
+| [**Human panel**](/pt-br/human-panel) | Solicite participantes pré-selecionados para seu teste. Nossa equipe entra em contato com os preços. | Preço definido pela nossa equipe | Planos pagos |
+
+Você pode combinar métodos no mesmo teste. Por exemplo, use participantes de IA para obter feedback rápido e compartilhe um link de teste com seus clientes. Cada método tem sua própria linha no resumo, e os resultados de IA e de pessoas ficam separados em [Analyze](/pt-br/analyze-results).
+
+<Note>
+  No plano Free, os links de teste e o painel humano ficam bloqueados. Ao selecionar qualquer um deles, a tela **Upgrade to recruit human participants** é aberta.
+</Note>
+
+## Resumo
+
+Abaixo dos cards de métodos, **Summary** lista cada método que você iniciou, com **Participants**, **Audiences / links**, **Status** e **Credits**. Até você iniciar um, aparece a mensagem *"Choose from the methods above to start collecting insights."*
+
+- **AI participants** passa de **Not launched** para **Checking test setup** e **Processing** até chegar a **Completed** ou **Failed**. Os créditos mostram o custo da execução.
+- **Test links** mostra **Active** ou **Stopped**, o número de sessões concluídas e **0 credits**.
+- **Human panel** mostra **Requested** e **Pricing by our team**.
+
+Cada linha tem um link **Go to analyze**. O rodapé mostra **Total credits** e **Credits after test**. Nos planos pagos, clique nos créditos na linha de participantes de IA para ver o custo de cada bloco.
+
+### Testes só de acessibilidade
+
+Uma [verificação de acessibilidade](/pt-br/accessibility-block) não precisa de participantes. Se ela for o único bloco do teste, Recruit mostra *"This test only contains an accessibility block, so recruiting testers is not necessary."* Os cards de métodos ficam desativados, e o resumo mostra o custo dos frames (10 créditos por frame). Clique em **Go to analyze** para executar a verificação.
+
+## Lançamento
+
+- Os **participantes de IA** começam quando você clica em **Launch test**, após uma rápida revisão do teste.
+- Os **links de teste** coletam respostas assim que você os cria, sem lançamento nem revisão.
+- As solicitações de **painel humano** chegam à nossa equipe quando você clica em **Send Request**.
+
+Depois que os participantes de IA são lançados, os blocos e os públicos do teste ficam bloqueados. Você ainda pode criar links de teste para o mesmo teste.
+
+## Revisão do teste
+
+A qualidade dos resultados depende da configuração por trás deles. Uma tarefa vaga, um cenário com texto provisório ou uma tela inutilizável enfraquece todas as descobertas seguintes. Por isso, antes de qualquer participante de IA começar, a Uxia revisa seu teste.
+
+<Steps>
+  <Step title="Verificação da configuração do teste">
+    Uma caixa de diálogo com o título **Checking test setup…** lista cada bloco. Cada um passa de **Checking…** para **Complete**, ou para **Needs changes** se a Uxia encontrar um problema.
+  </Step>
+  <Step title="Aprovado">
+    Se todos os blocos passarem, você verá **Test confidence approved** e *"Everything is ready. Starting your test…"*. Os participantes de IA começam, e o resumo mostra o progresso deles.
+  </Step>
+  <Step title="Problemas encontrados">
+    Se algo precisar de ajustes, a caixa de diálogo **Test review** lista *"Some issues to fix before launching:"* por bloco. Clique em **Fix in Build** para voltar a Build com os blocos afetados destacados ou em **Cancel** para continuar em Recruit. Nada é executado, e os créditos do lançamento são devolvidos.
+  </Step>
+</Steps>
+
+O que a revisão verifica:
+
+| Bloco | Verificações |
+|---|---|
+| [Tarefa](/pt-br/task-block) | A [tarefa](/pt-br/mission), o [cenário](/pt-br/test-scenario) e a [condição de parada](/pt-br/stop-condition) estão preenchidos e fazem sentido, sem texto provisório. Um site em produção tem uma URL válida. As telas do protótipo são imagens compatíveis, nítidas o suficiente para testar e coerentes com as instruções. |
+| [Pesquisa](/pt-br/survey-block) | Todas as perguntas e opções de resposta são textos compreensíveis. |
+| [Verificação de acessibilidade](/pt-br/accessibility-block) | Cada frame é uma imagem PNG, JPEG, WebP ou GIF que mostra uma interface de usuário. |
+| [Card sorting](/pt-br/card-sorting), benchmarks | Não são revisados. |
+
+<Tip>
+  Passar na revisão significa que sua configuração é utilizável, não que ela é perfeita. Escreva a tarefa como uma ação concreta e o cenário como a motivação do participante. Quanto mais claras forem as instruções, mais você poderá confiar no que os participantes fazem com elas.
+</Tip>
+
+<CardGroup cols={2}>
+  <Card title="Participantes de IA" icon="bot" href="/pt-br/ai-participants">
+    Escolha públicos, defina o número de participantes e lance o teste.
+  </Card>
+  <Card title="Analisar resultados" icon="chart-bar" href="/pt-br/analyze-results">
+    Acompanhe os resultados à medida que chegam.
+  </Card>
+</CardGroup>

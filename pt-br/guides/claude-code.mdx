@@ -1,0 +1,68 @@
+---
+title: "Claude"
+sidebarTitle: "Claude"
+description: "Conecte a Uxia ao Claude Code e ao Claude Desktop via MCP para criar testes e consultar resultados no Claude."
+---
+
+import { RegionalUrl } from "/snippets/regional-url.jsx";
+
+## Claude Code
+
+### Configuração
+
+1. Execute o seguinte comando no seu terminal para registrar o servidor MCP da Uxia:
+   <RegionalUrl block value={"claude mcp add uxia --scope user --transport http https://platform.uxia.app/api/mcp-v2/mcp"} />
+
+   <Visibility for="agents">
+   Use the endpoint for the account region: US uses `https://platform.uxia.app`; EU uses `https://eu.uxia.app`.
+   ```bash
+   claude mcp add uxia --scope user --transport http https://platform.uxia.app/api/mcp-v2/mcp
+   ```
+   </Visibility>
+
+Inicie uma nova sessão do Claude Code no seu terminal. Na lista de servidores MCP, selecione **Uxia**.
+
+```bash
+claude /mcp
+```
+
+1. Selecione **Authenticate**.
+2. Uma janela do navegador será aberta automaticamente. Entre com sua conta da Uxia para autorizar o acesso.
+
+### Uso
+
+Depois de conectar, você pode pedir ao Claude para executar ações diretamente na Uxia:
+
+```plaintext
+Crie um novo teste para testar meu novo app em www.example.com
+```
+
+## Claude Desktop
+
+### Configuração
+
+1. No Claude Desktop, acesse **Customize \> Connectors**.
+2. Clique no ícone **\+**.
+3. Clique em **Add custom connector**.
+4. Digite **Uxia** como nome.
+5. Cole a URL do servidor:
+   <RegionalUrl block value={"https://platform.uxia.app/api/mcp-v2/mcp"} />
+
+   <Visibility for="agents">
+   Use the endpoint for the account region: US uses `https://platform.uxia.app`; EU uses `https://eu.uxia.app`.
+   ```plaintext
+   https://platform.uxia.app/api/mcp-v2/mcp
+   ```
+   </Visibility>
+6. Clique em **Add**.
+7. No primeiro uso, uma janela do navegador será aberta automaticamente. Entre com sua conta da Uxia para autorizar o acesso.
+
+Se o seu espaço de trabalho do Claude estiver em um plano Team ou Enterprise, talvez você precise pedir ao administrador ou proprietário desse espaço de trabalho que habilite o conector MCP da Uxia para sua equipe. Você encontra mais informações [nesta página de suporte do Claude](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
+
+### Uso
+
+Depois de conectar, você pode pedir ao Claude para conversar diretamente com a Uxia:
+
+```plaintext
+Crie um novo teste para testar meu novo app em www.example.com
+```

@@ -1,0 +1,66 @@
+---
+title: "Simulação de visão"
+description: "Compare seus frames lado a lado com daltonismo, visão embaçada e perda de campo visual para verificar se o design continua funcionando."
+---
+
+A aba **Vision Simulation** mostra o mesmo frame em duas condições de visão, lado a lado. Use-a para verificar se o seu design continua comunicando quando a percepção muda. É a forma mais rápida de identificar significados transmitidos só pela cor ou um contraste que desaparece para parte dos seus usuários.
+
+Ela fica ao lado de **Results** no bloco de verificação de acessibilidade, na fase **Analyze**.
+
+## Compare duas condições
+
+<Steps>
+  <Step title="Escolha um frame">
+    Clique em uma miniatura numerada na parte superior para escolher o frame que quer simular.
+  </Step>
+  <Step title="Escolha uma condição para cada painel">
+    Cada painel tem seu próprio menu suspenso de condições. O painel esquerdo começa em **Normal Vision** e o direito em **Red-Blind**, então você parte de uma referência ao lado de uma simulação.
+  </Step>
+  <Step title="Ajuste a intensidade">
+    Arraste o controle deslizante **Severity**, ao lado do menu suspenso, para deixar a condição mais leve ou mais forte, de 1% a 100%. Cada painel começa em 50%. O controle fica desativado em **Normal Vision**.
+  </Step>
+  <Step title="Olhe mais de perto">
+    Clique em uma imagem simulada para abri-la em tamanho real.
+  </Step>
+</Steps>
+
+Para comparar duas condições diretamente, defina uma simulação em cada painel, por exemplo **Red-Blind** ao lado de **Green-Blind**.
+
+## Condições
+
+| Grupo | Condição | O que simula |
+|---|---|---|
+| | **Normal Vision** | Percepção de cores padrão com total nitidez visual |
+| **Color Blindness** | **Red-Blind** | Protanopia: dificuldade para distinguir o vermelho do verde |
+| | **Green-Blind** | Deuteranopia, a forma mais comum de daltonismo |
+| | **Blue-Blind** | Tritanopia: dificuldade com o azul e o amarelo |
+| | **Total Color Blindness** | Acromatopsia: visão somente em escala de cinza |
+| **Clarity Issues** | **Cataracts** | Um cristalino opaco: visão embaçada e enevoada, com amarelamento |
+| | **Astigmatism** | Visão embaçada com imagens fantasma |
+| | **Presbyopia** | Perda do foco de perto relacionada à idade |
+| **Field Loss** | **Glaucoma** | Perda da visão periférica, como olhar por um túnel |
+| | **Macular Degeneration** | Perda da visão central, que afeta os detalhes |
+
+## O que observar
+
+- **Daltonismo.** Verifique se status, erros, links e séries de gráficos não dependem só da cor. Uma mensagem de erro em vermelho ainda deve ser entendida como erro em **Total Color Blindness**.
+- **Problemas de nitidez.** Verifique se textos pequenos, ícones finos e rótulos de baixo contraste continuam legíveis quando embaçados.
+- **Perda de campo visual.** Verifique onde ficam o conteúdo e as ações principais. Com **Glaucoma**, o conteúdo perto das bordas fica esmaecido. Com **Macular Degeneration**, é o centro da tela que fica esmaecido.
+- **Hierarquia.** Verifique se o elemento mais importante continua se destacando quando a cor e a nitidez mudam.
+
+Quando encontrar um problema, volte à aba **Results** e procure o critério relacionado, como *Use of Color* (1.4.1) ou *Contrast (Minimum)* (1.4.3). Consulte [Avaliação de critérios](/pt-br/criteria-evaluation).
+
+## Bom saber
+
+- As simulações são aproximações feitas para conscientizar. A experiência real dessas condições varia muito de pessoa para pessoa.
+- As simulações funcionam em frames de imagem. Os frames que a Uxia ignorou por não serem conteúdo de interface mostram o mesmo aviso que em **Results**.
+- A aba precisa de um navegador com WebGL. Se o WebGL não estiver disponível, a aba mostra **WebGL Required**. Tente outro navegador ou ative o WebGL nas configurações do seu navegador.
+
+<CardGroup cols={2}>
+  <Card title="Bloco de verificação de acessibilidade" icon="person-standing" href="/pt-br/accessibility-block">
+    O que a verificação de acessibilidade cobre e quando usá-la.
+  </Card>
+  <Card title="Avaliação de critérios" icon="list-checks" href="/pt-br/criteria-evaluation">
+    Consulte os resultados critério por critério.
+  </Card>
+</CardGroup>
