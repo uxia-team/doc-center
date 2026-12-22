@@ -1,0 +1,77 @@
+---
+title: "Frames"
+description: "Envie as telas que a verificação de acessibilidade audita, adicione URLs de página opcionais e lance a auditoria."
+---
+
+Frames são as telas que a Uxia audita. Você os adiciona no campo **Files** do [bloco de verificação de acessibilidade](/pt-br/accessibility-block). Cada arquivo vira um frame nos resultados.
+
+## Adicione arquivos
+
+Clique em **Add files** ou arraste e solte arquivos sobre o botão. Enquanto os arquivos são enviados, o botão mostra **Uploading…**. Permaneça na página até o envio terminar. Cada arquivo aparece então com uma miniatura, o nome e um campo **Optional URL**. Para remover um arquivo, clique no ícone de lixeira ao lado dele.
+
+| | Limite |
+|---|---|
+| Formatos | Capturas de tela da interface em PNG, JPEG, WebP ou GIF |
+| Tamanho do arquivo | Até 100 MB por arquivo |
+| Número de arquivos | Até 5 por teste (planos pagos) |
+| Nomes dos arquivos | Cada arquivo precisa de um nome único |
+| Mínimo | Pelo menos 1 arquivo |
+
+Se você selecionar mais arquivos do que cabem, a Uxia adiciona só a quantidade que couber. Quando você chega a 5 arquivos, o botão **Add files** desaparece.
+
+<Tip>
+  Envie telas representativas do fluxo real, em vez de mockups isolados e sem contexto.
+</Tip>
+
+<Warning>
+  O campo de envio também aceita arquivos de vídeo, mas eles não podem ser auditados: a verificação antes do lançamento pede que você os substitua por uma captura de tela da interface em formato PNG, JPEG, WebP ou GIF.
+</Warning>
+
+Cada arquivo custa 10 créditos, então envie apenas telas de uma interface digital. A Uxia ignora fotografias, obras de arte e documentos digitalizados, e mostra um aviso para eles nos resultados.
+
+## Adicione a URL de uma página (opcional)
+
+Se uma tela já existe como página web em produção, cole o endereço dela no campo **Optional URL** abaixo do arquivo. A Uxia então lê o HTML da página, além da imagem. Isso permite verificar critérios que uma captura de tela sozinha não consegue confirmar, como:
+
+- Se a página tem um título e um idioma declarado
+- Se as imagens têm alternativas em texto
+- Se os campos de formulário identificam sua finalidade
+
+Deixe o campo vazio para designs que ainda não estão em produção. A URL precisa começar com `http://` ou `https://`, e a página precisa estar acessível publicamente, porque a Uxia não consegue fazer login nela.
+
+## Mensagens de erro
+
+| Mensagem | O que fazer |
+|---|---|
+| *Upload an image or video file.* | O arquivo não está em um formato compatível. Exporte a tela como PNG, JPEG, WebP ou GIF. |
+| *Files must be 100MB or smaller.* | Comprima o arquivo ou exporte-o em um tamanho menor. |
+| *A file named "…" has already been added.* | Renomeie o arquivo ou remova primeiro o que já existe. |
+| *Enter a valid URL starting with http:// or https://.* | Corrija o endereço em **Optional URL** ou limpe o campo. |
+| *You need to add at least one file* | O bloco não tem arquivos. Adicione pelo menos um antes de clicar em **Start recruiting**. |
+
+## Execute a auditoria
+
+A forma de lançar depende do que mais há no teste.
+
+**O teste também tem blocos de tarefa, de pesquisa ou de card sorting.** Escolha seus participantes na fase Recruit, como de costume. A auditoria é executada quando você lança os participantes de IA, e os créditos dos frames são incluídos no total do lançamento. Os participantes humanos pulam o bloco, então, se você recrutar só participantes humanos, a auditoria não é executada. Consulte [Recrutar participantes](/pt-br/recruit-participants).
+
+**O teste contém só a verificação de acessibilidade.** Não há ninguém para recrutar, então os métodos de recrutamento ficam desativados.
+
+<Steps>
+  <Step title="Abra a fase Recruit">
+    Clique em **Start recruiting**. O **Summary** mostra *"This test only contains an accessibility block, so recruiting testers is not necessary."*
+  </Step>
+  <Step title="Confira o custo">
+    **Total credits** mostra o custo dos seus frames: 10 créditos por frame.
+  </Step>
+  <Step title="Lance">
+    Clique em **Go to analyze** na tabela de resumo. A Uxia verifica a configuração do teste e lança a auditoria. O status muda para **Processing**.
+  </Step>
+  <Step title="Abra os resultados">
+    Clique em **Go to analyze** de novo para abrir a fase Analyze. Enquanto a Uxia trabalha, o bloco mostra *"Accessibility results are still processing."*
+  </Step>
+</Steps>
+
+<Card title="Próximo: Avaliação de critérios" icon="arrow-right" href="/pt-br/criteria-evaluation">
+  Consulte seus resultados, critério por critério.
+</Card>

@@ -1,0 +1,84 @@
+---
+title: "Analisar resultados"
+sidebarTitle: "Visão geral"
+description: "Acompanhe seu teste ao vivo e leia os resultados bloco a bloco: progresso, participantes de IA e humanos, filtros, como parar um teste e reembolsos."
+---
+
+É na fase **Analyze** que ficam os seus resultados. Você não precisa esperar o teste terminar: os resultados chegam bloco a bloco enquanto os participantes avançam pelo teste. Clique em **Analyze** no cabeçalho do teste para abri-la. Ela fica disponível assim que você lança o teste, cria um link de teste ou solicita um painel humano.
+
+## Conheça a tela
+
+- **Cabeçalho.** Clique no título do teste para ver o número de participantes e a data, e para usar **Rename**, **Export** ou **Share** (consulte [Compartilhar e exportar](/pt-br/share-and-export)). À direita ficam o indicador de créditos devolvidos, **Stop test** enquanto o teste está em execução e o seletor de participantes.
+- **Barra lateral.** Um seletor **Blocks | Chat** fica na parte superior. **Blocks** lista uma linha por bloco; **Chat** abre o [Ask AI](/pt-br/ask-ai).
+- **Resultados.** Os resultados do bloco selecionado, com abas que dependem do tipo de bloco. Use o balão **Share feedback on these results** para nos contar se eles foram úteis.
+
+A linha de cada bloco mostra o título e um subtítulo. Enquanto o teste está em execução, o subtítulo mostra o status do bloco:
+
+| Status | Significado |
+|---|---|
+| **Waiting...** | O bloco ainda não começou. |
+| Etapa atual e porcentagem | O bloco está em execução. |
+| **Failed** | O bloco não conseguiu terminar. |
+| **Stopped** | Você parou o teste antes de este bloco ser concluído. |
+| **Not executed** | O bloco não foi executado. |
+| Ícone de aviso vermelho | Os participantes não chegaram a este bloco, e os créditos dele foram devolvidos. |
+
+## Acompanhe um teste em execução
+
+Uma barra de progresso acima dos resultados mostra qual bloco está em execução e a porcentagem geral do teste. Na barra lateral, a linha do bloco em execução mostra a etapa atual, por exemplo "Gathering tester feedback..." ou "Identifying key issues..." para uma tarefa, "Collecting participant responses..." para uma pesquisa, "Sorting cards..." para um card sorting ou "Scanning interface..." para uma verificação de acessibilidade.
+
+Enquanto um bloco de tarefa está em execução, ele abre na aba **Transcripts** para que você possa acompanhar os participantes ao vivo. As outras abas são desbloqueadas quando o bloco termina. Consulte [Transcrições](/pt-br/test-transcripts).
+
+<Tip>
+  Você não precisa manter a página aberta. "You can leave this page and come back later. We'll email you as soon as it finishes."
+</Tip>
+
+## Alterne entre participantes de IA e humanos
+
+O seletor de participantes no cabeçalho alterna toda a visualização da fase Analyze entre **AI participants** e **Human participants** (consulte [Resultados de participantes humanos](/pt-br/human-insights)).
+
+Para refinar os resultados, clique no contador ao lado do seletor, selecione públicos (participantes de IA) ou links de teste (participantes humanos) e clique em **Filter**. A seleção se aplica a toda a visualização da fase Analyze. Os filtros funcionam depois que o teste termina de analisar os resultados. No plano Free, o seletor e os filtros ficam bloqueados; a filtragem está disponível a partir do plano Starter.
+
+## Leia os resultados de cada bloco
+
+| Bloco | Abas | Saiba mais |
+|---|---|---|
+| Tarefa | **Insights**, **Transcripts**, **Analytics**, **Journeys**, além de **Benchmarks** quando SUS ou UXIA-Q está ativado | [Insights e UOS](/pt-br/results), [Transcrições](/pt-br/test-transcripts), [Análises](/pt-br/analytics), [Benchmarks](/pt-br/benchmark-results) |
+| Pesquisa | **Responses**, **Participants** | [Resultados da pesquisa](/pt-br/survey-results) |
+| Card sorting | **Results**, **Agreement Matrix**, **Similarity Matrix** | [Resultados do card sorting](/pt-br/card-sorting-results) |
+| Verificação de acessibilidade | **Results**, **Vision Simulation** | [Avaliação de critérios](/pt-br/criteria-evaluation), [Simulação de visão](/pt-br/vision-simulation) |
+
+Em vez de resultados, um bloco pode mostrar **Waiting for previous blocks to finish...**, **Test stopped** (o teste foi parado antes de o bloco terminar) ou **No participants reached this block** (todos abandonaram antes). Antes de lançar os participantes de IA, você vê **No AI participants yet**; clique em **Recruit AI participants** para ir à fase Recruit.
+
+## Pare um teste em execução
+
+<Steps>
+  <Step title="Clique em Stop test">
+    O botão aparece no cabeçalho enquanto os participantes de IA estão em execução.
+  </Step>
+  <Step title="Confira o reembolso">
+    A caixa de diálogo explica: "You'll receive a partial credit refund. Only results from blocks completed before the interrupted block will remain available." Ela lista o reembolso de cada bloco e o total em **Credits to return**.
+  </Step>
+  <Step title="Confirme">
+    Clique em **Stop test** novamente. Os blocos que não foram concluídos mostram **Stopped**.
+  </Step>
+</Steps>
+
+| Estado do bloco quando você para o teste | Reembolso |
+|---|---|
+| Não iniciado | 100% dos créditos do bloco |
+| Em execução | 50% dos créditos do bloco |
+| Concluído | Nenhum; os resultados continuam disponíveis |
+
+## Créditos devolvidos
+
+Quando você recebe créditos de volta, um indicador com uma moeda e o total aparece no cabeçalho depois que a execução termina. Isso acontece quando você para um teste e quando participantes abandonam antes de chegar aos blocos seguintes: "We returned the credits for tasks and questions that some participants did not get to carry out." Clique no indicador para ver o reembolso por bloco. Consulte [Planos e créditos](/pt-br/account/plans-and-credits).
+
+<CardGroup cols={2}>
+  <Card title="Ask AI" icon="sparkles" href="/pt-br/ask-ai">
+    Faça perguntas sobre todo o seu teste em linguagem natural.
+  </Card>
+  <Card title="Compartilhar e exportar" icon="share-2" href="/pt-br/share-and-export">
+    Compartilhe um link somente leitura ou exporte um relatório em PDF.
+  </Card>
+</CardGroup>

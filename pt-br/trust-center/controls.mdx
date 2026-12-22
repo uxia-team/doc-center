@@ -1,0 +1,124 @@
+---
+title: "Controles de segurança"
+sidebarTitle: "Controles de segurança"
+description: "Os controles de infraestrutura, organização, produto, procedimentos e dados que protegem a plataforma Uxia."
+icon: "shield"
+---
+
+Os controles abaixo fazem parte do Sistema de Gestão de Segurança da Informação da Uxia e estão alinhados à ISO/IEC 27001:2022. Eles estão agrupados por área para facilitar a correspondência com sua própria avaliação de fornecedores.
+
+## Segurança da infraestrutura
+
+<AccordionGroup>
+  <Accordion title="Infraestrutura nativa em nuvem" icon="cloud">
+    A plataforma é executada inteiramente em provedores de nuvem consolidados. Nada é hospedado em instalações próprias. Avaliamos a segurança de cada provedor antes da contratação e a revisamos regularmente.
+  </Accordion>
+  <Accordion title="Segmentação de rede e firewalls" icon="network">
+    As redes em nuvem são segmentadas e protegidas por firewall com negação por padrão. Firewalls de aplicação web com conjuntos de regras gerenciados e limitação de taxa protegem o tráfego exposto à internet. As conexões com o banco de dados são restritas a origens aprovadas. As regras de firewall são revisadas pelo menos a cada seis meses.
+  </Accordion>
+  <Accordion title="Ambientes separados" icon="layers">
+    Os ambientes de produção e staging são separados logicamente. Toda alteração é validada em staging antes de chegar à produção.
+  </Accordion>
+  <Accordion title="Criptografia em trânsito e em repouso" icon="lock">
+    Todo o tráfego entre você, a aplicação, os serviços de backend e os repositórios de dados usa TLS 1.2 ou superior. Os dados armazenados são criptografados com AES-256 ou equivalente. As chaves de criptografia são mantidas em serviços gerenciados de gerenciamento de chaves, separadas dos dados que protegem.
+  </Accordion>
+  <Accordion title="Gerenciamento de segredos" icon="key-round">
+    Os segredos e as chaves de API são mantidos em um gerenciador de segredos dedicado e nunca são incluídos no código-fonte.
+  </Accordion>
+  <Accordion title="Registro de logs e detecção de ameaças" icon="activity">
+    A atividade nos nossos ambientes de nuvem é registrada de forma centralizada, com alertas automáticos para tentativas de acesso suspeitas ou não autorizadas e detecção contínua de ameaças. Segredos, senhas e conteúdos de dados de clientes nunca são gravados nos logs.
+  </Accordion>
+</AccordionGroup>
+
+## Segurança organizacional
+
+<AccordionGroup>
+  <Accordion title="Escopo e governança do SGSI" icon="landmark">
+    O escopo do SGSI é definido formalmente e abrange todos os sistemas que dão suporte à plataforma Uxia. Os papéis e as responsabilidades de segurança são atribuídos, e um Comitê de Segurança supervisiona o programa.
+  </Accordion>
+  <Accordion title="Políticas e gestão de riscos" icon="file-check">
+    As políticas documentadas de segurança e privacidade são aprovadas pela direção e revisadas pelo menos uma vez por ano. Os riscos de segurança da informação são avaliados periodicamente, e os planos de tratamento são acompanhados.
+  </Accordion>
+  <Accordion title="Confidencialidade e treinamento" icon="graduation-cap">
+    Todas as pessoas da Uxia assinam um acordo de confidencialidade. O treinamento em conscientização de segurança e proteção de dados é obrigatório e concluído no primeiro mês após a entrada na empresa.
+  </Accordion>
+  <Accordion title="Entrada e desligamento" icon="user-check">
+    O acesso é provisionado por meio de um processo de entrada documentado. Quando alguém deixa a empresa, seu acesso é revogado no mesmo dia.
+  </Accordion>
+  <Accordion title="Segurança de endpoints" icon="laptop">
+    Os notebooks da empresa exigem criptografia completa de disco, bloqueio automático de tela e sistemas operacionais atualizados. A postura de segurança dos dispositivos é monitorada de forma centralizada.
+  </Accordion>
+  <Accordion title="Gestão de fornecedores" icon="briefcase">
+    Os fornecedores são avaliados antes da contratação e estão sujeitos a termos de proteção de dados e confidencialidade. Os fornecedores que tratam dados de clientes são revisados pelo menos uma vez por ano. Consulte [Suboperadores](/pt-br/trust-center/subprocessors).
+  </Accordion>
+  <Accordion title="Código de ética e canal de denúncias" icon="scale">
+    Um código de ética define o que se espera de todas as pessoas da Uxia, e um canal de denúncias confidencial está disponível para relatar preocupações.
+  </Accordion>
+</AccordionGroup>
+
+## Segurança do produto
+
+<AccordionGroup>
+  <Accordion title="Ciclo de vida de desenvolvimento seguro" icon="git-pull-request">
+    Toda alteração passa por um pull request e por revisão de pares antes do merge. A infraestrutura é definida como código e versionada. Os lançamentos são reversíveis, portanto uma alteração com falha pode ser revertida rapidamente.
+  </Accordion>
+  <Accordion title="Gerenciamento de vulnerabilidades" icon="scan-search">
+    As dependências e as imagens de contêiner são verificadas em busca de vulnerabilidades conhecidas no pipeline de implantação, e nossos ambientes são verificados regularmente. Os achados passam por triagem e são corrigidos de acordo com a gravidade.
+  </Accordion>
+  <Accordion title="Validação de entradas e integridade dos dados" icon="check-check">
+    Toda solicitação é validada no servidor em relação a um esquema definido, portanto não é possível contornar a validação chamando a API diretamente. Os jobs assíncronos são reconciliados para confirmar que nenhum trabalho foi perdido.
+  </Accordion>
+  <Accordion title="Isolamento entre clientes" icon="boxes">
+    Cada espaço de trabalho é isolado logicamente. Seus testes, resultados e arquivos só podem ser acessados por você e pelos colegas de equipe que você convidar.
+  </Accordion>
+  <Accordion title="Controles de acesso do cliente" icon="users-round">
+    As funções do espaço de trabalho controlam quem pode gerenciar pessoas e configurações. No plano Custom, você pode exigir SSO com seu provedor de identidade, provisionar usuários com SCIM e transmitir logs de auditoria para seu SIEM. Consulte [Identidade e acesso](/pt-br/trust-center/identity-access).
+  </Accordion>
+  <Accordion title="Credenciais e arquivos de teste" icon="file-lock">
+    As credenciais e os arquivos que você fornece para fluxos com acesso restrito são criptografados em trânsito e em repouso, limitados ao teste a que pertencem e visíveis somente no seu espaço de trabalho. As credenciais nunca são enviadas a modelos de IA: são injetadas com segurança na sessão do navegador. Você também pode testar com uma sessão de login interativa, para que nenhuma credencial seja armazenada. Consulte [Testes em áreas com login](/pt-br/trust-center/authenticated-testing).
+  </Accordion>
+</AccordionGroup>
+
+## Procedimentos internos de segurança
+
+<AccordionGroup>
+  <Accordion title="Gerenciamento de acesso" icon="key-square">
+    O acesso segue os princípios de privilégio mínimo e necessidade de conhecimento. A autenticação multifator é obrigatória em todos os sistemas, as contas privilegiadas são nominais e individuais, e todos os direitos de acesso são revisados a cada trimestre.
+  </Accordion>
+  <Accordion title="Gestão de mudanças" icon="git-branch">
+    As alterações nos sistemas de produção são planejadas, revisadas, testadas em staging e registradas.
+  </Accordion>
+  <Accordion title="Gestão de incidentes" icon="siren">
+    Um processo documentado de gestão de incidentes abrange detecção, contenção, erradicação, recuperação e lições aprendidas, com um playbook dedicado a incidentes que envolvem participantes de IA. Consulte [Resposta a incidentes](/pt-br/trust-center/incident-response).
+  </Accordion>
+  <Accordion title="Continuidade de negócios e recuperação de desastres" icon="life-buoy">
+    Há um plano de continuidade de negócios e um runbook de recuperação do banco de dados em vigor. Os procedimentos de recuperação são exercitados pelo menos uma vez por ano.
+  </Accordion>
+  <Accordion title="Auditoria interna e ações corretivas" icon="clipboard-check">
+    Um programa anual de auditoria interna verifica a conformidade do SGSI. As não conformidades são registradas, as causas raiz são analisadas e as ações corretivas são acompanhadas até o encerramento.
+  </Accordion>
+  <Accordion title="Requisitos legais e regulatórios" icon="gavel">
+    Os requisitos legais, regulatórios e contratuais relevantes para a segurança da informação são identificados, documentados e mantidos atualizados.
+  </Accordion>
+</AccordionGroup>
+
+## Dados e privacidade
+
+<AccordionGroup>
+  <Accordion title="Classificação e manuseio da informação" icon="tags">
+    As informações são classificadas por nível de confidencialidade e manuseadas de acordo com essa classificação.
+  </Accordion>
+  <Accordion title="Retenção e exclusão segura" icon="trash-2">
+    Os prazos de retenção são definidos para cada categoria de dados. Ao final do prazo de retenção, os dados são excluídos com segurança ou anonimizados de forma irreversível. Consulte [Proteção de dados](/pt-br/trust-center/data-protection).
+  </Accordion>
+  <Accordion title="Privacidade desde a concepção" icon="fingerprint">
+    Mantemos um registro das atividades de tratamento, documentamos a base legal de cada uma e realizamos avaliações de impacto à proteção de dados quando o tratamento pode representar um risco elevado.
+  </Accordion>
+  <Accordion title="Direitos dos titulares dos dados" icon="user-round-cog">
+    Um procedimento documentado cuida das solicitações de acesso, correção, exclusão ou exportação de dados pessoais.
+  </Accordion>
+</AccordionGroup>
+
+<Card title="Próximo: Identidade e acesso" icon="key-round" href="/pt-br/trust-center/identity-access">
+  SSO, provisionamento com SCIM e como o acesso é concedido e removido.
+</Card>

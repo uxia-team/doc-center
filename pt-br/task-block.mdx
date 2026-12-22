@@ -1,0 +1,101 @@
+---
+title: "Bloco de tarefa"
+sidebarTitle: "Visão geral"
+description: "Peça aos participantes que concluam uma tarefa no seu site em produção, protótipo do Figma ou protótipo de imagens enquanto pensam em voz alta."
+---
+
+Um **bloco de tarefa** pede aos participantes que concluam uma tarefa concreta no seu produto ou protótipo. Os participantes de IA pensam em voz alta enquanto navegam, então você vê onde eles hesitam, se perdem ou desistem, e por quê. Os participantes humanos são gravados enquanto realizam a mesma tarefa.
+
+## Escolha um tipo de tarefa
+
+Em **Add a block**, a seção **Task** tem três blocos. A diferença está no que os participantes navegam:
+
+| Bloco | Use para testar | Fonte | Condição de parada | Credenciais e arquivos |
+|---|---|---|---|---|
+| **Live website task** | Um site em produção, um aplicativo web, uma versão de staging ou um protótipo em código | Uma URL pública | Obrigatória | Disponíveis |
+| **Figma prototype task** | Um protótipo do Figma | Um link de protótipo do Figma (`figma.com/proto/…`) | Obrigatória | Disponíveis |
+| **Media prototype task** | Designs que ainda não foram desenvolvidos | Imagens que você envia e conecta em um canvas | Nenhuma: a tarefa termina no frame final | Não disponíveis |
+
+Uma tarefa de site em produção funciona com quase tudo que tenha uma URL pública:
+
+- Sites e aplicativos web públicos, versões de staging ou pré-produção e produtos que exigem login.
+- Protótipos em código e aplicativos gerados, como Lovable, Base44, Cursor, Google Stitch ou Claude.
+
+Você também pode conectar a Uxia aos seus agentes de programação com o [MCP da Uxia](/pt-br/integrations/mcp).
+
+Para definir a fonte, consulte [Links de site em produção e do Figma](/pt-br/source) ou [Protótipo multimídia](/pt-br/media-canvas).
+
+## O que compõe um bloco de tarefa
+
+Abaixo da fonte, cada bloco tem os campos que definem a sessão:
+
+- **Task**: a única coisa que os participantes tentam fazer. Consulte [Tarefa](/pt-br/mission).
+- **Scenario**: a situação e a motivação por trás dela. Consulte [Cenário](/pt-br/test-scenario).
+- **Stop condition**: o estado final na tela que encerra a execução. Somente em tarefas de site em produção e de protótipo do Figma. Consulte [Condição de parada](/pt-br/stop-condition).
+
+Todos os campos são obrigatórios e aceitam até 500 caracteres. Cada um também tem um botão **Tips**, que sugere novas versões do texto.
+
+Você também pode adicionar um **objetivo de pesquisa** opcional com **\+ Add research goal**, abaixo da fonte: o que você quer aprender com a tarefa. Os participantes nunca o veem, e os insights que respondem a ele são marcados e aparecem primeiro. Consulte [Objetivo de pesquisa](/pt-br/research-goal).
+
+## Teste vários fluxos em um só teste
+
+Mantenha um único objetivo por tarefa e adicione um bloco de tarefa para cada fluxo que quiser testar. Um teste comporta até 3 blocos de tarefa nos planos pagos e 1 no plano Free. Os participantes fazem os blocos em ordem.
+
+- Quando você adiciona outro bloco do mesmo tipo, a Uxia preenche a fonte dele (a URL, ou os frames e o fluxo) com base no anterior.
+- Quando uma tarefa de site em produção ou de protótipo do Figma usa a mesma URL de uma anterior, você pode ativar **Continue from where participants left the previous task**. Assim, os participantes continuam de onde pararam em vez de começar de novo. A opção vem desativada por padrão.
+
+## Benchmarks
+
+Na parte inferior de cada bloco de tarefa, dois botões de ativação adicionam um benchmark: afirmações padronizadas que os participantes avaliam depois da tarefa e que são combinadas em uma pontuação.
+
+- **Measure usability with SUS**. Consulte [SUS](/pt-br/sus).
+- **Measure user experience with UXIA-Q**. Consulte [Pontuação UXIA-Q](/pt-br/uxia-q-score).
+
+Os dois vêm desativados por padrão. Os benchmarks não estão disponíveis no plano Free, em que os botões mostram o selo **Upgrade**.
+
+## Créditos e limites
+
+Um bloco de tarefa custa **20 créditos por participante de IA**, mais 1 crédito por participante de IA para cada benchmark ativado. Por exemplo, 5 participantes de IA em uma tarefa com SUS e UXIA-Q custam 5 × 22 = 110 créditos. Participantes humanos convidados com links de teste não custam créditos.
+
+| | Plano Free | Planos pagos |
+|---|---|---|
+| Blocos de tarefa por teste | 1 | 3 |
+| Benchmarks (SUS, UXIA-Q) | Não disponíveis | Disponíveis |
+
+Se todos os participantes de IA forem bloqueados em um site em produção, 80% dos créditos serão reembolsados. Consulte [Fluxos que os participantes de IA não conseguem concluir](/pt-br/unsupported-flows).
+
+## Credenciais e arquivos
+
+Se o seu fluxo começa depois de um login ou pede que os participantes enviem algo, use **+ Add credentials** e **+ Add files** abaixo da URL de uma tarefa de site em produção ou de protótipo do Figma.
+
+<CardGroup cols={2}>
+  <Card title="Credenciais dos participantes" icon="key" href="/pt-br/tester-credentials">
+    Forneça aos participantes de IA logins e valores de campos para fluxos com acesso restrito.
+  </Card>
+  <Card title="Arquivos para participantes" icon="file-up" href="/pt-br/tester-files">
+    Forneça aos participantes de IA os arquivos que um fluxo pede para enviar.
+  </Card>
+</CardGroup>
+
+## O que você recebe
+
+Na fase **Analyze**, cada bloco de tarefa tem as próprias abas: **Insights**, **Transcripts**, **Analytics**, **Journeys** e, quando há um benchmark ativado, **Benchmarks**.
+
+<CardGroup cols={2}>
+  <Card title="Insights e UOS" icon="lightbulb" href="/pt-br/results">
+    Insights de usabilidade priorizados, a pontuação UOS e sugestões de correção.
+  </Card>
+  <Card title="Transcrições" icon="scroll-text" href="/pt-br/test-transcripts">
+    Sessões passo a passo com telas e comentários em voz alta.
+  </Card>
+  <Card title="Análises e jornadas" icon="chart-line" href="/pt-br/analytics">
+    Como os participantes percorreram o fluxo e onde houve atrito.
+  </Card>
+  <Card title="Resultados dos benchmarks" icon="gauge" href="/pt-br/benchmark-results">
+    Pontuações SUS e UXIA-Q da tarefa.
+  </Card>
+</CardGroup>
+
+<Card title="Próximo: Links de site em produção e do Figma" icon="arrow-right" href="/pt-br/source">
+  Adicione a URL em que os participantes vão navegar e deixe a Uxia verificá-la.
+</Card>

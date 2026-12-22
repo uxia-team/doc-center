@@ -1,0 +1,77 @@
+---
+title: "Antigravity"
+sidebarTitle: "Antigravity"
+description: "Conecte a Uxia ao Antigravity 2.0 e ao Antigravity IDE via MCP para criar testes e consultar resultados."
+---
+
+import { RegionalUrl } from "/snippets/regional-url.jsx";
+
+## Antigravity 2.0
+
+### Configuração
+
+1. Abra o arquivo de configuração do MCP em `~/.gemini/config/mcp_config.json` (crie o arquivo se ele não existir).
+2. Adicione o servidor da Uxia ao objeto `mcpServers`:
+   <RegionalUrl block value={"{\n  \"mcpServers\": {\n    \"Uxia\": {\n      \"serverUrl\": \"https://platform.uxia.app/api/mcp-v2/mcp\"\n    }\n  }\n}"} />
+
+   <Visibility for="agents">
+   Use the endpoint for the account region: US uses `https://platform.uxia.app`; EU uses `https://eu.uxia.app`.
+   ```json
+   {
+     "mcpServers": {
+       "Uxia": {
+         "serverUrl": "https://platform.uxia.app/api/mcp-v2/mcp"
+       }
+     }
+   }
+   ```
+   </Visibility>
+3. No Antigravity, acesse **Settings** \> **Customizations**.
+4. Role a página até **Installed MCP Servers** e clique em **Refresh**.
+5. Clique em **Authenticate** ao lado da entrada da Uxia.
+6. Uma janela do navegador será aberta. Entre com sua conta da Uxia e clique em **Authorize** para autorizar o acesso.
+7. Copie o código de autenticação da página de callback, cole-o no campo de código de autenticação do Antigravity e clique em **Submit**.
+8. O Antigravity deve atualizar os servidores MCP automaticamente. Se isso não acontecer, clique no botão **Refresh**. Depois da atualização, o servidor MCP da Uxia deve aparecer como ativo e habilitado.
+
+### Uso
+
+Depois de conectar, você pode pedir ao Antigravity 2.0 para trabalhar com a Uxia:
+
+```plaintext
+Crie um novo teste para testar meu novo app em www.example.com
+```
+
+## Antigravity IDE
+
+### Configuração
+
+1. Abra o arquivo de configuração do MCP em `~/.gemini/config/mcp_config.json` (crie o arquivo se ele não existir).
+2. Adicione o servidor da Uxia ao objeto `mcpServers`:
+   <RegionalUrl block value={"{\n  \"mcpServers\": {\n    \"Uxia\": {\n      \"serverUrl\": \"https://platform.uxia.app/api/mcp-v2/mcp\"\n    }\n  }\n}"} />
+
+   <Visibility for="agents">
+   Use the endpoint for the account region: US uses `https://platform.uxia.app`; EU uses `https://eu.uxia.app`.
+   ```json
+   {
+     "mcpServers": {
+       "Uxia": {
+         "serverUrl": "https://platform.uxia.app/api/mcp-v2/mcp"
+       }
+     }
+   }
+   ```
+   </Visibility>
+3. Abra **User Settings** clicando no ícone de engrenagem no canto superior direito.
+4. Clique em **Customizations**.
+5. Role a página até **Installed MCP Servers** e clique em **Refresh**.
+6. Clique em **Authenticate** ao lado da entrada da Uxia.
+7. Uma janela do navegador será aberta. Entre com sua conta da Uxia e clique em **Authorize** para autorizar o acesso.
+8. Copie o código de autenticação da página de callback, cole-o no campo de código de autenticação do Antigravity IDE e clique em **Submit**.
+
+### Uso
+
+Depois de conectar, você pode pedir ao Antigravity IDE para trabalhar diretamente com a Uxia:
+
+```plaintext
+Crie um novo teste para testar meu novo app em www.example.com
+```

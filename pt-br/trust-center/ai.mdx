@@ -1,0 +1,55 @@
+---
+title: "IA responsável"
+sidebarTitle: "IA responsável"
+description: "Como a Uxia usa provedores de modelos de IA, por que seu conteúdo nunca é usado em treinamento e como os participantes de IA ficam no escopo."
+icon: "sparkles"
+---
+
+A Uxia usa grandes modelos de linguagem como base dos participantes de IA e para gerar transcrições, insights e pontuações. Esta página explica como os usamos de forma responsável.
+
+## Sem treinamento com seu conteúdo
+
+A Uxia não usa seu conteúdo para treinar, fazer ajuste fino ou melhorar nenhum modelo de IA. Nosso aditivo de tratamento de dados (DPA) também exige que nossos suboperadores não:
+
+- Usem seus dados para treinar, fazer ajuste fino ou melhorar qualquer modelo público, compartilhado ou fundacional.
+- Incluam seus dados em conjuntos de dados usados para aprendizado ou benchmarking entre clientes.
+- Usem embeddings, metadados, logs ou outros dados derivados do seu conteúdo para treinar ou avaliar modelos.
+
+Esse compromisso se aplica por padrão. Você não precisa solicitar a exclusão dos seus dados do treinamento, e o compromisso continua válido após o término do seu contrato.
+
+## Provedores de modelos de IA
+
+A Uxia envia o conteúdo dos testes a provedores de modelos de IA por meio das APIs comerciais deles. Nossos provedores estão listados na página [Suboperadores](/pt-br/trust-center/subprocessors). Os termos das APIs comerciais deles excluem seus dados do treinamento de modelos. A inferência de IA está disponível na UE ou nos EUA. Não oferecemos inferência específica para o Reino Unido.
+
+- **Retenção limitada pelos provedores.** Os provedores podem manter os dados da API por um período curto e limitado, exclusivamente para monitorar abusos. Depois disso, eles são excluídos e nunca são usados em treinamento.
+- **Zero Data Retention.** Para clientes enterprise com contrato anual, podemos ativar o Zero Data Retention com nossos provedores de modelos de IA, para que essa retenção para monitoramento de abusos não se aplique. Ele abrange a retenção pelos provedores de modelos de IA. Seus testes e resultados permanecem na Uxia pelos prazos indicados em [Proteção de dados](/pt-br/trust-center/data-protection).
+- **Aviso de mudanças.** Avisamos você com pelo menos 30 dias de antecedência antes de contratar um novo provedor de modelos de IA, e você pode se opor por motivos razoáveis.
+
+## Sem uso entre clientes
+
+Seu conteúdo nunca é exposto a outros clientes e nunca influencia os resultados gerados para eles. Nenhum aprendizado persiste entre espaços de trabalho.
+
+## Os participantes de IA permanecem no escopo
+
+Os participantes de IA são personas sintéticas, não pessoas reais. Eles atuam dentro dos limites que você define:
+
+- **Você controla o destino.** Os participantes de IA só agem nas URLs ou nos protótipos que você configura e não navegam além deles.
+- **Você delimita cada sessão.** A tarefa e a condição de parada que você define determinam até onde uma sessão vai, para que você possa encerrá-la antes de qualquer ação irreversível.
+- **As entradas são sintéticas.** Os valores que os participantes de IA inserem são gerados, portanto nenhum dado de uma pessoa real é enviado.
+- **Todas as ações são visíveis.** Cada sessão gera uma transcrição passo a passo do que o participante de IA viu e fez.
+
+Para orientações práticas, consulte [Restrições dos participantes de IA](/pt-br/account/security/ai-participant-restrictions).
+
+## Configuração recomendada
+
+- Execute os testes em ambientes de staging ou UAT preenchidos com dados sintéticos.
+- Use contas de teste dedicadas, somente com dados sintéticos, para fluxos que exigem login, ou uma [sessão de login interativa](/pt-br/trust-center/authenticated-testing#sessão-de-login-interativa).
+- Envie documentos sintéticos, não reais, nas etapas de upload.
+
+## Quando algo dá errado
+
+Mantemos um playbook de resposta a incidentes dedicado aos participantes de IA. Se um participante de IA se comportar fora do escopo configurado ou se dados pessoais reais aparecerem no resultado de um teste, interrompemos as sessões afetadas, contemos o problema, excluímos o conteúdo afetado quando necessário e avisamos você. Consulte [Resposta a incidentes](/pt-br/trust-center/incident-response).
+
+<Card title="Próximo: Suboperadores" icon="network" href="/pt-br/trust-center/subprocessors">
+  Os terceiros que nos ajudam a prestar o serviço.
+</Card>

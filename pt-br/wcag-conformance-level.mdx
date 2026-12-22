@@ -1,0 +1,44 @@
+---
+title: "Nível de conformidade WCAG"
+description: "Escolha se a verificação de acessibilidade audita suas telas de acordo com a WCAG 2.2 no nível AA ou no nível AAA."
+---
+
+O nível de conformidade define com base em quais critérios de sucesso da WCAG 2.2 a Uxia verifica suas telas. Você o escolhe no campo **WCAG Conformance Level**, no topo do [bloco de verificação de acessibilidade](/pt-br/accessibility-block).
+
+## As duas opções
+
+| Opção | Nível | Em resumo | Quando faz sentido |
+|---|---|---|---|
+| **Recommended** (padrão) | AA | Trata das barreiras mais comuns | Referência do setor e referência legal. Exigido pela maioria das regulamentações de acessibilidade (UE, EUA, Reino Unido etc.). |
+| **Advanced** | AAA | O nível mais alto de cobertura de acessibilidade | Ideal para experiências inclusivas. Raramente exigido por lei. |
+
+Clique em uma opção para selecioná-la. A linha abaixo das opções explica o nível que você escolheu. **Learn more** abre a visão geral da WCAG do W3C em uma nova aba.
+
+## Os níveis são cumulativos
+
+A WCAG define três níveis: A, AA e AAA. Cada critério pertence a exatamente um nível, e cada nível inclui os que estão abaixo dele:
+
+- Uma auditoria **AA** verifica todos os critérios de nível A e de nível AA.
+- Uma auditoria **AAA** verifica todos os critérios de nível A, AA e AAA.
+
+Os resultados mostram o que foi verificado no cartão de resumo, por exemplo **Conformance Level Tested: A & AA**. Você também pode filtrar os resultados por **Level** para se concentrar em um nível de cada vez. Consulte [Avaliação de critérios](/pt-br/criteria-evaluation).
+
+## Qual nível escolher
+
+**Escolha AA para a maioria dos produtos.** É o nível ao qual a maioria das leis e políticas de acessibilidade se refere, e a meta da maioria das equipes. Deixe **Recommended** selecionado, a menos que sua equipe precise explicitamente de AAA.
+
+**Escolha AAA quando quiser ir além.** Selecione **Advanced** quando estiver criando a experiência mais inclusiva possível ou quando seguir um padrão interno mais rigoroso. Espere mais itens **Failed** e **Review**: alguns critérios AAA são difíceis de atender em todo tipo de conteúdo, e é por isso que as leis raramente exigem AAA.
+
+<Tip>
+  A WCAG 2.2 se baseia na WCAG 2.1. As telas que atendem à WCAG 2.2 em um determinado nível também atendem à WCAG 2.1 nesse nível, então uma auditoria 2.2 continua válida quando uma regulamentação se refere à 2.1.
+</Tip>
+
+## Bom saber
+
+- O nível não altera o custo. O bloco custa 10 créditos por frame em qualquer um dos dois níveis.
+- Você pode trocar de nível a qualquer momento enquanto monta o teste. O nível fica fixo depois do lançamento.
+- A verificação não informa qual lei se aplica ao seu produto. Confirme seus requisitos legais com sua equipe jurídica ou de compliance.
+
+<Card title="Próximo: Frames" icon="arrow-right" href="/pt-br/frame-upload">
+  Adicione as telas que a Uxia vai auditar.
+</Card>

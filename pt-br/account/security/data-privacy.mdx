@@ -1,0 +1,59 @@
+---
+title: "Privacidade de dados na Uxia"
+sidebarTitle: "Privacidade de dados"
+description: "Como a Uxia trata seus designs, dados de teste, gravações de participantes e credenciais, com segurança e privacidade desde o início."
+---
+
+A Uxia foi criada para tratar com cuidado materiais de pesquisa confidenciais. Seja ao enviar arquivos de design, compartilhar URLs em produção, capturar gravações de participantes humanos ou testar fluxos autenticados, todos os dados que você traz para a plataforma são tratados com segurança e privacidade como ponto de partida, e não como algo secundário. Esta página explica como seus dados são tratados em toda a plataforma.
+
+## Seus designs e URLs
+
+Quando você envia um arquivo de design ou fornece uma URL para um teste, a Uxia processa esse material com segurança para executar a sessão de cada participante.
+
+- **Seus dados nunca são usados para treinar modelos.** Os designs, as URLs e o conteúdo de teste que você envia não são usados para melhorar nem fazer ajuste fino de nenhum modelo de IA, seja da Uxia ou de terceiros.
+- **Seus dados não são compartilhados com outros usuários ou organizações.** Cada espaço de trabalho é isolado; os materiais dos seus testes só podem ser acessados por você e pelos colegas de equipe que você convidar explicitamente.
+- **Os materiais são armazenados somente pelo tempo necessário.** Os arquivos enviados e as URLs são mantidos durante o teste e para que você continue tendo acesso aos resultados e relatórios. Eles não são mantidos indefinidamente além do necessário para prestar o serviço.
+
+## Gravações de participantes humanos
+
+Quando você convida participantes humanos com um [link de teste](/pt-br/test-links) ou um [painel humano](/pt-br/human-panel), a Uxia grava cada sessão: a tela e o microfone do participante, além da câmera frontal, se ele optar por ativá-la. Essas gravações são:
+
+- **Armazenadas com segurança** na plataforma Uxia e acessíveis somente no seu espaço de trabalho
+- **Privadas da sua organização**: as gravações nunca são vendidas nem compartilhadas com parceiros de painel, e só chegam aos suboperadores que ajudam a prestar o serviço, como o de transcrição
+- **Disponíveis para revisão e análise** no painel do seu espaço de trabalho, junto com os insights gerados por IA para esse teste
+
+As gravações oferecem a profundidade qualitativa que complementa as conclusões sintetizadas por IA e são mantidas no seu espaço de trabalho enquanto sua conta estiver ativa.
+
+## Credenciais para testes com acesso restrito e autenticação
+
+Se o produto ou a área que você está testando fica atrás de uma tela de login, você pode fornecer credenciais para que os participantes de IA acessem fluxos protegidos. Nesse caso:
+
+- As credenciais são criptografadas em trânsito e em repouso, e só são descriptografadas quando a sessão de um participante de IA precisa usá-las
+- Elas nunca são incluídas nas instruções enviadas ao modelo de IA. Em vez disso, são injetadas com segurança na sessão do navegador e inseridas diretamente nos campos correspondentes, de modo que o modelo de IA nunca as vê
+- Os campos de senha permanecem ocultos nas transcrições e capturas de tela, mas outros valores digitados, como um nome de usuário ou e-mail, podem ficar visíveis
+- Elas ficam limitadas ao teste em que foram adicionadas e são visíveis somente no seu espaço de trabalho, nunca para outras organizações
+- Você mantém o controle dessas credenciais. Não insira credenciais confidenciais ou potencialmente perigosas e troque-as imediatamente após a conclusão do teste
+
+Use contas de teste dedicadas, nunca contas reais de clientes ou de administradores. Para ver todos os detalhes, consulte [Credenciais dos participantes](/pt-br/tester-credentials).
+
+Você também pode usar uma [sessão de login interativa](/pt-br/tester-credentials#sessão-de-login-interativa). Você mesmo faz login pela interface da Uxia, e nós capturamos a sessão autenticada, portanto não armazenamos nenhuma credencial. Todos os participantes de IA do teste usam essa sessão, e ela é excluída automaticamente uma hora depois que você a salva.
+
+## Arquivos usados durante um teste
+
+Se o seu fluxo pede que os participantes de IA enviem algo (um currículo, um documento de identidade, uma planilha), você pode importar arquivos para eles usarem. Nesse caso:
+
+- Os arquivos são criptografados em trânsito e em repouso, e só são recuperados quando a sessão de um participante de IA chega a uma etapa de upload
+- O conteúdo deles nunca é lido por um modelo de IA: o arquivo é anexado diretamente ao campo, portanto nada do que ele contém pode aparecer em transcrições, insights ou relatórios
+- Eles ficam limitados ao teste em que foram importados e são visíveis somente no seu espaço de trabalho
+- Você pode removê-los a qualquer momento
+
+Recomendamos enviar documentos sintéticos em vez de documentos reais. Consulte [Arquivos para participantes](/pt-br/tester-files) para ver todos os detalhes.
+
+<CardGroup cols={2}>
+  <Card title="Restrições dos participantes de IA" icon="shield" href="/pt-br/account/security/ai-participant-restrictions">
+    Controle o que os participantes de IA podem acessar e fazer durante um teste.
+  </Card>
+  <Card title="Credenciais dos participantes" icon="key-round" href="/pt-br/tester-credentials">
+    Como as credenciais de fluxos com acesso restrito são armazenadas e usadas.
+  </Card>
+</CardGroup>

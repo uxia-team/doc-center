@@ -1,0 +1,85 @@
+---
+title: "Compartilhar e exportar"
+description: "Compartilhe um link somente leitura para os resultados do teste ou exporte em PDF os blocos e as seções que você escolher."
+---
+
+Há duas formas de levar seus resultados aos stakeholders: compartilhar um link para os resultados ao vivo ou exportar um relatório em PDF. As duas começam no título do teste, no cabeçalho. Clique nele para abrir o menu com **Rename**, **Export** e **Share**.
+
+## Compartilhe um link dos resultados
+
+<Steps>
+  <Step title="Abra Share">
+    Clique no título do teste e escolha **Share**. A caixa de diálogo **Share this test** é aberta.
+  </Step>
+  <Step title="Torne o teste público">
+    Ative **Make this test's URL public**. Você vê "Test is now public", e a caixa de diálogo mostra "Anyone with the link can view."
+  </Step>
+  <Step title="Copie o link">
+    Clique no botão de copiar ao lado do link e envie-o a quem precisar ver os resultados.
+  </Step>
+</Steps>
+
+Enquanto o teste está público, o item de menu **Share** mostra "This test is public". Para parar de compartilhar, desative a opção. Você vê "Test is now private", e o link deixa de funcionar. Se você tornar o teste público novamente, receberá um novo link.
+
+<Warning>
+  Qualquer pessoa com o link pode abrir os resultados, sem fazer login. Não há senha nem prazo de validade, então desative o compartilhamento quando não precisar mais do link.
+</Warning>
+
+### O que as pessoas com o link veem
+
+O link abre a fase **Analyze** em modo somente leitura. Quem acessa pode navegar por todos os blocos e pelas abas de resultados, mas não pode:
+
+- Usar o [Ask AI](/pt-br/ask-ai) nem [conversar com participantes](/pt-br/chat-with-testers)
+- Filtrar ou alternar participantes
+- Renomear, exportar ou compartilhar o teste, nem editar nada nele
+- Ver as listas de verificação nos resultados da verificação de acessibilidade, nem marcar critérios como aprovados
+
+## Exporte um relatório em PDF
+
+<Note>
+  A exportação em PDF está disponível nos planos Pro e Custom. Nos outros planos, **Export** pede que você faça upgrade.
+</Note>
+
+<Steps>
+  <Step title="Abra Export">
+    Clique no título do teste e escolha **Export**. A caixa de diálogo **Export PDF Report** é aberta: "Select which blocks and sections to include in your report."
+  </Step>
+  <Step title="Escolha os blocos e as seções">
+    Cada bloco tem uma caixa de seleção que inclui ou remove todas as seções dele. Clique em um bloco para expandi-lo e escolher seções individuais. A linha mostra quantas seções estão selecionadas.
+  </Step>
+  <Step title="Adicione detalhes e identidade visual">
+    Em **Details**, selecione **Audiences** para adicionar os públicos e os perfis dos participantes. Em um teste com [variantes A/B](/pt-br/ab-variants), **Variant comparison** adiciona o relatório de comparação quando ele estiver pronto. Em **Branding**, confira qual identidade visual o relatório terá.
+  </Step>
+  <Step title="Exporte">
+    Clique em **Export PDF**. O relatório é baixado como *Test name - Results.pdf*, com um sumário.
+  </Step>
+</Steps>
+
+### Seções por bloco
+
+| Bloco | Seções e opções |
+|---|---|
+| Tarefa | **Uxia Optimization Score™**; **Insights Report**, com filtro **All insights**, **High relevance only**, **Starred insights only** ou **Select specific insights**; **SUS & UXIA-Q** (os benchmarks que você ativou); **Heatmaps** (tarefas com protótipo); **Transcripts**, com a opção de incluir imagens das etapas mostrando cliques e áreas interativas |
+| Pesquisa | Uma seção por pergunta, além de **Include graphs** e **Include individual responses** |
+| Verificação de acessibilidade | **Summary**; **Screen-by-screen criteria**, com filtro por status, nível de conformidade e escopo da revisão; **Manual Review & Cross-Screen** |
+
+Todas as seções começam selecionadas, exceto **Transcripts**. Em **Screen-by-screen criteria**, os itens reprovados e os que precisam de revisão são incluídos por padrão, e os aprovados não.
+
+Os blocos sem resultados exportáveis aparecem na lista, mas não podem ser selecionados, com a mensagem "Results are not available for export yet." Isso inclui os blocos de card sorting, que ainda não podem ser exportados, e os blocos que foram parados.
+
+### Identidade visual
+
+Por padrão, os relatórios levam a identidade visual da Uxia. No plano Custom, você pode exportar com seu próprio logotipo e suas cores: escolha **Custom branding** ou **Uxia branding** na caixa de diálogo. Se a sua identidade visual ainda não estiver configurada, clique em **Contact us** na caixa de diálogo e nós a configuraremos para a sua organização.
+
+## Exporte frames
+
+Para baixar telas com uma sobreposição de mapa de calor ou de mapa de cliques, uma por vez ou todas juntas em um arquivo ZIP, clique no botão de download na aba **Analytics** de um bloco de tarefa para abrir **Export Frames**. Consulte [Análises e jornadas](/pt-br/analytics).
+
+<CardGroup cols={2}>
+  <Card title="Analisar resultados" icon="chart-bar" href="/pt-br/analyze-results">
+    Conheça a fase Analyze.
+  </Card>
+  <Card title="Ask AI" icon="sparkles" href="/pt-br/ask-ai">
+    Faça perguntas sobre todo o seu teste em linguagem natural.
+  </Card>
+</CardGroup>

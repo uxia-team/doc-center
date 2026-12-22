@@ -126,8 +126,8 @@ participant is blocked from a live website (anti-bot, access denied), 80% of the
 ## Translations
 
 The help center and trust center are published in English (default), Spanish (`es/`), Catalan (`ca/`),
-French (`fr/`) and German (`de/`). English is the source of truth: change the English page first, then update
-every language folder in the same PR.
+French (`fr/`), German (`de/`) and Brazilian Portuguese (`pt-br/`, language code `pt-BR`). English is the source
+of truth: change the English page first, then update every language folder in the same PR.
 
 **Files and navigation**
 
@@ -136,7 +136,7 @@ every language folder in the same PR.
 - Each language has its own navigation in `docs.json` under `navigation.languages`. A new page must be added
   to every language. Translate tab and group names there.
 - Prefix every internal link with the language: `/mission` → `/es/mission` (or `/ca/mission`, `/fr/mission`,
-  `/de/mission`). External links and `/images/...` paths stay the same.
+  `/de/mission`, `/pt-br/mission`). External links and `/images/...` paths stay the same.
 - Anchors follow the translated heading: a link to `/es/mission#refine-it-with-tips` must use the slug of the
   Spanish heading (for example `#ajústala-con-consejos`). Slugs are the heading in lowercase, punctuation
   removed, spaces as hyphens; accents and umlauts are kept. An apostrophe becomes a typographic ’ and stays in
@@ -156,76 +156,78 @@ every language folder in the same PR.
 
 - Spanish: neutral Spanish, addressed as *tú*. Catalan: standard Catalan, addressed as *tu*. French: standard
   French, addressed as *vous*. German: standard German, addressed as *Sie*, with gender-neutral plurals
-  (*Teilnehmende*).
-- Titles and headings in sentence case (`Primeros pasos`, `Premiers pas`, `Erste Schritte`). German keeps its
-  normal noun capitalization.
+  (*Teilnehmende*). Portuguese: Brazilian Portuguese (never European), addressed as *você*, with Brazilian
+  spelling and vocabulary (*usuário*, *tela*, *equipe*, *compartilhar*, *e-mail*) and gerunds (*está carregando*).
+- Titles and headings in sentence case (`Primeros pasos`, `Premiers pas`, `Erste Schritte`, `Primeiros passos`).
+  German keeps its normal noun capitalization.
 - Write natural prose, not a word-for-word rendering. Keep the meaning, facts, numbers and limits exact.
 - Numbers: no separator up to four digits (`1500`); from five digits a space in es, ca and fr (`18 000`) and a
-  period in de (`18.000`). Decimal comma (`80,3`) and a space before `%` (`80 %`) in all four.
+  period in de (`18.000`). Decimal comma (`80,3`) and a space before `%` (`80 %`) in those four. Brazilian
+  Portuguese: a period from five digits (`18.000`), decimal comma (`80,3`) and no space before `%` (`80%`).
 - French punctuation: a space before `:`, `;`, `?` and `!`. Use straight quotes or none; don't add « ».
 - Quoted app messages, placeholders and status values stay in English like UI labels. Explanations,
   examples you write yourself and questionnaire items you describe are translated.
-- Dates: `octubre de 2026` (es, ca), `octobre 2026` (fr), `Oktober 2026` (de). `Next: …` cards become
-  `Siguiente: …`, `Següent: …`, `Suivant : …`, `Weiter: …`.
+- Dates: `octubre de 2026` (es, ca), `octobre 2026` (fr), `Oktober 2026` (de), `outubro de 2026` (pt-BR).
+  `Next: …` cards become `Siguiente: …`, `Següent: …`, `Suivant : …`, `Weiter: …`, `Próximo: …`.
 
 **Glossary**
 
-| English | Spanish | Catalan | French | German |
-|---|---|---|---|---|
-| unmoderated test | test no moderado | test no moderat | test non modéré | unmoderierter Test |
-| AI-moderated test | test moderado por IA | test moderat per IA | test modéré par IA | KI-moderierter Test |
-| test (noun) | test | test | test | Test |
-| block | bloque | bloc | bloc | Block |
-| Task block | bloque de tarea | bloc de tasca | bloc de tâche | Aufgabenblock |
-| task (the field) | tarea | tasca | tâche | Aufgabe |
-| Survey block | bloque de encuesta | bloc d'enquesta | bloc d'enquête | Umfrageblock |
-| Card sorting block | bloque de card sorting | bloc de card sorting | bloc de tri de cartes | Card-Sorting-Block |
-| Accessibility check block | bloque de revisión de accesibilidad | bloc de revisió d'accessibilitat | bloc de vérification de l'accessibilité | Block zur Barrierefreiheitsprüfung |
-| AI participants | participantes de IA | participants d'IA | participants IA | KI-Teilnehmende |
-| human participants | participantes humanos | participants humans | participants humains | menschliche Teilnehmende |
-| participant | participante | participant | participant | Teilnehmende (pl.), teilnehmende Person (sg.) |
-| human panel | panel humano | panell humà | panel humain | menschliches Panel |
-| test link | enlace de test | enllaç de test | lien de test | Testlink |
-| audience | audiencia | audiència | audience | Zielgruppe |
-| enrichment | enriquecimiento | enriquiment | enrichissement | Anreicherung |
-| credits | créditos | crèdits | crédits | Credits |
-| paid plans | planes de pago | plans de pagament | forfaits payants | kostenpflichtige Pläne |
-| workspace | espacio de trabajo | espai de treball | espace de travail | Workspace |
-| organization | organización | organització | organisation | Organisation |
-| project | proyecto | projecte | projet | Projekt |
-| results | resultados | resultats | résultats | Ergebnisse |
-| insights | insights | insights | insights | Insights |
-| transcript | transcripción | transcripció | transcription | Transkript |
-| benchmarks | benchmarks | benchmarks | benchmarks | Benchmarks |
-| test scenario | escenario de test | escenari de test | scénario de test | Testszenario |
-| stop condition | condición de parada | condició d'aturada | condition d'arrêt | Abbruchbedingung |
-| live website | sitio web en producción | lloc web en producció | site web en production | Live-Website |
-| prototype | prototipo | prototip | prototype | Prototyp |
-| frame (screen) | frame | frame | frame | Frame |
-| viewport | viewport | viewport | viewport | Viewport |
-| think aloud | pensar en voz alta | pensar en veu alta | penser à voix haute | lautes Denken |
-| launch (a test) | lanzar | llançar | lancer | starten |
-| credentials | credenciales | credencials | identifiants | Zugangsdaten |
-| integration | integración | integració | intégration | Integration |
-| webhook | webhook | webhook | webhook | Webhook |
-| accessibility | accesibilidad | accessibilitat | accessibilité | Barrierefreiheit |
-| conformance level | nivel de conformidad | nivell de conformitat | niveau de conformité | Konformitätsstufe |
-| subprocessor | subencargado del tratamiento | subencarregat del tractament | sous-traitant ultérieur | Unterauftragsverarbeiter |
-| data processing addendum | anexo de tratamiento de datos (DPA) | annex de tractament de dades (DPA) | accord de traitement des données (DPA) | Auftragsverarbeitungsvertrag (AVV) |
-| media prototype | prototipo multimedia | prototip multimèdia | prototype multimédia | Medienprototyp |
-| media canvas | lienzo multimedia | llenç multimèdia | canevas multimédia | Medien-Canvas |
-| user personas | perfiles de usuario | perfils d'usuari | personas utilisateurs | Nutzer-Personas |
-| interactive login session | inicio de sesión interactivo | inici de sessió interactiu | session de connexion interactive | interaktive Anmeldesitzung |
-| misclicks | clics erróneos | clics erronis | clics erronés | Fehlklicks |
-| drop-off | abandono | abandonament | abandon | Abbruch |
-| heatmap | mapa de calor | mapa de calor | carte de chaleur | Heatmap |
-| journeys (analytics) | recorridos | recorreguts | parcours | Nutzerpfade |
-| stakeholders | partes interesadas | parts interessades | parties prenantes | Stakeholder |
-| feedback | feedback | feedback | retours | Feedback |
-| seats | licencias de usuario | llicències d'usuari | licences utilisateur | Nutzerlizenzen |
-| provisioning | aprovisionamiento | aprovisionament | provisionnement | Provisionierung |
-| audit logs | registros de auditoría | registres d'auditoria | journaux d'audit | Audit-Logs |
-| success criteria (WCAG) | criterios de conformidad | criteris de conformitat | critères de succès | Erfolgskriterien |
-| agreement (card sorting) | acuerdo | acord | accord | Übereinstimmung |
-| similarity matrix | matriz de similitud | matriu de similitud | matrice de similarité | Ähnlichkeitsmatrix |
-| Enterprise Auth (feature) | Enterprise Auth | Enterprise Auth | Enterprise Auth | Enterprise Auth |
+| English | Spanish | Catalan | French | German | Brazilian Portuguese |
+|---|---|---|---|---|---|
+| unmoderated test | test no moderado | test no moderat | test non modéré | unmoderierter Test | teste não moderado |
+| AI-moderated test | test moderado por IA | test moderat per IA | test modéré par IA | KI-moderierter Test | teste moderado por IA |
+| test (noun) | test | test | test | Test | teste |
+| block | bloque | bloc | bloc | Block | bloco |
+| Task block | bloque de tarea | bloc de tasca | bloc de tâche | Aufgabenblock | bloco de tarefa |
+| task (the field) | tarea | tasca | tâche | Aufgabe | tarefa |
+| Survey block | bloque de encuesta | bloc d'enquesta | bloc d'enquête | Umfrageblock | bloco de pesquisa |
+| Card sorting block | bloque de card sorting | bloc de card sorting | bloc de tri de cartes | Card-Sorting-Block | bloco de card sorting |
+| Accessibility check block | bloque de revisión de accesibilidad | bloc de revisió d'accessibilitat | bloc de vérification de l'accessibilité | Block zur Barrierefreiheitsprüfung | bloco de verificação de acessibilidade |
+| AI participants | participantes de IA | participants d'IA | participants IA | KI-Teilnehmende | participantes de IA |
+| human participants | participantes humanos | participants humans | participants humains | menschliche Teilnehmende | participantes humanos |
+| participant | participante | participant | participant | Teilnehmende (pl.), teilnehmende Person (sg.) | participante |
+| human panel | panel humano | panell humà | panel humain | menschliches Panel | painel humano |
+| test link | enlace de test | enllaç de test | lien de test | Testlink | link de teste |
+| audience | audiencia | audiència | audience | Zielgruppe | público |
+| enrichment | enriquecimiento | enriquiment | enrichissement | Anreicherung | enriquecimento |
+| credits | créditos | crèdits | crédits | Credits | créditos |
+| paid plans | planes de pago | plans de pagament | forfaits payants | kostenpflichtige Pläne | planos pagos |
+| workspace | espacio de trabajo | espai de treball | espace de travail | Workspace | espaço de trabalho |
+| organization | organización | organització | organisation | Organisation | organização |
+| project | proyecto | projecte | projet | Projekt | projeto |
+| results | resultados | resultats | résultats | Ergebnisse | resultados |
+| insights | insights | insights | insights | Insights | insights |
+| transcript | transcripción | transcripció | transcription | Transkript | transcrição |
+| benchmarks | benchmarks | benchmarks | benchmarks | Benchmarks | benchmarks |
+| test scenario | escenario de test | escenari de test | scénario de test | Testszenario | cenário de teste |
+| stop condition | condición de parada | condició d'aturada | condition d'arrêt | Abbruchbedingung | condição de parada |
+| live website | sitio web en producción | lloc web en producció | site web en production | Live-Website | site em produção |
+| prototype | prototipo | prototip | prototype | Prototyp | protótipo |
+| frame (screen) | frame | frame | frame | Frame | frame |
+| viewport | viewport | viewport | viewport | Viewport | viewport |
+| think aloud | pensar en voz alta | pensar en veu alta | penser à voix haute | lautes Denken | pensar em voz alta |
+| launch (a test) | lanzar | llançar | lancer | starten | lançar |
+| credentials | credenciales | credencials | identifiants | Zugangsdaten | credenciais |
+| integration | integración | integració | intégration | Integration | integração |
+| webhook | webhook | webhook | webhook | Webhook | webhook |
+| accessibility | accesibilidad | accessibilitat | accessibilité | Barrierefreiheit | acessibilidade |
+| conformance level | nivel de conformidad | nivell de conformitat | niveau de conformité | Konformitätsstufe | nível de conformidade |
+| subprocessor | subencargado del tratamiento | subencarregat del tractament | sous-traitant ultérieur | Unterauftragsverarbeiter | suboperador |
+| data processing addendum | anexo de tratamiento de datos (DPA) | annex de tractament de dades (DPA) | accord de traitement des données (DPA) | Auftragsverarbeitungsvertrag (AVV) | aditivo de tratamento de dados (DPA) |
+| media prototype | prototipo multimedia | prototip multimèdia | prototype multimédia | Medienprototyp | protótipo multimídia |
+| media canvas | lienzo multimedia | llenç multimèdia | canevas multimédia | Medien-Canvas | canvas multimídia |
+| user personas | perfiles de usuario | perfils d'usuari | personas utilisateurs | Nutzer-Personas | personas de usuário |
+| interactive login session | inicio de sesión interactivo | inici de sessió interactiu | session de connexion interactive | interaktive Anmeldesitzung | sessão de login interativa |
+| misclicks | clics erróneos | clics erronis | clics erronés | Fehlklicks | cliques errados |
+| drop-off | abandono | abandonament | abandon | Abbruch | abandono |
+| heatmap | mapa de calor | mapa de calor | carte de chaleur | Heatmap | mapa de calor |
+| journeys (analytics) | recorridos | recorreguts | parcours | Nutzerpfade | jornadas |
+| stakeholders | partes interesadas | parts interessades | parties prenantes | Stakeholder | stakeholders |
+| feedback | feedback | feedback | retours | Feedback | feedback |
+| seats | licencias de usuario | llicències d'usuari | licences utilisateur | Nutzerlizenzen | licenças de usuário |
+| provisioning | aprovisionamiento | aprovisionament | provisionnement | Provisionierung | provisionamento |
+| audit logs | registros de auditoría | registres d'auditoria | journaux d'audit | Audit-Logs | logs de auditoria |
+| success criteria (WCAG) | criterios de conformidad | criteris de conformitat | critères de succès | Erfolgskriterien | critérios de sucesso |
+| agreement (card sorting) | acuerdo | acord | accord | Übereinstimmung | concordância |
+| similarity matrix | matriz de similitud | matriu de similitud | matrice de similarité | Ähnlichkeitsmatrix | matriz de similaridade |
+| Enterprise Auth (feature) | Enterprise Auth | Enterprise Auth | Enterprise Auth | Enterprise Auth | Enterprise Auth |

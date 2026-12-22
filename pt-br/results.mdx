@@ -1,0 +1,93 @@
+---
+title: "Insights e UOS"
+sidebarTitle: "Insights"
+description: "Leia os insights de um bloco de tarefa, entenda o Usability Optimization Score e veja o impacto, as evidências e a correção de cada insight."
+---
+
+Quando um [bloco de tarefa](/pt-br/task-block) terminar, abra-o na fase **Analyze** para ver o que os participantes encontraram. A aba **Insights** lista todos os problemas e descobertas, em ordem de prioridade, e o cabeçalho do bloco resume o resultado em um único número: o **Usability Optimization Score (UOS)**.
+
+## As abas de um bloco de tarefa
+
+| Aba | O que mostra |
+|---|---|
+| **Insights** | Insights em ordem de prioridade, com evidências e correções (esta página) |
+| **Transcripts** | A sessão de cada participante, etapa por etapa ([Transcrições](/pt-br/test-transcripts)) |
+| **Analytics** | Sucesso, abandono, cliques errados e mapas de calor ([Análises e jornadas](/pt-br/analytics)) |
+| **Journeys** | Os caminhos que os participantes seguiram ([Análises e jornadas](/pt-br/analytics)) |
+| **Benchmarks** | Pontuações SUS e UXIA-Q, quando ativadas ([Resultados dos benchmarks](/pt-br/benchmark-results)) |
+
+Enquanto o bloco está em execução, apenas **Transcripts** está disponível, e é preenchida ao vivo. As outras abas são desbloqueadas quando a execução termina. Se todos os participantes de IA tiverem sido bloqueados em um site em produção, apenas **Transcripts** continua disponível.
+
+## O cabeçalho do bloco
+
+Clique na seta ao lado do título do bloco para expandir **Test setup**: o **Scenario**, a **Stop condition** (tarefas de site em produção e de protótipo do Figma), o **Product status** (**Finished product** ou **Prototype**) e a **Source**. Clique na fonte para abrir o site em uma nova guia ou para ver os frames do protótipo que você testou.
+
+## Usability Optimization Score
+
+O selo do UOS, à direita no cabeçalho do bloco, mostra uma pontuação de 0 a 100 dentro de um anel, com um breve comentário. Clique nele para ler **What is the Usability Optimization Score?** e o que o seu resultado significa.
+
+A pontuação pondera cada insight pela relevância e por quantos participantes o encontraram, então reflete o que um participante típico vivenciou:
+
+- Um público maior revela mais insights, mas isso, por si só, não reduz a pontuação.
+- Um fluxo mais longo não é penalizado por dar aos participantes mais coisas para fazer.
+- Os participantes que não concluem a tarefa reduzem a pontuação.
+- Os insights classificados como **Prototype** ficam de fora. Eles apontam limitações do protótipo, não do seu design.
+
+| Comentário | O que significa |
+|---|---|
+| **High drop-off** | Mais da metade dos participantes não concluiu a tarefa. Revise as jornadas deles e a configuração do teste. |
+| **Improvement opportunities** | Pelo menos um insight de relevância High precisa de atenção. Comece por ele. |
+| **Frictions worth fixing** | Há oportunidades significativas de melhorar a experiência. |
+| **Minor frictions** | A experiência tem um bom desempenho geral, com alguns pontos a melhorar. |
+| **Strong foundation** | A experiência está em boa forma, com espaço para ficar ainda melhor. |
+| **Highly optimized** | Pouco atrito foi encontrado neste teste. |
+
+Quando você filtra os resultados por público, o UOS é recalculado para os públicos selecionados. Os benchmarks (SUS e UXIA-Q) são apresentados separadamente e não entram no cálculo do UOS.
+
+## A aba Insights
+
+A aba começa com o número de insights relatados (por exemplo, **12 insights reported**) e uma caixa **Search** que busca em títulos, descrições e categorias. A tabela tem quatro colunas:
+
+| Coluna | O que mostra |
+|---|---|
+| **Title** | O insight. Clique no marcador para destacá-lo e movê-lo para o topo da tabela. |
+| **Relevance** | **High**, **Medium**, **Low** ou **Prototype** (pode vir de uma limitação do protótipo, e não do seu design). Você pode alterá-la. |
+| **Reporters** | Selos dos públicos e quantos participantes relataram o insight, por exemplo **2 out of 5**. |
+| **Category** | O tipo de problema. Passe o cursor sobre ela para ver uma definição. |
+
+As categorias são **Navigation**, **CTAs**, **Copy**, **Trust**, **Usability**, **Visual Design** e **Other**. Os insights são ordenados com os destacados primeiro, depois por relevância e, em seguida, por quantos participantes os relataram.
+
+Se o bloco de tarefa tiver um [objetivo de pesquisa](/pt-br/research-goal), os insights que respondem a ele levam o selo **Research goal** e aparecem primeiro, antes dos destacados. Passe o cursor sobre o selo para ver o objetivo.
+
+### Altere a relevância de um insight
+
+Clique na relevância de qualquer insight e escolha um novo valor. O selo passa a mostrar **Edited**, e o menu suspenso marca a **(original rating)** para que você possa voltar a ela. A alteração atualiza o UOS. Classifique um insight como **Prototype** para retirá-lo da pontuação.
+
+## Detalhes do insight
+
+Clique em uma linha para abrir **Insight details**. O painel lateral mostra o título, a relevância, a categoria, os participantes que o relataram, uma descrição e os frames afetados em que o problema apareceu. Abaixo deles, há três abas:
+
+- **Impact.** Um **Impact Assessment** dividido em **User Impact** e **Business Impact**.
+- **Evidence.** **What Testers Said**: citações agrupadas por participante. Clique em uma citação para ir até o ponto em que o participante a disse. Quando o insight trata de comportamento, e não de palavras, você vê, em vez disso, **What Testers Did**, com os participantes em que ele foi observado (**Observed in**).
+- **Fix.** Uma **Fix Suggestion** com os respectivos **Acceptance criteria**, seguida de um **Prompt** que você pode copiar (**Copy**) ou expandir (**Expand**) e colar em uma ferramenta de programação com IA. Resultados mais antigos mostram, em vez disso, uma classificação de **Technical Complexity**: **Quick fix**, **Requires planning** ou **Major redesign**.
+
+<Tip>
+  Para levar insights ao Claude Code, ao Cursor ou a outra ferramenta de IA sem copiar e colar, conecte o [servidor MCP da Uxia](/pt-br/integrations/mcp).
+</Tip>
+
+## Limites do plano Free
+
+No plano Free, a aba Insights mostra apenas os principais insights (até 5) e informa quantos estão ocultos: **You are missing +N insights**. A descrição, os frames afetados e a aba **Impact** continuam visíveis; **Evidence** e **Fix** ficam bloqueadas. Os planos pagos veem tudo. Consulte [Planos e créditos](/pt-br/account/plans-and-credits).
+
+## Participantes humanos
+
+Estas abas mostram os resultados dos participantes de IA. Para ver o que os participantes humanos fizeram na mesma tarefa, mude o tipo de participante para **Human participants**. Consulte [Resultados de participantes humanos](/pt-br/human-insights) e [Analisar resultados](/pt-br/analyze-results).
+
+<CardGroup cols={2}>
+  <Card title="Próximo: Transcrições" icon="arrow-right" href="/pt-br/test-transcripts">
+    Acompanhe a sessão de cada participante, etapa por etapa.
+  </Card>
+  <Card title="Ask AI" icon="sparkles" href="/pt-br/ask-ai">
+    Faça perguntas sobre seus resultados em linguagem natural.
+  </Card>
+</CardGroup>

@@ -1,0 +1,166 @@
+---
+title: "Webhooks: envie eventos de testes para seus sistemas"
+sidebarTitle: "Webhooks"
+description: "Receba notificações HTTPS assinadas quando um teste for concluído ou a resposta de um participante for registrada."
+---
+
+Os webhooks notificam seus sistemas quando algo acontece na Uxia, para que você não precise verificar se houve mudanças.
+
+Os webhooks estão disponíveis no plano Custom. Quem os configura são os proprietários da organização. [Entre em contato](mailto:hello@uxia.app) para ativá-los na sua organização.
+
+## Eventos
+
+| Evento | Quando é enviado |
+|---|---|
+| `test.completed` | Uma execução com participantes de IA termina com sucesso |
+| `test.response.recorded` | Um participante de IA ou humano termina um teste |
+
+Os testes que usam links de teste ficam abertos enquanto você coleta respostas, então eles enviam `test.response.recorded`, mas não `test.completed`.
+
+<Note>
+As respostas dos participantes de IA chegam juntas quando a execução termina. As respostas dos participantes humanos chegam em até cerca de um minuto depois que o participante termina.
+</Note>
+
+## Adicionar um endpoint
+
+<Steps>
+  <Step title="Abra as configurações da organização">
+    Acesse a página da sua organização e abra a aba **Webhooks**.
+  </Step>
+  <Step title="Adicione sua URL">
+    Selecione **Add endpoint**, insira uma URL HTTPS e escolha os eventos e os espaços de trabalho que você quer. Deixe todos os espaços de trabalho desmarcados para receber eventos de todos eles, inclusive dos novos.
+  </Step>
+  <Step title="Copie o segredo de assinatura">
+    Guarde-o em um lugar seguro. Ele só é exibido uma vez.
+  </Step>
+  <Step title="Envie um evento de teste">
+    Selecione **Send test event**. Seu endpoint recebe um evento `webhook.test` em até cerca de um minuto. Confirme que a assinatura dele é válida.
+  </Step>
+</Steps>
+
+As URLs dos endpoints precisam usar HTTPS na porta 443 ou 8443. A Uxia bloqueia endereços privados e internos e não segue redirecionamentos. Uma organização pode ter até cinco endpoints.
+
+## Endereço IP de origem
+
+As solicitações vêm de um único endereço IP fixo, então você pode liberá-lo no seu firewall:
+
+```
+3.209.79.132
+```
+
+Liberar esse endereço é opcional e não substitui a verificação da assinatura.
+
+## O que a Uxia envia
+
+Cada solicitação é um `POST` em JSON. Os payloads contêm identificadores e status. Eles não contêm nomes de participantes, endereços de e-mail, respostas nem gravações.
+
+```json
+{
+  "id": "evt_6729f1c2a4b8e90012ab34ce",
+  "type": "test.response.recorded",
+  "version": 1,
+  "timestamp": "2026-11-13T14:02:11.000Z",
+  "organizationId": "66f0a1b2c3d4e5f6a7b8c9d0",
+  "workspaceId": "66f1a1b2c3d4e5f6a7b8c9d0",
+  "data": {
+    "testId": "6729f1c2a4b8e90012ab3400",
+    "responseId": "a3f1c9e2",
+    "participantType": "human",
+    "participantNumber": 12,
+    "testLinkId": "6729f1c2a4b8e90012ab3401",
+    "runId": null,
+    "outcome": "completed",
+    "finishedAt": "2026-11-13T14:02:11.000Z"
+  }
+}
+```
+
+```json
+{
+  "id": "evt_6729f1c2a4b8e90012ab34cd",
+  "type": "test.completed",
+  "version": 1,
+  "timestamp": "2026-11-13T14:02:11.000Z",
+  "organizationId": "66f0a1b2c3d4e5f6a7b8c9d0",
+  "workspaceId": "66f1a1b2c3d4e5f6a7b8c9d0",
+  "data": {
+    "testId": "6729f1c2a4b8e90012ab3400",
+    "testType": "unmoderated",
+    "runId": "6729f1c2a4b8e90012ab3402",
+    "outcome": "completed",
+    "startedAt": "2026-11-13T13:20:04.000Z",
+    "finishedAt": "2026-11-13T14:02:11.000Z",
+    "aiParticipantCount": 20,
+    "variantTestIds": []
+  }
+}
+```
+
+`outcome` é `completed`, `partial` ou `abandoned` e reflete a resposta no momento em que o evento foi enviado. Um evento `test.response.recorded` significa que a resposta foi salva. A gravação e a análise dela ainda podem estar em processamento.
+
+Um participante humano pode ser marcado como `abandoned` depois de ficar inativo e, mais tarde, voltar e terminar. Nesse caso, você recebe um segundo evento com o mesmo `responseId`, um `webhook-id` diferente e o novo `outcome`. Considere como atual o evento mais recente de cada `responseId`.
+
+Novos campos podem aparecer em qualquer payload, então ignore os campos que você não reconhecer. Mudanças incompatíveis recebem uma nova `version`.
+
+## Verificar a assinatura
+
+A Uxia assina todas as solicitações de acordo com a especificação [Standard Webhooks](https://www.standardwebhooks.com/), então você pode usar uma das bibliotecas dela ou verificar a assinatura por conta própria. Sempre verifique antes de confiar em uma solicitação.
+
+| Cabeçalho | Significado |
+|---|---|
+| `webhook-id` | ID único do evento. Permanece o mesmo em todas as novas tentativas. |
+| `webhook-timestamp` | Quando esta tentativa foi enviada, em segundos Unix |
+| `webhook-signature` | Uma ou mais assinaturas separadas por espaços, cada uma no formato `v1,<base64>` |
+
+```js
+import crypto from 'node:crypto'
+
+function verify(rawBody, headers, secret) {
+  const id = headers['webhook-id']
+  const timestamp = headers['webhook-timestamp']
+  if (Math.abs(Date.now() / 1000 - Number(timestamp)) > 300) return false
+
+  const key = Buffer.from(secret.replace('whsec_', ''), 'base64')
+  const expected = crypto.createHmac('sha256', key)
+    .update(`${id}.${timestamp}.${rawBody}`)
+    .digest()
+
+  return headers['webhook-signature'].split(' ').some((entry) => {
+    const received = Buffer.from(entry.split(',')[1] ?? '', 'base64')
+    return received.length === expected.length && crypto.timingSafeEqual(received, expected)
+  })
+}
+```
+
+Faça a verificação com o corpo bruto da solicitação, antes de qualquer parsing de JSON.
+
+<Warning>
+Qualquer pessoa com um link de teste pode iniciar uma sessão, então trate um evento `test.response.recorded` como um sinal. Confira a resposta na Uxia antes de agir com base nela.
+</Warning>
+
+## Responder e tentar novamente
+
+Retorne qualquer status `2xx` em até 10 segundos. Deixe o trabalho mais demorado para depois da resposta.
+
+Se a Uxia receber qualquer outra coisa, ela faz até sete novas tentativas ao longo de cerca de 45 horas: após 1 minuto, 5 minutos, 30 minutos, 2 horas, 6 horas, 12 horas e 24 horas. Depois disso, a entrega é marcada como falha, e você pode reenviá-la.
+
+O mesmo evento pode chegar mais de uma vez, e os eventos podem chegar fora de ordem. Use `webhook-id` para ignorar duplicatas.
+
+## Conferir as entregas
+
+Selecione **View deliveries** em um endpoint para ver as entregas dos últimos 30 dias, incluindo o código de status e a duração de cada tentativa. Selecione **Resend** para enviar uma entrega novamente. O `webhook-id` continua o mesmo, então sua deduplicação segue funcionando.
+
+## Trocar o segredo de assinatura
+
+Selecione **Rotate secret** e depois **Rotate** para obter um novo segredo. A Uxia assina com o segredo antigo e com o novo durante 24 horas, para que você possa fazer a troca sem perder eventos. Se um segredo tiver vazado, selecione **Rotate and expire now**.
+
+A criação, a alteração e a exclusão de um endpoint, assim como a troca do segredo dele, ficam registradas nos seus [logs de auditoria](/pt-br/account/security/sso).
+
+<CardGroup cols={2}>
+  <Card title="MCP da Uxia" icon="plug" href="/pt-br/integrations/mcp">
+    Consulte os resultados dos testes nas suas ferramentas de IA.
+  </Card>
+  <Card title="Enterprise Auth" icon="shield" href="/pt-br/integrations/enterprise-auth">
+    Configure SSO, provisionamento e logs de auditoria.
+  </Card>
+</CardGroup>

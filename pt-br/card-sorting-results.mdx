@@ -1,0 +1,71 @@
+---
+title: "Resultados do card sorting"
+sidebarTitle: "Resultados"
+description: "Consulte os resultados de um card sorting: concordância por cartão e por categoria, matriz de concordância e matriz de similaridade."
+---
+
+Quando você abre um [bloco de card sorting](/pt-br/card-sorting) na fase **Analyze**, os resultados se dividem em três abas: **Results**, **Agreement Matrix** e **Similarity Matrix**. Os resultados dos participantes de IA e dos humanos aparecem separados; use o seletor descrito em [Analisar resultados](/pt-br/analyze-results) para alternar entre eles.
+
+## Concordância
+
+Todas as visualizações se baseiam em uma única medida:
+
+> Concordância é a porcentagem de participantes que colocaram um cartão em uma categoria, entre todos os que organizaram esse cartão. A concordância média de uma categoria é a média da concordância dos cartões colocados nela.
+
+Por exemplo, se 8 participantes organizaram o cartão "Reembolsos" e 6 deles o colocaram em "Cobrança", a concordância dele para "Cobrança" é de 75%. Os participantes não precisam organizar todos os cartões, então a concordância só conta as pessoas que organizaram aquele cartão. Em todos os resultados, um azul mais intenso indica maior concordância.
+
+## Resultados
+
+Use o seletor **Categories** / **Cards** para escolher como agrupar a tabela.
+
+<Tabs>
+  <Tab title="Categorias">
+    Uma linha por categoria, com as colunas **Category**, **Number of cards**, **Agreement** (a concordância média da categoria) e **Participants**. As categorias com a maior concordância média aparecem primeiro. Expanda uma linha para ver todos os cartões colocados naquela categoria, cada um com sua própria barra de concordância e o número de participantes que o colocaram ali.
+  </Tab>
+  <Tab title="Cartões">
+    Uma linha por cartão, com as colunas **Card**, **Categories**, **Agreement** e **Participants**. Ao lado do nome de cada cartão, você vê a categoria em que ele foi colocado com mais frequência, e a barra de concordância mostra a concordância para essa categoria. Expanda uma linha para ver todas as categorias em que o cartão foi colocado. Os cartões que ninguém organizou mostram **Not sorted**.
+  </Tab>
+</Tabs>
+
+## Matriz de concordância
+
+> Com que frequência cada cartão foi colocado em cada categoria. Os cartões são agrupados na categoria em que os participantes os colocaram com mais frequência.
+
+Cada linha é um cartão e cada coluna, uma categoria. Cada célula mostra a concordância do cartão para aquela categoria, e o valor mais alto de cada linha aparece em negrito. Percorra uma coluna de cima a baixo para ver quais cartões pertencem claramente a uma categoria e quais pertencem só em parte.
+
+## Matriz de similaridade
+
+> Com que frequência os participantes colocaram cada par de cartões na mesma categoria. Cartões muito relacionados se agrupam ao longo da borda da tabela.
+
+Cada célula compara dois cartões: a porcentagem de participantes que colocaram ambos na mesma categoria, entre os que organizaram os dois. A Uxia ordena os cartões por clustering, então cartões relacionados ficam lado a lado e formam blocos escuros. Como a matriz ignora os nomes das categorias, ela é especialmente útil para card sortings abertos, em que os participantes dão nomes diferentes à mesma ideia.
+
+## Categorias criadas pelos participantes
+
+Em um card sorting aberto, as categorias que os participantes criam com o mesmo nome são mescladas, sem considerar diferenças entre maiúsculas e minúsculas nem espaços extras. Se um participante cria uma categoria com o mesmo nome de uma das suas categorias iniciais, ela conta como a sua categoria. Categorias com nomes diferentes continuam separadas, mesmo quando significam a mesma coisa; use a matriz de similaridade para identificá-las.
+
+## Como interpretar os resultados
+
+- **Concordância alta.** Um cartão com alta concordância para uma categoria tem um lugar claro. Mantenha-o ali.
+- **Cartões divididos.** Um cartão cuja concordância se espalha por duas ou mais categorias é ambíguo. Considere renomeá-lo, adicionar uma descrição ou torná-lo acessível a partir dos dois lugares.
+- **Categorias fracas.** Uma categoria com baixa concordância média pode ter um nome vago ou se sobrepor a outra.
+- **Cartões que devem ficar juntos.** Os blocos escuros da matriz de similaridade mostram os grupos que os participantes formam por conta própria. Em um card sorting aberto, eles são candidatos a virar suas categorias, sejam quais forem os rótulos usados pelos participantes.
+- **O vocabulário dos participantes.** Em um card sorting aberto, os nomes que os participantes dão às categorias mostram as palavras que eles procurariam na sua navegação.
+
+## Estados vazios
+
+- **"No AI participants completed this card sort."** ou **"No participants have completed this card sort yet."** Não há resultados disponíveis para o tipo de participante selecionado.
+- **"The agreement matrix appears once participants have sorted cards."**
+- **"The similarity matrix appears once participants have sorted at least two cards."**
+
+<Note>
+  Os resultados do card sorting ainda não podem ser exportados para PDF, e o [Ask AI](/pt-br/ask-ai) não os lê.
+</Note>
+
+<CardGroup cols={2}>
+  <Card title="Bloco de card sorting" icon="layout-grid" href="/pt-br/card-sorting">
+    Configure um card sorting aberto ou fechado.
+  </Card>
+  <Card title="Analisar resultados" icon="chart-bar" href="/pt-br/analyze-results">
+    Alterne entre participantes de IA e humanos, filtre e compartilhe.
+  </Card>
+</CardGroup>

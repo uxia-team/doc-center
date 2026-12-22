@@ -1,0 +1,120 @@
+---
+title: "Arquivos para participantes"
+sidebarTitle: "Arquivos para participantes"
+description: "Forneça aos participantes de IA os arquivos que uma tarefa pede para enviar e veja exatamente como a Uxia os armazena e protege."
+---
+
+Algumas tarefas não podem ser concluídas sem algo para enviar. Se o seu fluxo pede que os participantes anexem um currículo a uma candidatura, enviem um documento de identidade para verificação, importem um CSV ou adicionem uma foto de perfil, os participantes de IA precisam de um arquivo real para fornecer.
+
+É para isso que servem os **arquivos**. Você os importa uma vez em um bloco de tarefa, e os participantes de IA os usam sempre que o fluxo chega a uma etapa de upload.
+
+## Adicione arquivos
+
+<Steps>
+  <Step title="Abra o modal Files">
+    Em uma tarefa de site em produção ou de protótipo do Figma, clique em **+ Add files** abaixo da URL.
+  </Step>
+  <Step title="Importe seus arquivos">
+    Arraste e solte os arquivos no modal ou clique para procurar. Remova um arquivo com o botão **X** correspondente.
+  </Step>
+  <Step title="Feche o modal">
+    Clique em **Done**. O botão no bloco agora mostra quantos arquivos você adicionou, como **2 files added**.
+  </Step>
+</Steps>
+
+## O que você pode enviar
+
+Importe qualquer arquivo que o fluxo possa pedir. Casos comuns:
+
+| Caso de uso | Arquivo típico |
+|---|---|
+| Candidatura a uma vaga | Um currículo ou uma carta de apresentação em PDF |
+| Etapa de identidade ou verificação | Um documento digitalizado ou uma foto |
+| Importação de dados | Um CSV ou uma planilha |
+| Configuração de perfil | Um avatar ou uma imagem de perfil |
+| Upload de mídia | Um vídeo ou áudio curto |
+
+### Formatos aceitos e limites
+
+<CardGroup cols={2}>
+  <Card title="Formatos" icon="file">
+    **Qualquer tipo de arquivo**, exceto:
+
+    - Executáveis
+    - Scripts
+    - Arquivos web ativos, como HTML ou SVG
+    - Documentos com macros habilitadas
+  </Card>
+
+  <Card title="Limites" icon="gauge">
+    **Até 100 MB** por arquivo
+
+    **Até 5 arquivos** por bloco de tarefa
+  </Card>
+</CardGroup>
+
+Essas exclusões existem porque o arquivo é entregue a um navegador real durante a sessão. Tudo o que possa executar código é bloqueado, para a sua proteção e a nossa.
+
+<Tip>
+  Se o fluxo tiver mais de uma etapa de upload, importe um arquivo para cada uma. Dê a eles nomes que descrevam o que são, como `cv.pdf` ou `id-document.png`. Os participantes de IA veem os nomes dos arquivos, então nomes claros os ajudam a escolher o arquivo certo em cada etapa.
+</Tip>
+
+## Como a Uxia trata seus arquivos
+
+Um arquivo pode conter muito mais dados pessoais do que um campo de formulário, por isso é tratado com o mesmo cuidado que as [credenciais](/pt-br/tester-credentials).
+
+### Criptografados em trânsito e em repouso
+
+Os arquivos trafegam por TLS e são armazenados criptografados em repouso. Eles permanecem vinculados ao bloco de tarefa em que você os importou, então você pode executar o teste novamente sem enviá-los outra vez. São recuperados somente quando uma sessão chega a uma etapa de upload.
+
+### Nunca lidos pelo modelo de IA
+
+Os participantes de IA veem apenas o nome e o tipo de cada arquivo, nunca o conteúdo. Quando o fluxo chega a um campo de upload, o arquivo é anexado diretamente, da mesma forma que uma pessoa o escolhe em um seletor de arquivos. Assim, nada do que está dentro do arquivo pode vazar para as transcrições ou os insights.
+
+<Note>
+  Isso também significa que os participantes não podem agir com base no conteúdo de um arquivo. Se a tarefa depender de saber alguma informação, como um nome, uma data ou um número de referência, coloque-a na [tarefa](/pt-br/mission) ou em uma [credencial](/pt-br/tester-credentials), não dentro do arquivo.
+</Note>
+
+### Nunca usados para treinamento
+
+Nada do que você envia à Uxia é usado para treinar ou fazer ajuste fino de qualquer modelo, seja da Uxia ou de terceiros. Os arquivos são excluídos por design, já que o conteúdo deles nunca chega a um modelo.
+
+### Restritos ao seu espaço de trabalho
+
+Os arquivos pertencem ao teste em que foram importados, dentro do seu espaço de trabalho. Somente você e os colegas de equipe que convidou para esse espaço de trabalho podem acessá-los: nunca outras organizações e nunca outros clientes da Uxia.
+
+Se você remover alguém do espaço de trabalho, essa pessoa perderá o acesso ao teste e, com ele, aos arquivos.
+
+<Warning>
+  Considere a participação no espaço de trabalho como o limite de acesso. Qualquer pessoa que possa abrir um teste pode acessar os arquivos anexados a ele, portanto convide apenas colegas de equipe que devam ter esse nível de acesso.
+</Warning>
+
+## Boas práticas
+
+O arquivo mais seguro é aquele que não teria importância se outra pessoa o visse.
+
+<Steps>
+  <Step title="Use documentos fictícios, não reais">
+    O currículo de um candidato inventado funciona tão bem quanto um real para testar um fluxo de upload. Nunca envie o currículo de um candidato real, o contrato de um cliente real nem o seu próprio documento de identidade.
+  </Step>
+  <Step title="Remova dados pessoais antes de enviar">
+    Se precisar partir de um documento real, primeiro substitua nomes, e-mails, telefones, endereços e números de documentos por valores de teste.
+  </Step>
+  <Step title="Use arquivos pequenos e simples">
+    O limite é de 100 MB, mas um PDF de uma página é enviado mais rápido e falha com menos frequência do que uma digitalização grande. Os participantes só precisam que o upload funcione, não que o documento seja realista.
+  </Step>
+  <Step title="Use o formato que o fluxo espera">
+    Se o formulário só aceita PDF, importar um DOCX faz o fluxo falhar na etapa de upload, e essa falha aparece nos resultados como um problema de usabilidade que não existe.
+  </Step>
+  <Step title="Remova os arquivos de que não precisa mais">
+    Os arquivos permanecem vinculados ao bloco de tarefa até que você os remova. Exclua tudo o que não for mais usar.
+  </Step>
+</Steps>
+
+<Warning>
+  Evite enviar qualquer material coberto por um acordo de confidencialidade ou qualquer documento que contenha dados pessoais reais de terceiros. Use um equivalente sintético.
+</Warning>
+
+<Card title="Próximo: Fluxos que os participantes de IA não conseguem concluir" icon="arrow-right" href="/pt-br/unsupported-flows">
+  Logins sociais, códigos de verificação e proteção contra bots, e como contorná-los.
+</Card>

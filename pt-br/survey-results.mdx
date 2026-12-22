@@ -1,0 +1,66 @@
+---
+title: "Resultados da pesquisa"
+sidebarTitle: "Resultados"
+description: "Consulte os resultados de um bloco de pesquisa: gráficos e temas recorrentes por pergunta, e as respostas e o raciocínio de cada participante."
+---
+
+Quando você abre um bloco de pesquisa na fase **Analyze**, os resultados se dividem em duas abas:
+
+- **Responses** mostra como *todos* responderam a cada pergunta.
+- **Participants** mostra como *um* participante respondeu a todas as perguntas.
+
+## Respostas
+
+Cada pergunta tem seu próprio cartão. O lado esquerdo mostra o número da pergunta com uma etiqueta de tipo, o texto da pergunta e o contexto que você tiver adicionado. O lado direito mostra os resultados, com a visualização adequada ao [tipo de pergunta](/pt-br/question-types):
+
+| Tipo de pergunta | Como aparece |
+|---|---|
+| Múltipla escolha | Uma barra para cada opção, com as imagens das opções quando você as adicionou |
+| Escala de avaliação | Uma barra para cada nota, com seus rótulos mínimo e máximo |
+| Ranking | Os itens pela ordem média no ranking, começando pelo preferido |
+| Distribuição de orçamento | Um gráfico de waffle que mostra como os 100 pontos foram divididos em média |
+| Aberta | Temas recorrentes, cada um com o número de menções e exemplos curtos |
+
+As respostas abertas são agrupadas em temas, então dezenas de respostas em texto livre viram um punhado de ideias recorrentes em vez de um paredão de texto.
+
+### Do número às pessoas por trás dele
+
+Todo gráfico é uma porta de entrada, não um beco sem saída. Clique em uma barra, uma nota ou um tema para abrir um painel lateral só com os participantes por trás daquela resposta. Ele mostra quantos participantes deram essa resposta, um resumo do que disseram e a explicação de cada um.
+
+Para ler todas as respostas a uma pergunta, clique em **See all N responses** abaixo dela. Clique em **View summary** para voltar ao gráfico. Em telas largas, o índice **Questions** à direita permite pular de uma pergunta para outra.
+
+### Avisos que podem aparecer
+
+- **"Only testers who completed the mission answered this question."** A pergunta estava com **Only ask testers who complete the flow** ativado no [bloco de pesquisa](/pt-br/survey-block), então os participantes de IA que não concluíram a tarefa a pularam.
+- **"Clusters were calculated from the whole participant group."** Você filtrou por público. Os temas continuam sendo criados com base em todos os participantes, e os temas sem respostas dos públicos filtrados aparecem esmaecidos.
+- **No response.** O participante não respondeu, por exemplo porque abandonou antes de concluir a tarefa.
+
+## Participantes
+
+A aba **Participants** permite ler a pesquisa de um participante do início ao fim, o mais próximo de sentar com a pessoa e passar pelas perguntas uma a uma.
+
+- Escolha um participante na lista ou use **Search participant** para encontrar alguém pelo nome. Cada pessoa mostra quantas perguntas respondeu, como **4 of 5 answered**.
+- Todas as respostas aparecem em ordem: a escolha, a nota, o ranking ou a distribuição, seguida da explicação do participante com as próprias palavras.
+- Clique em **View profile** para ver quem é o participante: dados demográficos, histórico e características. Quando uma resposta surpreender você, o perfil é o primeiro lugar a consultar.
+- Clique em **Chat** para fazer perguntas de acompanhamento ao participante. Consulte [Conversar com participantes](/pt-br/chat-with-testers).
+
+<Tip>
+  Para que os perfis reflitam as pessoas para quem você cria, use o [enriquecimento de público](/pt-br/audiences/enrichment) e baseie seus participantes de IA na sua própria pesquisa com usuários.
+</Tip>
+
+## Plano Free
+
+No plano Free, as respostas da pesquisa ficam bloqueadas: os gráficos e as respostas dos participantes ficam ocultos atrás da mensagem "Upgrade your plan to unlock charts and participant answers." Faça upgrade para um plano pago para vê-los. Consulte [Planos e créditos](/pt-br/account/plans-and-credits).
+
+## Participantes humanos
+
+As respostas dos participantes humanos à pesquisa aparecem nas mesmas abas **Responses** e **Participants**, com um botão **Play recording** que vai direto ao momento em que o participante respondeu. O chat não está disponível para participantes humanos. Consulte [Resultados de participantes humanos](/pt-br/human-insights).
+
+<CardGroup cols={2}>
+  <Card title="Conversar com participantes" icon="message-circle" href="/pt-br/chat-with-testers">
+    Aprofunde as respostas de qualquer participante de IA.
+  </Card>
+  <Card title="Ask AI" icon="sparkles" href="/pt-br/ask-ai">
+    Faça perguntas sobre todo o seu teste em linguagem simples.
+  </Card>
+</CardGroup>

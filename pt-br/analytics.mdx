@@ -1,0 +1,89 @@
+---
+title: "Análises e jornadas"
+description: "Meça como os participantes de IA percorreram um bloco de tarefa: sucesso, abandono, cliques errados, etapas, mapas de calor por tela e caminhos."
+---
+
+Enquanto os [Insights](/pt-br/results) dizem quais são os problemas, as abas **Analytics** e **Journeys** de um [bloco de tarefa](/pt-br/task-block) mostram como os participantes de fato percorreram o fluxo e onde houve atrito. Tudo aqui é derivado das [transcrições](/pt-br/test-transcripts) dos participantes e reflete os públicos selecionados no filtro de resultados.
+
+Use estas abas para responder a perguntas como: quantos participantes terminaram? Qual tela causa cliques errados? Quantas etapas o sucesso costuma exigir? Onde os caminhos bem-sucedidos e os malsucedidos se separam?
+
+## Análises
+
+### Métricas de resumo
+
+| Métrica | O que mostra |
+|---|---|
+| **Testers** | Participantes com atividade neste bloco, em relação aos que iniciaram o teste (por exemplo, **4 / 5**). Os participantes que não concluíram uma tarefa obrigatória anterior não chegam a esta. |
+| **Success Rate** | Proporção de participantes que concluíram a tarefa |
+| **Drop-off** | Proporção de participantes que não concluíram a tarefa |
+| **Misclick Rate** | Proporção de interações avaliadas que não ativaram uma área interativa válida |
+| **Avg. Number of Steps** | Média de etapas por participante |
+| **Min Number of Steps**, **Max Number of Steps** | A sessão mais curta e a mais longa |
+
+<AccordionGroup>
+  <Accordion title="Como o sucesso e o abandono são calculados">
+    Considera-se que um participante teve sucesso quando ele conclui a tarefa:
+
+    - Em tarefas em **site em produção** e com **protótipo do Figma**, quando ele atinge a [condição de parada](/pt-br/stop-condition) em qualquer etapa.
+    - Em **protótipos multimídia** com um frame final, quando a última etapa dele chega a esse frame.
+    - Nos demais casos, quando ele chega ao fim da sessão.
+
+    Um participante que abandona em qualquer etapa conta como malsucedido. **Success Rate** é o número de participantes bem-sucedidos dividido por **Testers**. **Drop-off** é 100% menos a taxa de sucesso.
+  </Accordion>
+
+  <Accordion title="Como os cliques errados são medidos">
+    - **Protótipos multimídia (Interactive flow):** dos cliques que puderam ser associados às áreas interativas da tela, a proporção que não as atingiu.
+    - **Protótipos do Figma:** estimados como a proporção de cliques após os quais a tela não mudou. As esperas são excluídas.
+    - **Sites em produção:** não disponível, exibido como um traço. Um clique em um site real pode mudar a página de formas que não podem ser detectadas com confiabilidade.
+  </Accordion>
+
+  <Accordion title="Como as etapas são contadas">
+    As etapas são etapas lógicas, não ações brutas. A reflexão final do participante não é contada, e rolagens consecutivas na mesma direção dentro de um menu suspenso ou de uma lista de sugestões contam como uma etapa. A média, o mínimo e o máximo consideram todos os participantes.
+  </Accordion>
+</AccordionGroup>
+
+### Análise por tela
+
+Abaixo das métricas, escolha qualquer tela na faixa de miniaturas, ou use as teclas ← e →, para ver como os participantes se comportaram nela. As telas a que ninguém chegou são marcadas como **Not visited**. Clique na tela para abrir uma visualização maior.
+
+- **Visualização.** Alterne entre **Heatmap** (onde os cliques se concentram), **Clickmap** (cada clique) e **Image** (a tela simples).
+- **Filtro de caminhos.** Quando alguns participantes tiveram sucesso e outros não, escolha **All paths**, **Successful paths** ou **Failed paths** para compará-los.
+- **Métricas da tela.** **Total Testers** (participantes que chegaram à tela), **Total Clicks** (interações registradas nela) e **Misclick Rate** daquela tela.
+- **Etapas dos participantes.** As ações e os comentários de cada participante naquela tela, para que você leia por que ele clicou onde clicou.
+
+### Exporte frames
+
+Clique no botão de exportação ao lado do menu de visualização para abrir **Export Frames**. Escolha uma sobreposição (**Heatmap Overlay**, **Clickmap Overlay** ou **None**), marque opcionalmente **Include hotspot areas** para mostrar as áreas interativas do protótipo e clique em **Export** para baixar a tela atual como PNG ou em **Export All (N)** para baixar todas as telas em um arquivo ZIP.
+
+## Jornadas
+
+A aba **Journeys** mostra os trajetos que os participantes fizeram. Use o seletor **Diagram** / **Paths** para alternar entre as visualizações.
+
+- **Diagram.** As colunas vão de **Start** a **Screen 2**, **Screen 3** e assim por diante. Cada nó é uma tela naquele ponto da jornada, com o número e a proporção de participantes que estavam nela (por exemplo, **3 testers (60%)**). Marcadores mostram onde os participantes concluíram a tarefa ou abandonaram. Passe o cursor sobre um nó para ver quem estava ali e clique nele para visualizar a tela.
+- **Paths.** Os participantes são agrupados pela sequência exata de telas que visitaram, da mais comum para a menos comum (**Path 1**, **Path 2** e assim por diante). Cada caminho mostra **Success** somente se todos os participantes nele concluíram a tarefa; caso contrário, mostra **Drop-off** (ou **Drop-off \| Access denied**). Ele também mostra os participantes que o seguiram e os **Misclicks**. Clique em qualquer tela de um caminho para visualizá-la.
+
+Visitas repetidas e seguidas à mesma tela são agrupadas em uma só. Em tarefas de site em produção, a visualização Diagram pode não estar disponível; **Paths** sempre está.
+
+## O que está disponível para cada fonte
+
+| | Site em produção | Protótipo do Figma | Protótipo multimídia, Interactive flow | Protótipo multimídia, Sequential flow |
+|---|---|---|---|---|
+| Success Rate e Drop-off | Sim | Sim | Sim | Não |
+| Misclick Rate | Não | Estimado | Sim | Não |
+| Total Clicks por tela | Não | Sim | Sim | Não |
+| Etapas, mapas de calor e caminhos | Sim | Sim | Sim | Sim |
+
+Em um protótipo **Sequential flow**, as métricas indisponíveis mostram um traço. Configure o protótipo como **Interactive flow** no [canvas multimídia](/pt-br/media-canvas) para obtê-las.
+
+## Limites do plano Free
+
+No plano Free, as métricas de resumo ficam visíveis, mas a análise por tela e a aba **Journeys** ficam bloqueadas. Faça upgrade para um plano pago para desbloqueá-las. Consulte [Planos e créditos](/pt-br/account/plans-and-credits).
+
+<CardGroup cols={2}>
+  <Card title="Próximo: Resultados dos benchmarks" icon="arrow-right" href="/pt-br/benchmark-results">
+    Leia as pontuações SUS e UXIA-Q da tarefa.
+  </Card>
+  <Card title="Insights e UOS" icon="lightbulb" href="/pt-br/results">
+    Veja os problemas por trás dos números.
+  </Card>
+</CardGroup>

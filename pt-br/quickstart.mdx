@@ -1,0 +1,66 @@
+---
+title: "Execute seu primeiro teste na Uxia em minutos"
+sidebarTitle: "Início rápido"
+description: "Crie sua conta, monte um teste com blocos, lance-o com participantes de IA e analise os resultados, tudo em poucos minutos."
+---
+
+import { RegionalUrl } from "/snippets/regional-url.jsx";
+
+Este guia leva você do cadastro aos primeiros resultados com um teste não moderado e participantes de IA.
+
+<Steps>
+  <Step title="Crie sua conta">
+    Acesse <RegionalUrl value="https://platform.uxia.app/" label="platform.uxia.app" /> e cadastre-se com seu e-mail ou com sua conta do Google ou do Figma. Você vai chegar à **Home**, onde ficam seus projetos, testes e públicos.
+  </Step>
+  <Step title="Crie um teste">
+    Clique em **Create test**, escolha **Unmoderated test**, dê um título ao teste e, se quiser, adicione-o a um projeto. Clique em **Create test** para abrir o editor. Consulte [Criar seu teste](/pt-br/build-your-test).
+  </Step>
+  <Step title="Adicione um bloco de tarefa">
+    No seletor **Add a block**, escolha o tipo de tarefa que corresponde ao que você quer testar:
+
+    - **Live website task**: um site em produção, ambiente de staging ou protótipo em código, por URL.
+    - **Figma prototype task**: o link de compartilhamento de um protótipo do Figma.
+    - **Media prototype task**: um protótipo clicável que você monta com suas próprias imagens.
+
+    Depois, preencha o essencial:
+
+    - **Task**: a ação concreta que os participantes devem realizar, como *"Comprar um passe mensal de metrô com cartão de crédito."* Consulte [Tarefa](/pt-br/mission).
+    - **Scenario**: quem é o participante e por que ele está ali. Consulte [Cenário](/pt-br/test-scenario).
+    - **Stop condition**: o que aparece na tela quando a tarefa é concluída (tarefas de site em produção e do Figma). Consulte [Condição de parada](/pt-br/stop-condition).
+  </Step>
+  <Step title="Adicione mais blocos (opcional)">
+    Adicione um bloco **Survey** depois da tarefa para fazer perguntas complementares, um bloco **Card sorting** para testar os rótulos da sua navegação ou um bloco **Accessibility check** para suas telas principais. Consulte [Bloco de pesquisa](/pt-br/survey-block), [Bloco de card sorting](/pt-br/card-sorting) e [Bloco de verificação de acessibilidade](/pt-br/accessibility-block).
+  </Step>
+  <Step title="Comece a recrutar">
+    Clique em **Start recruiting**. Em **AI participants**, selecione um público (ou clique em **Create audience** para criar um) e escolha quantos participantes incluir. Consulte [Participantes de IA](/pt-br/ai-participants) e [Criar um público](/pt-br/audiences/building-an-audience).
+
+    <Tip>
+      Cole a URL do seu produto no Quick Fill do criador de públicos, e a Uxia sugere um perfil de público para seu produto e setor.
+    </Tip>
+  </Step>
+  <Step title="Lance o teste">
+    Confira a estimativa de créditos e clique em **Launch test**. A Uxia revisa sua configuração em alguns segundos e sinaliza o que não estiver claro antes de os participantes começarem. Consulte [Recrutar participantes](/pt-br/recruit-participants).
+
+    Não há espera pelo recrutamento, ausências nem agendamentos. Você pode sair da página: enviaremos um e-mail quando os resultados estiverem prontos.
+  </Step>
+  <Step title="Analise os resultados">
+    Os resultados aparecem na fase **Analyze** à medida que os participantes terminam. Para cada tarefa, você recebe:
+
+    - **Insights**: problemas de usabilidade classificados por prioridade, com evidências e sugestões de correção, além do Usability Optimization Score (UOS). Consulte [Insights e UOS](/pt-br/results).
+    - **Transcripts**: a jornada passo a passo de cada participante, pensando em voz alta. Consulte [Transcrições](/pt-br/test-transcripts).
+    - **Analytics and journeys**: taxa de sucesso, abandono, cliques errados, mapas de calor e caminhos. Consulte [Análises e jornadas](/pt-br/analytics).
+
+    Use o [Ask AI](/pt-br/ask-ai) para fazer perguntas sobre os resultados e [compartilhe ou exporte](/pt-br/share-and-export) tudo com sua equipe.
+  </Step>
+</Steps>
+
+## O que fazer em seguida
+
+<CardGroup cols={2}>
+  <Card title="Adicionar participantes humanos" icon="users" href="/pt-br/test-links">
+    Envie o mesmo teste a pessoas reais com um link de teste.
+  </Card>
+  <Card title="Como a Uxia funciona" icon="circle-question-mark" href="/pt-br/how-it-works">
+    Entenda testes, blocos, participantes e créditos.
+  </Card>
+</CardGroup>

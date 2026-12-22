@@ -1,0 +1,73 @@
+---
+title: "Transcrições"
+description: "Acompanhe cada participante de IA por um bloco de tarefa, etapa por etapa: o que fez, o que disse, por quê e o que viu."
+---
+
+A aba **Transcripts** de um [bloco de tarefa](/pt-br/task-block) reproduz a sessão de cada participante de IA etapa por etapa. Enquanto os [Insights](/pt-br/results) dizem *o que* deu errado no conjunto dos participantes, uma transcrição mostra *por quê*: cada ação, o que o participante pensou em voz alta e a tela que ele estava vendo.
+
+Recorra a ela quando quiser conferir um insight na sessão original, entender um abandono ou citar um participante com as palavras dele. Na aba **Evidence** de um insight, clicar em uma citação leva você direto àquele momento aqui.
+
+## Escolha um participante
+
+Use o seletor de participantes no canto superior esquerdo para alternar entre as sessões. Quando há vários públicos, os participantes são agrupados por público. Os participantes que não concluíram uma tarefa obrigatória anterior aparecem em **Didn't reach this task** e são excluídos das estatísticas desta tarefa.
+
+Abaixo do seletor:
+
+| Elemento | O que mostra |
+|---|---|
+| Selo de resultado | Como a sessão terminou |
+| **Steps** | O número de etapas registradas para este participante |
+| **Misclicks** | A proporção de interações que não atingiram uma área interativa válida. Não disponível em tarefas de site em produção. |
+
+O selo de resultado é um destes:
+
+| Selo | Significado |
+|---|---|
+| **Success** | O participante concluiu a tarefa. |
+| **Drop-off** | O participante não concluiu a tarefa. |
+| **Drop-off \| Access denied** | O site negou o acesso ou bloqueou o participante com proteção antibot. |
+| **Stalled** | O participante não conseguiu avançar, e a sessão foi encerrada. |
+| **Max steps** | O participante atingiu o número máximo de etapas permitido por execução. Fale conosco se precisar de um limite maior. |
+
+Os protótipos multimídia configurados como **Sequential flow** não mostram o selo, as etapas nem os cliques errados.
+
+À direita, **Search** localiza palavras em toda a transcrição (pressione Enter para passar de uma ocorrência a outra), e **View profile** abre o perfil demográfico e psicológico do participante.
+
+## Leia uma sessão
+
+A coluna da esquerda é a transcrição; a da direita mostra as capturas de tela. Elas ficam sincronizadas: role as etapas e a captura de tela acompanha, ou navegue pelas capturas de tela e a transcrição acompanha. Arraste o divisor para redimensionar as colunas.
+
+- **Card da tarefa.** A tarefa que os participantes receberam, como você a escreveu na fase Build.
+- **Cards de etapa.** Etapas consecutivas na mesma tela compartilham um card, identificado como **Step 3** ou **Steps 3-5**. Cada ação mostra o que o participante fez (um clique, uma digitação, uma rolagem) e o comentário dele em primeira pessoa. Clique em **Show more details** para ver o **Input value** que ele digitou, o raciocínio (**Reasoning**) e a expectativa (**Expectation**) sobre o que aconteceria em seguida.
+- **Card de resumo.** A reflexão final do participante sobre toda a jornada. **Show more details** abre a **Issues analysis** dele.
+
+Os sinais de falha aparecem nos cards de etapa: um ícone de ação destacado significa **This action did not advance the tester**, e o banner **Too many actions failed - skipped to next frame** aparece quando nenhuma das ações em uma tela fez o participante avançar. Em sites em produção, um selo **Access denied** marca a etapa em que o participante foi bloqueado.
+
+Use o menu de visualização de frames acima das capturas de tela para alternar entre **Clickmap** (onde o participante clicou), **Heatmap** e **Image** (a captura de tela simples).
+
+## Converse com um participante em uma etapa
+
+No card da etapa ativa, clique em **Chat** para perguntar ao participante sobre aquele momento exato, por exemplo por que ele ignorou um botão ou o que esperava encontrar. Ele responde com o que sabia naquela etapa. Consulte [Conversar com participantes](/pt-br/chat-with-testers).
+
+## Enquanto o teste está em execução
+
+As transcrições chegam ao vivo enquanto o bloco está em execução, e esta é a única aba disponível até a execução terminar. Se você rolar para cima enquanto novas etapas chegam, clique em **New transcripts (N)** para ir à mais recente.
+
+Se todos os participantes de IA tiverem sido bloqueados em um site em produção, um banner explica que não foi possível concluir o teste e que 80% dos créditos foram reembolsados.
+
+## Limites do plano Free
+
+No plano Free, você vê as ações e os comentários de todos os participantes, mas **Reasoning** e **Expectation** de cada etapa ficam bloqueados. Faça upgrade para um plano pago para desbloqueá-los. Consulte [Planos e créditos](/pt-br/account/plans-and-credits).
+
+<Note>
+  Esta aba mostra participantes de IA. Para assistir às gravações dos participantes humanos na mesma tarefa, mude o tipo de participante para **Human participants**. Consulte [Resultados de participantes humanos](/pt-br/human-insights).
+</Note>
+
+<CardGroup cols={2}>
+  <Card title="Próximo: Análises e jornadas" icon="arrow-right" href="/pt-br/analytics">
+    Veja a taxa de sucesso, os cliques errados, os mapas de calor e os caminhos de todos os participantes.
+  </Card>
+  <Card title="Conversar com participantes" icon="message-circle" href="/pt-br/chat-with-testers">
+    Faça perguntas de acompanhamento depois do teste.
+  </Card>
+</CardGroup>

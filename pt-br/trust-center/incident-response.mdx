@@ -1,0 +1,49 @@
+---
+title: "Resposta a incidentes e continuidade de negócios"
+sidebarTitle: "Resposta a incidentes"
+description: "Como a Uxia detecta, trata e comunica incidentes de segurança, mantém o serviço disponível e como relatar uma vulnerabilidade."
+icon: "siren"
+---
+
+## Resposta a incidentes
+
+A Uxia mantém um processo documentado de gestão de incidentes, seguido em todos os incidentes confirmados:
+
+<Steps>
+  <Step title="Detectar e avaliar">
+    Os eventos de segurança vêm do monitoramento e dos alertas automáticos, das transcrições dos participantes de IA e de relatos de funcionários, clientes e pesquisadores. Cada evento é analisado e classificado por gravidade.
+  </Step>
+  <Step title="Conter">
+    Primeiro, limitamos o impacto. Em incidentes que envolvem participantes de IA, isso significa interromper as sessões afetadas e revogar as credenciais de sessão.
+  </Step>
+  <Step title="Erradicar e recuperar">
+    Eliminamos a causa raiz e restauramos os sistemas afetados a um estado íntegro conhecido.
+  </Step>
+  <Step title="Aprender">
+    Todo incidente passa por uma revisão posterior. As constatações levam a ações corretivas e, quando necessário, a novos controles.
+  </Step>
+</Steps>
+
+## Notificação aos clientes
+
+- **Violações de dados pessoais.** Notificamos os clientes afetados sem demora injustificada e no máximo 24 horas após tomarmos conhecimento de uma violação.
+- **Incidentes de serviço.** Os incidentes relevantes que afetam o serviço são comunicados por e-mail ou por aviso no produto, com atualizações até que sejam resolvidos.
+- **Manutenção programada.** Avisamos com pelo menos 48 horas de antecedência sobre manutenções planejadas que devam causar indisponibilidade.
+
+## Continuidade de negócios e disponibilidade
+
+- **Serviços gerenciados resilientes.** A plataforma é executada em serviços de nuvem gerenciados com alta disponibilidade integrada. O banco de dados é implantado como um replica set com backups automáticos, e o armazenamento de arquivos é redundante em cada região.
+- **Backups.** Os backups são criptografados e mantidos de forma rotativa por no máximo 90 dias.
+- **Lançamentos reversíveis.** Qualquer lançamento pode ser revertido para a versão anterior reconhecidamente íntegra.
+- **Planos testados.** Há um plano de continuidade de negócios e um runbook de recuperação de desastres em vigor, exercitados pelo menos uma vez por ano.
+- **Níveis de serviço.** Um acordo de nível de serviço (SLA) com compromissos de disponibilidade e suporte está disponível para clientes com contrato. Consulte [Documentação de segurança](/pt-br/trust-center/documents).
+
+## Relate uma vulnerabilidade
+
+Se você acredita ter encontrado uma vulnerabilidade de segurança na Uxia, escreva para [hello@uxia.app](mailto:hello@uxia.app) com "Security" no assunto. Inclua as etapas para reproduzi-la e todos os detalhes que possam ajudar.
+
+Durante a investigação, não acesse nem altere dados de outros usuários, não degrade o serviço e não divulgue o problema publicamente antes que tenhamos a oportunidade de corrigi-lo.
+
+<Card title="Voltar à Central de confiança" icon="shield-check" href="/pt-br/trust-center/overview">
+  Visão geral do programa de segurança, conformidade e privacidade da Uxia.
+</Card>

@@ -1,0 +1,64 @@
+---
+title: "Fluxos que os participantes de IA não conseguem concluir"
+sidebarTitle: "Fluxos não compatíveis"
+description: "Logins sociais, códigos de verificação e proteção contra bots barram os participantes de IA. Veja os avisos da Uxia e como contornar cada caso."
+---
+
+Os participantes de IA navegam como usuários reais, mas algumas etapas dependem de coisas a que eles não têm acesso: uma conta de terceiros, uma caixa de entrada ou um telefone, ou um site que bloqueia navegadores automatizados. Planeje-se para essas etapas antes de lançar o teste; caso contrário, os participantes travam e os resultados mostram uma atrito que não está no seu design.
+
+Nas tarefas de site em produção e de protótipo do Figma, a Uxia avisa você abaixo do campo **Task** quando seu texto menciona um desses fluxos. Clique em **Learn more** em um aviso para abrir um guia rápido, *Flows Not Supported by AI Participants*. Esta página aborda os mesmos casos com mais detalhes.
+
+## Logins sociais
+
+> Warning: social login detected in this task. AI participants will fail on social authentication unless it is a Figma prototype flow. Use email/password authentication.
+
+Fluxos de login de terceiros, como "Fazer login com o Google" ou login único (SSO), abrem pop-ups e redirecionamentos externos que os participantes de IA não conseguem concluir de ponta a ponta de forma confiável.
+
+**Como contornar:**
+
+- Crie uma conta de teste que faça login com e-mail e senha e adicione-a com **+ Add credentials**. Consulte [Credenciais dos participantes](/pt-br/tester-credentials).
+- Escreva a tarefa com base nesse login, por exemplo: "Faça login com seu e-mail e sua senha e depois…".
+
+Em uma tarefa de protótipo do Figma, um botão de login social é apenas mais uma tela do protótipo, então os participantes conseguem passar por ele.
+
+## Códigos de verificação
+
+> Warning: sign-up/register flow detected in this task. Make sure the flow does not require verification codes, validation emails, or 2FA because AI participants cannot complete those steps.
+
+Códigos por e-mail ou SMS, códigos de 2FA e senhas de uso único dependem de uma caixa de entrada ou de um dispositivo que os participantes não conseguem acessar. O mesmo vale para CAPTCHAs. O aviso aparece sempre que a tarefa menciona cadastro, registro ou criação de conta. Se o seu fluxo não tiver etapa de verificação, você pode ignorá-lo.
+
+**Como contornar:**
+
+- Teste em um ambiente de staging em que a verificação por e-mail, a 2FA e o CAPTCHA estejam desativados para contas de teste.
+- Comece a tarefa depois do cadastro: forneça aos participantes uma conta de teste existente com [credenciais](/pt-br/tester-credentials) e teste o que vem a seguir.
+- Encerre a execução antes da etapa de verificação com uma [condição de parada](/pt-br/stop-condition), como "Pare quando for solicitado um código de verificação."
+
+## Instruções para pensar em voz alta e dar feedback
+
+> Warning: think-aloud or feedback instructions detected. AI participants already record observations during the test, so this wording will be removed before the test runs.
+
+Os participantes de IA já compartilham pensamentos e reações ao longo de cada sessão. Instruções como "pense em voz alta", "compartilhe sua primeira impressão" ou "conte o que você acha", na tarefa ou na condição de parada, são removidas antes da execução do teste.
+
+**Como contornar:**
+
+- Remova a instrução e mantenha a [tarefa](/pt-br/mission) focada na ação.
+- Para coletar opiniões, adicione um [bloco de pesquisa](/pt-br/survey-block) depois da tarefa.
+
+## Proteção contra bots e acesso negado
+
+Alguns sites bloqueiam navegadores automatizados com medidas antibot ou uma página de acesso negado.
+
+- **Ao adicionar o link.** Se a Uxia detectar proteção contra bots, o modal de link mostrará *"This live page may not be navigable by testers."* e você não poderá salvar o link. Clique em **Contact us**, e forneceremos à sua equipe de TI instruções para incluir os participantes de IA da Uxia na lista de permissões. Consulte [Links de site em produção e do Figma](/pt-br/source#proteção-contra-bots).
+- **Durante a execução.** Se um site bloquear um participante de IA no meio da sessão, esse participante será marcado como **Drop-off | Access denied** na transcrição.
+- **Se todos os participantes de IA forem bloqueados**, o teste não poderá ser concluído, e 80% dos créditos serão reembolsados à sua organização. Um banner nos resultados confirma o reembolso.
+
+Para manter os participantes de IA restritos ao seu alvo e longe dos dados de produção, consulte [Restrições dos participantes de IA](/pt-br/account/security/ai-participant-restrictions).
+
+<CardGroup cols={2}>
+  <Card title="Credenciais dos participantes" icon="key" href="/pt-br/tester-credentials">
+    Forneça aos participantes de IA logins com e-mail e senha para fluxos com acesso restrito.
+  </Card>
+  <Card title="Restrições dos participantes de IA" icon="shield-check" href="/pt-br/account/security/ai-participant-restrictions">
+    Controle o que os participantes de IA podem acessar e fazer.
+  </Card>
+</CardGroup>

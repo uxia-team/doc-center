@@ -1,0 +1,63 @@
+---
+title: "Resultados dos benchmarks"
+sidebarTitle: "Benchmarks"
+description: "Leia as pontuações SUS e UXIA-Q de um bloco de tarefa, compare-as com benchmarks do setor e veja o que influencia cada uma."
+---
+
+Os benchmarks transformam uma tarefa em números padronizados que você pode comparar entre testes e acompanhar ao longo do tempo. Quando você ativa **Measure usability with SUS** ou **Measure user experience with UXIA-Q** em um [bloco de tarefa](/pt-br/task-block), cada participante de IA responde ao questionário padrão depois da tarefa. Os resultados aparecem na aba **Benchmarks** do bloco, com uma seção por benchmark.
+
+A aba **Benchmarks** só aparece quando pelo menos um benchmark foi ativado e fica disponível quando a execução termina.
+
+## SUS
+
+A **System Usability Scale** é um questionário amplamente utilizado, com 10 perguntas e pontuação de 0 a 100. A seção mostra a pontuação em uma escala colorida, com um selo de nota, um marcador da média do setor (**Average**), que é 68, e uma breve explicação do resultado.
+
+| Nota | Classificação | Pontuação |
+|---|---|---|
+| **F** | Poor | Abaixo de 51 |
+| **B** | Acceptable | 51 a 68 |
+| **A** | Good | 68 a 80,3 |
+| **A+** | Excellent | Acima de 80,3 |
+
+Uma pontuação acima de 68 significa que os participantes acharam a experiência mais fácil de usar do que a média. Use a SUS para comparar versões do mesmo fluxo ou para acompanhar a usabilidade a cada lançamento. Consulte [SUS](/pt-br/sus) para ver as 10 perguntas.
+
+## UXIA-Q
+
+A **UXIA-Q** mede a qualidade geral da experiência em quatro pilares, com duas perguntas cada:
+
+| Pilar | O que mede | Perguntas |
+|---|---|---|
+| **Usability** | O quanto é fácil usar o produto e navegar nele | Fácil de usar, fácil de navegar |
+| **Trust** | O quanto o produto parece confiável e quanta confiança os participantes teriam em fazer negócios com ele | Informações confiáveis, confiança para fazer negócios |
+| **Appearance** | O quanto a apresentação é atraente e limpa | Atraente, apresentação limpa |
+| **Loyalty** | A probabilidade de os participantes voltarem ao produto e o recomendarem | Probabilidade de voltar, probabilidade de recomendar |
+
+A seção começa com um gráfico de radar dos quatro pilares em uma escala de 1 a 5. Passe o cursor sobre um ponto para ver a explicação dele ou clique nele para selecionar aquele pilar. As abas dos pilares (**Usability**, **Trust**, **Appearance**, **Loyalty**) mostram, para o pilar selecionado:
+
+- Uma leitura em linguagem simples, como "Quite easy to use".
+- A pontuação do pilar, de um máximo de 5.
+- **Questions asked**: cada pergunta com a pontuação média.
+- Uma explicação dos motivos por trás da pontuação.
+
+Juntos, os pilares compõem a **UXIA-Q Score**. Consulte [Pontuação UXIA-Q](/pt-br/uxia-q-score) para ver as perguntas completas.
+
+## Filtre por público
+
+Quando você filtra os resultados por público, as pontuações são recalculadas para os públicos selecionados, e a seção mostra **Calculated for filtered audiences:** com os selos deles. Se não for possível recalcular uma pontuação para o filtro, a seção mostra **All audiences** para você saber que ela ainda abrange todos. Consulte [Analisar resultados](/pt-br/analyze-results) para saber mais sobre os filtros.
+
+## Como os benchmarks se relacionam com o UOS
+
+Os benchmarks captam o que os participantes *dizem* sobre a experiência. O [Usability Optimization Score](/pt-br/results) é construído a partir dos insights, ou seja, do que os participantes *encontraram*. Um não influencia o outro, então leia os dois lado a lado. Por exemplo, uma boa pontuação SUS com um UOS baixo pode significar que os participantes gostaram do produto em geral, mas ainda assim encontraram problemas específicos que vale a pena corrigir.
+
+## Planos e créditos
+
+Os benchmarks estão disponíveis nos planos pagos. Cada benchmark acrescenta 1 crédito por participante de IA ao custo do bloco de tarefa. No plano Free, não é possível ativar benchmarks, e as pontuações deles ficam bloqueadas. Consulte [Planos e créditos](/pt-br/account/plans-and-credits).
+
+<CardGroup cols={2}>
+  <Card title="SUS" icon="clipboard-list" href="/pt-br/sus">
+    As 10 perguntas da SUS e como a Uxia as aplica.
+  </Card>
+  <Card title="Pontuação UXIA-Q" icon="gauge" href="/pt-br/uxia-q-score">
+    Os quatro pilares e as oito perguntas por trás da UXIA-Q.
+  </Card>
+</CardGroup>

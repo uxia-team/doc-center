@@ -1,0 +1,62 @@
+---
+title: "Integração com o Figma e protótipos na Uxia"
+sidebarTitle: "Figma"
+description: "Use o Figma com a Uxia: entre com sua conta do Figma ou teste um protótipo público com uma tarefa de protótipo do Figma."
+---
+
+Há duas maneiras de usar o Figma com a Uxia. Você pode entrar na Uxia com sua conta do Figma e pode testar um protótipo do Figma colando o link dele em uma **Figma prototype task**. Para testar um protótipo, não é preciso fazer login no Figma nem ter qualquer conexão com ele.
+
+## Entrar na Uxia com o Figma
+
+O Figma está disponível como opção de login social. Ao criar uma conta ou entrar na Uxia, clique em **Continue with Figma** para usar seu login do Figma em vez de criar uma senha separada para a Uxia.
+
+Isso é independente de testar um protótipo. Você pode usar o Figma como provedor de login sem testar nada do Figma, e pode testar protótipos do Figma sem entrar com o Figma.
+
+## Testar um protótipo do Figma
+
+Uma tarefa de protótipo do Figma permite que os participantes realizem uma tarefa no seu protótipo enquanto pensam em voz alta. A Uxia abre o protótipo pelo link, então ele precisa estar acessível publicamente.
+
+<Steps>
+  <Step title="Compartilhe o protótipo publicamente">
+    No Figma, abra o protótipo e configure o compartilhamento para que **qualquer pessoa com o link** possa vê-lo. Copie o link do protótipo. Ele começa com `https://www.figma.com/proto/`.
+  </Step>
+  <Step title="Adicione uma tarefa de protótipo do Figma">
+    Na fase Build do seu teste, adicione um bloco **Figma prototype task**.
+  </Step>
+  <Step title="Cole o link do protótipo">
+    Cole o link, escolha um viewport e deixe a Uxia fazer a verificação. Se o protótipo não estiver acessível publicamente, a Uxia avisa você. Atualize as configurações de compartilhamento no Figma e verifique de novo.
+  </Step>
+  <Step title="Conclua o bloco e recrute">
+    Escreva a [Tarefa](/pt-br/mission), o [Cenário](/pt-br/test-scenario) e a [Condição de parada](/pt-br/stop-condition) e siga para a fase Recruit.
+  </Step>
+</Steps>
+
+Como o protótipo é público, tanto os participantes de IA quanto os participantes humanos podem abri-lo e usá-lo. Consulte [Links de site em produção e do Figma](/pt-br/source) para ver os detalhes sobre configuração do link, viewports e verificação.
+
+## Testar telas estáticas do Figma
+
+Se o seu design ainda não é um protótipo clicável no Figma, exporte os frames do Figma como imagens e envie-os para uma **Media prototype task**. No canvas do protótipo, você conecta as telas para criar um fluxo clicável. Consulte [Protótipo multimídia](/pt-br/media-canvas).
+
+## Qual opção usar?
+
+- **Continue with Figma** quando você quer criar ou acessar sua conta da Uxia com suas credenciais do Figma.
+- **Figma prototype task** quando você já tem um protótipo do Figma funcionando e quer que os participantes o testem como está.
+- **Media prototype task** quando você tem telas estáticas e quer criar o fluxo na Uxia.
+
+## Dicas e boas práticas
+
+- Antes de começar a recrutar, confira se o protótipo abre para alguém que não está conectado ao Figma.
+- Aponte o link para o frame inicial do fluxo que você quer testar, para que os participantes comecem no lugar certo.
+- Mantenha o protótipo focado no fluxo da sua tarefa. Páginas e fluxos extras facilitam que os participantes se desviem.
+
+## Páginas relacionadas
+
+<CardGroup cols={2}>
+  <Card title="Links de site em produção e do Figma" href="/pt-br/source">
+    Configure o link, o viewport e a verificação de uma tarefa de site em produção ou de protótipo do Figma.
+  </Card>
+
+  <Card title="Protótipo multimídia" href="/pt-br/media-canvas">
+    Envie telas e transforme-as em um fluxo clicável.
+  </Card>
+</CardGroup>
