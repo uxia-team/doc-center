@@ -1355,8 +1355,7 @@
   },
   "logo": {
     "light": "/images/logomint.svg",
-    "dark": "/images/white_logomint.svg",
-    "href": "https://uxia.app"
+    "dark": "/images/white_logomint.svg"
   },
   "navbar": {
     "links": [],
