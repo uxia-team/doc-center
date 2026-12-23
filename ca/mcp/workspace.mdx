@@ -1,0 +1,38 @@
+---
+title: "Gestiona tests i puja fitxers amb MCP"
+sidebarTitle: "Organització i fitxers"
+description: "Organitza tests per projecte i etiqueta, copia un esborrany i adjunta fitxers a preguntes desades."
+---
+
+Fes servir `list_tests` per trobar el test i `get_test` per comprovar ID, projecte i etiquetes. Per exemple, “Copia el test de pagament al projecte de desembre, conserva les etiquetes i deixa la còpia com a esborrany”.
+
+| Eines MCP | Quan fer-les servir |
+|---|---|
+| `duplicate_test`, `rename_test`, `move_test_to_project` | La còpia exclou els resultats. Canvia el nom o mou tests dins l’espai de treball. |
+| `list_projects`, `create_project`, `rename_project` | Cerca o crea un projecte abans de moure tests. |
+| `list_tags`, `create_tag`, `set_test_tags` | Envia totes les etiquetes que vulguis conservar, fins a tres. Se substitueix la llista. |
+| `set_project_archived`, `delete_project` | Arxivar amaga el projecte i els tests fins que el restauris. Només pots eliminar definitivament projectes buits. |
+
+## Adjunta un fitxer
+
+Obtén els ID amb `get_test_definition` o `get_interview_guide`. Fins a 2 MB, fes servir `upload_test_image` o `upload_test_document` amb dades en base64. Per a fitxers més grans, prepara la pujada, envia el fitxer amb les capçaleres rebudes i adjunta’l amb la clau de pujada.
+
+| Eines MCP | Quan fer-les servir |
+|---|---|
+| `prepare_test_image_upload`, `attach_test_image` | PNG, JPEG o WebP fins a 5 MB. MP4, WebM o MOV fins a 50 MB només per a estímuls d’entrevista. |
+| `prepare_test_document_upload`, `attach_test_document` | PDF, Word, TXT o Markdown per a enquestes, fins a 3 MB amb MCP. Per a documents més grans fes servir l’[editor](/ca/question-types). |
+
+## Adjunta un fitxer del xat
+
+En un xat connectat que admeti adjunts, afegeix el fitxer al missatge. Claude fa servir `attach_chat_file` i ChatGPT fa servir `attach_chatgpt_file`. Indica l’esborrany i la destinació exacta. Per exemple, «Fes servir aquest vídeo com a estímul per a la pregunta sobre l’enviament de la meva entrevista sobre el pagament. Mostra’m la pregunta actualitzada».
+
+Comprova primer la destinació. Un estímul nou o una imatge de benvinguda nova substitueix l’anterior. El test continua en esborrany.
+
+<CardGroup cols={2}>
+  <Card title="Tests no moderats amb MCP" icon="arrow-right" href="/ca/mcp/unmoderated">
+    Crea un esborrany, aprova el cost del llançament i consulta resultats per bloc amb el servidor MCP d’Uxia.
+  </Card>
+  <Card title="Entrevistes moderades per IA amb MCP" icon="arrow-right" href="/ca/mcp/interviews">
+    Crea una guia, revisa preguntes i recupera evidències de les entrevistes des d’un assistent connectat.
+  </Card>
+</CardGroup>

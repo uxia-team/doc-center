@@ -8,13 +8,14 @@ A **Task block** asks participants to complete one concrete task in your product
 
 ## Choose a task type
 
-In **Add a block**, the **Task** section has three blocks. They differ in what participants navigate:
+In **Add a block**, choose a source under **Task**.
 
 | Block | Use it to test | Source | Stop condition | Credentials and files |
 |---|---|---|---|---|
 | **Live website task** | A live website, web app, staging build, or coded prototype | A public URL | Required | Available |
 | **Figma prototype task** | A Figma prototype | A Figma prototype link (`figma.com/proto/…`) | Required | Available |
 | **Media prototype task** | Designs that aren't built yet | Images you upload and connect on a canvas | None: the task ends at the final frame | Not available |
+| [**Mobile app task**](/android-app) | Test an Android app with AI participants | APK / XAPK | Required | Available |
 
 A live website task works with almost anything that has a public URL:
 
@@ -31,15 +32,15 @@ Under the source, each block has the fields that define the session:
 
 - **Task**: the one thing participants try to do. See [Task](/mission).
 - **Scenario**: the situation and motivation behind it. See [Scenario](/test-scenario).
-- **Stop condition**: the on-screen end state that ends the run. Live website and Figma prototype tasks only. See [Stop condition](/stop-condition).
+- [**Stop condition**](/stop-condition) defines when to stop on a website, in Figma or in an Android app.
 
-Each field is required and takes up to 500 characters. Each also has a **Tips** button that suggests rewrites.
+Each field is required and takes up to 1000 characters. Each also has a **Tips** button that suggests rewrites.
 
 You can also add an optional **research goal** with **\+ Add research goal**, under the source: what you want to learn from the task. Participants never see it, and the insights that answer it are tagged and shown first. See [Research goal](/research-goal).
 
 ## Test several flows in one test
 
-Keep one goal per task, and add a Task block for each flow you want to test. A test holds up to 3 Task blocks on paid plans, and 1 on the Free plan. Participants take the blocks in order.
+Keep one goal per task, and add a Task block for each flow you want to test. Participants take the blocks in order.
 
 - When you add another block of the same type, Uxia pre-fills its source (the URL, or the frames and flow) from the previous one.
 - When a live website or Figma prototype task uses the same URL as an earlier one, you can turn on **Continue from where participants left the previous task**. Participants then pick up where they stopped instead of starting over. It's off by default.
@@ -51,16 +52,11 @@ At the bottom of each Task block, two toggles add a benchmark: standardized stat
 - **Measure usability with SUS**. See [SUS](/sus).
 - **Measure user experience with UXIA-Q**. See [UXIA-Q score](/uxia-q-score).
 
-Both are off by default. Benchmarks aren't available on the Free plan, where the toggles show an **Upgrade** badge.
+Both are off by default.
 
-## Credits and limits
+## Credits
 
 A Task block costs **20 credits per AI participant**, plus 1 credit per AI participant for each benchmark you switch on. For example, 5 AI participants on one task with SUS and UXIA-Q cost 5 × 22 = 110 credits. Human participants invited with test links cost no credits.
-
-| | Free plan | Paid plans |
-|---|---|---|
-| Task blocks per test | 1 | 3 |
-| Benchmarks (SUS, UXIA-Q) | Not available | Available |
 
 If every AI participant is blocked from a live website, 80% of the credits are refunded. See [Flows AI participants can't complete](/unsupported-flows).
 
@@ -79,7 +75,7 @@ If your flow starts behind a login or asks participants to upload something, use
 
 ## What you get
 
-In the **Analyze** phase, each Task block has its own tabs: **Insights**, **Transcripts**, **Analytics**, **Journeys**, and **Benchmarks** when a benchmark is on.
+In the **Results** phase, each Task block has its own tabs: **Insights**, **Transcripts**, **Analytics**, **Journeys**, and **Benchmarks** when a benchmark is on.
 
 <CardGroup cols={2}>
   <Card title="Insights and UOS" icon="lightbulb" href="/results">

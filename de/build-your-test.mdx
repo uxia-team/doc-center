@@ -15,9 +15,15 @@ Ein Test ist eine Abfolge von **Blöcken**. Teilnehmende durchlaufen die Blöcke
     Wählen Sie **Unmoderated test** – Teilnehmende absolvieren den Test selbstständig, und Sie erhalten Insights, Pfade und Klicks. (Für Live-Interviews mit einem KI-Moderator siehe [KI-moderierte Tests](/de/ai-moderated-tests).)
   </Step>
   <Step title="Namen vergeben und Projekt auswählen">
-    Geben Sie einen **Title** ein (bis zu 72 Zeichen) und wählen Sie ein **Project** oder **No project**. Sie können hier auch ein neues Projekt anlegen. Klicken Sie auf **Create test**, um den Editor zu öffnen.
+    Geben Sie einen **Name** ein (bis zu 72 Zeichen) und wählen Sie ein **Project** oder **No project**. Sie können hier auch ein neues Projekt anlegen. Mit **Add tag** können Sie [den Test mit einem Tag versehen](/de/account/tags), um ihn später nach Thema zu finden. Klicken Sie auf **Create test**, um den Editor zu öffnen.
   </Step>
 </Steps>
+
+## Mit dem Studienassistenten arbeiten
+
+Öffnen Sie **Study assistant** und beschreiben Sie Ablauf, Zielgruppe und Entscheidung. Etwa „Lass zwei Versandarten vergleichen. Ergänze eine Umfrage zu den Gründen der Wahl und eine Begrüßung.“ Hängen Sie Entwürfe an oder fügen Sie die Test-URL ein. Prüfen Sie die Blöcke und lassen Sie sie anpassen oder ändern Sie sie selbst.
+
+Legen Sie unter **Results language** die Sprache der Ergebnisse fest. Richten Sie für menschliche Teilnehmende vor dem Einladen den [Willkommensbildschirm mit Einwilligung](/de/human-setup) und die [Screening-Fragen](/de/screener) ein.
 
 ## Blöcke hinzufügen
 
@@ -28,27 +34,18 @@ In einem leeren Test öffnet sich die Auswahl **Add a block** automatisch. Spät
 | **Task** | **Live website task** | Eine Live-Website, eine Plattform oder einen programmierten Prototyp per URL testen |
 | | **Figma prototype task** | Einen Figma-Prototyp über seinen Freigabelink testen |
 | | **Media prototype task** | Einen Prototyp aus eigenen Bildern erstellen und testen |
+| | [**Mobile app task**](/de/android-app) | Android-App mit KI-Teilnehmenden testen |
 | **Research** | **Survey** | Fragen mit unterschiedlichen Fragetypen stellen |
 | | **Card sorting** | Sehen, wie Teilnehmende Ihre Inhalte gruppieren und benennen |
 | **Audits** | **Accessibility check** | Ihre Screens gegen WCAG 2.2 AA oder AAA prüfen |
+| **Human-only blocks** | [**Welcome Screen**](/de/human-setup) | Test vorstellen und Einwilligung einholen |
+| | [**Screener**](/de/screener) | Teilnahmevoraussetzungen prüfen |
 
 Jeder Block hat eine eigene Seite: [Aufgabenblock](/de/task-block), [Umfrageblock](/de/survey-block), [Card-Sorting-Block](/de/card-sorting) und [Block zur Barrierefreiheitsprüfung](/de/accessibility-block).
 
 <Tip>
   Wenn Sie einen zweiten Block desselben Typs hinzufügen, übernimmt Uxia die Quelle (URL oder Prototyp) aus dem vorherigen Block. So testen Sie mehrere Abläufe desselben Produkts in Sekunden.
 </Tip>
-
-### Limits pro Test
-
-| | Free-Plan | Kostenpflichtige Pläne |
-|---|---|---|
-| Aufgabenblöcke (alle drei Typen zusammen) | 1 | 3 |
-| Umfrageblöcke | 1 | 3 |
-| Umfragefragen (im gesamten Test) | 5 | 30 |
-| Blöcke zur Barrierefreiheitsprüfung | Nicht verfügbar | 1 (bis zu 5 Frames) |
-| Card-Sorting-Blöcke | Unbegrenzt | Unbegrenzt |
-
-Wenn Sie ein Limit erreichen, wird der Block in der Auswahl deaktiviert. Im Free-Plan tragen gesperrte Blöcke ein **Upgrade**-Badge.
 
 ## Blöcke organisieren
 
@@ -79,7 +76,7 @@ Der rote Problemzähler in der Kopfzeile listet alle offenen Probleme nach Block
 
 ## Rekrutierung beginnen
 
-Wenn Ihre Blöcke bereit sind, klicken Sie auf **Start recruiting**. Uxia prüft jeden Block; fehlt etwas, gelangen Sie zum ersten Problem. Andernfalls öffnet sich die Phase **Recruit**, in der Sie Ihre Teilnehmenden auswählen.
+Wenn Ihre Blöcke bereit sind, klicken Sie auf **Recruit**. Uxia prüft jeden Block; fehlt etwas, gelangen Sie zum ersten Problem. Andernfalls öffnet sich die Phase **Recruit**, in der Sie Ihre Teilnehmenden auswählen.
 
 <Note>
   Sie können Blöcke so lange bearbeiten, bis Sie KI-Teilnehmende starten. Bevor KI-Teilnehmende beginnen, führt Uxia eine kurze [Testprüfung](/de/recruit-participants#testprüfung) durch, um unklare Aufgaben oder Fragen zu erkennen.

@@ -1,13 +1,15 @@
 ---
 title: "Resultats dels participants humans"
-description: "Revisa les sessions dels participants humans a Analyze: mètriques d'èxit, enregistraments, transcripcions, notes i respostes d'enquesta."
+sidebarTitle: "Resultats de participants humans"
+description: "Revisa les sessions dels participants humans a Results: mètriques d'èxit, enregistraments, transcripcions, notes i respostes d'enquesta."
+icon: "video"
 ---
 
-Quan algú fa el teu test a través d'un [enllaç de test](/ca/test-links) o d'un [panell humà](/ca/human-panel), la seva sessió apareix a la fase [Analyze](/ca/analyze-results). Cada sessió inclou un enregistrament de la pantalla, la veu del participant, una transcripció automàtica i les seves respostes, de manera que pots veure el comportament real al costat del que han fet els teus participants d'IA.
+Obre **Recordings** per veure la sessió sencera. A **Screener** consulta respostes, qui va passar el filtre i qui va quedar fora. Filtra per enllaç per comparar grups i obre una tasca o enquesta per examinar una resposta.
 
 ## Canvia als resultats humans
 
-A la part superior d'Analyze, obre el menú de tipus de participant i tria **Human participants**. Tria **AI participants** per tornar-hi. Les dues vistes són independents: no n'hi ha cap de combinada, així que has d'alternar entre totes dues per comparar-les.
+A la part superior d'Results, obre el menú de tipus de participant i tria **Human participants**. Tria **AI participants** per tornar-hi. Les dues vistes són independents: no n'hi ha cap de combinada, així que has d'alternar entre totes dues per comparar-les.
 
 En mode humà, el filtre que hi ha al costat del menú mostra els teus enllaços de test i el nombre de participants de cadascun. Selecciona els enllaços que vulguis i fes clic a **Filter**. La selecció s'aplica a tots els blocs.
 
@@ -43,6 +45,8 @@ A **Actions**, **Download clip** desa l'enregistrament de **Screen view** o de *
 
 Fes clic en una sessió per obrir el reproductor. La pestanya **Transcripts** segueix el vídeo: fes clic en una línia per saltar a aquell moment. Selecciona un fragment de text per ressaltar-lo i fes clic a **Add note** per desar-lo. Les teves notes apareixen a la pestanya **Notes**.
 
+Per enviar un company a l’inici d’una resposta, obre-la al reproductor i copia l’URL del navegador. Consulta [enllaços directes i actualitzacions de l’informe](/ca/unmoderated-report).
+
 En les tasques de prototip multimèdia, una pestanya **Frames** mostra cada pantalla amb els clics dels participants en forma de mapa de calor, a més de la taxa de clics erronis i el temps mitjà en aquella pantalla.
 
 ## Blocs d'enquesta
@@ -53,31 +57,24 @@ Els resultats d'enquesta tenen dues pestanyes, igual que per als participants d'
 
 Els card sortings fets per persones fan servir les mateixes vistes de resultats que els dels participants d'IA. Consulta [Resultats del card sorting](/ca/card-sorting-results).
 
-## Límits per pla
-
-| Pla | Sessions humanes als resultats |
-|---|---|
-| Free | No disponible |
-| Starter | No inclòs |
-| Pro | Les 10 primeres sessions de cada test |
-| Custom | Il·limitades |
-
-Al pla Pro, les sessions a partir de l'onzena apareixen difuminades amb **Upgrade to unlock**.
+<Card title="Genera i actualitza l’informe del test no moderat" icon="arrow-right" href="/ca/unmoderated-report">
+  Revisa troballes de diversos blocs, afegeix respostes humanes i segueix una cita fins a la gravació.
+</Card>
 
 ## Per què combinar participants d'IA i humans
 
 <Tip>
-  Els participants d'IA et donen resultats en minuts i et permeten fer totes les rondes que necessitis. Els participants humans hi aporten profunditat emocional, context viscut i el comportament imprevisible que només té la gent real. Fes servir els participants d'IA per iterar ràpidament i acotar els problemes. Després, fes servir les sessions humanes per confirmar les conclusions, descobrir casos límit i guanyar-te la confiança de les parts interessades.
+  Compara la mateixa tasca en tots dos grups. Si els participants d’IA no han vist un botó, comprova si els participants humans l’han vist i què n’han dit.
 </Tip>
 
 ## Preguntes freqüents
 
 <AccordionGroup>
   <Accordion title="He de fer servir primer participants d'IA?">
-    No. Pots reclutar participants humans en qualsevol test des de la fase [Recruit](/ca/recruit-participants), amb participants d'IA o sense.
+    No. Fes servir [Recruit](/ca/recruit-participants) per convidar persones directament. Els tests amb una tasca d’Android només admeten participants d’IA. Una comprovació d’accessibilitat per si sola no requereix participants.
   </Accordion>
   <Accordion title="Els participants poden fer servir qualsevol dispositiu?">
-    Els participants necessiten un navegador d'escriptori que permeti enregistrar la pantalla. La captura de la pantalla i del micròfon es fa al navegador, sense descarregar res. La càmera per enregistrar la cara només és obligatòria quan l'enllaç de test ho demana.
+    Fes servir un dispositiu permès per l’enllaç. Per a un lloc web en producció, utilitza un navegador d’escriptori que pugui compartir tota la pantalla. Només es grava la pantalla en dispositius compatibles.
   </Accordion>
   <Accordion title="Com es generen les transcripcions?">
     Automàticament, a partir de l'àudio de cada sessió. Una sessió mostra **Processing** fins que l'enregistrament i la transcripció estan a punt.

@@ -2,14 +2,19 @@
 title: "Ergebnisse analysieren"
 sidebarTitle: "Übersicht"
 description: "Verfolgen Sie Ihren Test live und lesen Sie die Ergebnisse Block für Block: Fortschritt, KI- und menschliche Teilnehmende, Filter, Testabbruch, Erstattungen."
+icon: "layout-dashboard"
 ---
 
-In der Phase **Analyze** finden Sie Ihre Ergebnisse. Sie müssen nicht warten, bis der Test abgeschlossen ist: Die Ergebnisse treffen Block für Block ein, während Teilnehmende Ihren Test durchlaufen. Klicken Sie in der Kopfzeile des Tests auf **Analyze**, um die Phase zu öffnen. Sie wird verfügbar, sobald Sie den Test starten, einen Testlink erstellen oder ein menschliches Panel anfordern.
+Wählen Sie in der Seitenleiste **Results**. Verfolgen Sie den Fortschritt und öffnen Sie abgeschlossene Blöcke, um die Ergebnisse zu prüfen. Sie können schon während der Erhebung zurückkehren.
+
+<Card title="Bericht zum unmoderierten Test aktualisieren" icon="arrow-right" href="/de/unmoderated-report">
+  Prüfen Sie blockübergreifende Befunde, ergänzen Sie neue Antworten und folgen Sie einem Zitat zur Aufnahme.
+</Card>
 
 ## Orientierung
 
 - **Kopfzeile.** Klicken Sie auf den Testtitel, um die Anzahl der Teilnehmenden und das Datum zu sehen und den Test umzubenennen (**Rename**), zu exportieren (**Export**) oder zu teilen (**Share**) (siehe [Teilen und exportieren](/de/share-and-export)). Rechts befinden sich der Chip für zurückerstattete Credits, **Stop test**, solange der Test läuft, und der Teilnehmenden-Umschalter.
-- **Seitenleiste.** Oben befindet sich ein Umschalter **Blocks | Chat**. **Blocks** listet eine Zeile pro Block auf; **Chat** öffnet [Ask AI](/de/ask-ai).
+- Öffnen Sie unter **Results** einen Block, stellen Sie unter [**Chat**](/de/ask-ai) Fragen zu den Daten oder prüfen Sie die Ergebnisse aller Blöcke unter [**Report**](/de/unmoderated-report).
 - **Ergebnisse.** Die Ergebnisse des ausgewählten Blocks, mit Tabs, die vom Blocktyp abhängen. Über die Sprechblase **Share feedback on these results** teilen Sie uns mit, wie nützlich die Ergebnisse waren.
 
 Jede Blockzeile zeigt den Titel und einen Untertitel. Während der Test läuft, zeigt der Untertitel den Status des Blocks:
@@ -35,9 +40,9 @@ Während ein Aufgabenblock läuft, öffnet er sich auf dem Tab **Transcripts**, 
 
 ## Zwischen KI- und menschlichen Teilnehmenden wechseln
 
-Der Teilnehmenden-Umschalter in der Kopfzeile schaltet die gesamte Analyze-Ansicht zwischen **AI participants** und **Human participants** um (siehe [Ergebnisse menschlicher Teilnehmender](/de/human-insights)).
+Der Teilnehmenden-Umschalter in der Kopfzeile schaltet die gesamte Results-Ansicht zwischen **AI participants** und **Human participants** um (siehe [Ergebnisse menschlicher Teilnehmender](/de/human-insights)).
 
-Um die Ergebnisse einzugrenzen, klicken Sie auf den Zähler neben dem Umschalter, wählen Sie Zielgruppen (KI-Teilnehmende) oder Testlinks (menschliche Teilnehmende) aus und klicken Sie auf **Filter**. Die Auswahl gilt für die gesamte Analyze-Ansicht. Filter funktionieren, sobald der Test die Analyse der Ergebnisse abgeschlossen hat. Im Free-Plan sind Umschalter und Filter gesperrt; Filtern ist ab dem Starter-Plan verfügbar.
+Um die Ergebnisse einzugrenzen, klicken Sie auf den Zähler neben dem Umschalter, wählen Sie Zielgruppen (KI-Teilnehmende) oder Testlinks (menschliche Teilnehmende) aus und klicken Sie auf **Filter**. Die Auswahl gilt für die gesamte Results-Ansicht. Filter funktionieren, sobald der Test die Analyse der Ergebnisse abgeschlossen hat.
 
 ## Ergebnisse jedes Blocks lesen
 
@@ -47,6 +52,9 @@ Um die Ergebnisse einzugrenzen, klicken Sie auf den Zähler neben dem Umschalter
 | Umfrage | **Responses**, **Participants** | [Umfrageergebnisse](/de/survey-results) |
 | Card Sorting | **Results**, **Agreement Matrix**, **Similarity Matrix** | [Card-Sorting-Ergebnisse](/de/card-sorting-results) |
 | Barrierefreiheitsprüfung | **Results**, **Vision Simulation** | [Kriterienbewertung](/de/criteria-evaluation), [Sehsimulation](/de/vision-simulation) |
+| Screening-Fragen | **Questions** | [Screening-Ergebnisse](/de/screener-results) |
+
+Auf dem [Willkommensbildschirm](/de/human-setup) geben Teilnehmende ihre Einwilligung. Dafür gibt es keinen eigenen Ergebnisbereich. Die [Screening-Antworten](/de/screener-results) zeigen, wer zugelassen wurde. Die Aufnahmen finden Sie unter [Ergebnisse menschlicher Teilnehmender](/de/human-insights).
 
 Anstelle von Ergebnissen kann ein Block **Waiting for previous blocks to finish...**, **Test stopped** (der Test wurde gestoppt, bevor der Block abgeschlossen war) oder **No participants reached this block** (alle sind vorher abgesprungen) anzeigen. Bevor Sie KI-Teilnehmende starten, sehen Sie **No AI participants yet**; klicken Sie auf **Recruit AI participants**, um zur Phase Recruit zu wechseln.
 
@@ -72,7 +80,7 @@ Anstelle von Ergebnissen kann ein Block **Waiting for previous blocks to finish.
 
 ## Zurückerstattete Credits
 
-Wenn Sie Credits zurückerhalten, erscheint nach Ende des Durchlaufs ein Münz-Chip mit der Gesamtsumme in der Kopfzeile. Das passiert, wenn Sie einen Test stoppen, und wenn Teilnehmende abspringen, bevor sie spätere Blöcke erreichen: "We returned the credits for tasks and questions that some participants did not get to carry out." Klicken Sie auf den Chip, um die Erstattung pro Block zu sehen. Siehe [Pläne und Credits](/de/account/plans-and-credits).
+Wenn Sie Credits zurückerhalten, erscheint nach Ende des Durchlaufs ein Münz-Chip mit der Gesamtsumme in der Kopfzeile. Das passiert, wenn Sie einen Test stoppen, und wenn Teilnehmende abspringen, bevor sie spätere Blöcke erreichen: "We returned the credits for tasks and questions that some participants did not get to carry out." Klicken Sie auf den Chip, um die Erstattung pro Block zu sehen. Siehe [Testguthaben](/de/account/plans-and-credits).
 
 <CardGroup cols={2}>
   <Card title="Ask AI" icon="sparkles" href="/de/ask-ai">

@@ -11,7 +11,7 @@ Esta página explica los conceptos principales de Uxia y cómo encajan entre sí
   <Card title="Proyectos" icon="folder" href="/es/account/projects">
     Carpetas que agrupan tests relacionados, como todos los tests del lanzamiento de un producto.
   </Card>
-  <Card title="Tests" icon="flask-conical" href="/es/unmoderated-tests">
+  <Card title="Tests" icon="/images/test-unmoderated.svg" href="/es/unmoderated-tests">
     Un estudio que ejecutas con participantes. Un test puede ser **no moderado** o **moderado por IA**.
   </Card>
   <Card title="Bloques" icon="blocks" href="/es/build-your-test">
@@ -25,7 +25,7 @@ Esta página explica los conceptos principales de Uxia y cómo encajan entre sí
 ## Dos tipos de test
 
 - **Tests no moderados**: los participantes completan el test por su cuenta. Combinas bloques en un único test y lo ejecutas con participantes de IA, participantes humanos o ambos. Consulta [Tests no moderados](/es/unmoderated-tests).
-- **Tests moderados por IA**: un moderador de IA entrevista en directo a participantes reales, siguiendo tu guía de investigación y haciendo preguntas de seguimiento. Consulta [Tests moderados por IA](/es/ai-moderated-tests).
+- **Tests moderados por IA**: un moderador de IA entrevista en directo a participantes humanos, siguiendo tu guía de investigación y haciendo preguntas de seguimiento. Consulta [Tests moderados por IA](/es/ai-moderated-tests).
 
 ## Bloques
 
@@ -39,7 +39,7 @@ Esta página explica los conceptos principales de Uxia y cómo encajan entre sí
 ## Participantes
 
 - Los **participantes de IA** son personas generadas por IA a partir de una [audiencia](/es/audiences/overview): datos demográficos, un perfil psicológico y, opcionalmente, tus propios datos de investigación. Están disponibles en cualquier momento, y un test con participantes de IA suele terminar en pocos minutos.
-- Los **participantes humanos** son personas reales. Invita a tus propios usuarios con [enlaces de test](/es/test-links) o pide a nuestro equipo que reclute un [panel humano](/es/human-panel). Sus sesiones se graban para que puedas volver a verlas.
+- Los **participantes humanos** son personas a las que invitas con [enlaces de test](/es/test-links) o reclutas mediante un [panel humano](/es/human-panel). Recluta directamente o pide ayuda a Uxia para encontrar una audiencia concreta.
 
 Ambos hacen exactamente el mismo test, así que puedes combinarlos en un único estudio y revisar sus resultados lado a lado.
 
@@ -61,15 +61,26 @@ Después, Uxia analiza todas las sesiones en conjunto para generar insights, mé
 
 ## El ciclo de vida de un test
 
-Todo test no moderado pasa por **Build › Recruit › Analyze**:
+**Build** → **Recruit** → **Results** → **Chat** → **Report**
 
 1. **[Build](/es/build-your-test)**: añade y configura bloques.
 2. **[Recruit](/es/recruit-participants)**: elige a los participantes y lanza el test.
-3. **[Analyze](/es/analyze-results)**: revisa los resultados bloque a bloque, chatea con tus resultados y compártelos.
+3. [**Results**](/es/analyze-results) muestra cada bloque a medida que llegan las respuestas. Alterna entre participantes de IA y participantes humanos para comparar los resultados.
+4. [**Chat**](/es/ask-ai) te permite preguntar por todo el test y consultar las citas que respaldan una respuesta.
+5. [**Report**](/es/unmoderated-report) reúne los hallazgos de distintos bloques. Comprueba las evidencias y [comparte los resultados](/es/share-and-export).
+
+<CardGroup cols={2}>
+  <Card title="Genera y actualiza el informe del test no moderado" icon="chart-column" href="/es/unmoderated-report">
+    Revisa hallazgos de varios bloques, añade respuestas humanas y sigue una cita hasta la grabación.
+  </Card>
+  <Card title="Lee y comparte un informe de entrevistas" icon="mic" href="/es/interviews/report">
+    Comprueba el alcance, revisa las entrevistas que respaldan cada hallazgo y consulta versiones anteriores.
+  </Card>
+</CardGroup>
 
 ## Créditos
 
-Los participantes de IA y las revisiones de accesibilidad consumen créditos. El coste depende de los bloques de tu test y del número de participantes de IA; por ejemplo, cada tarea cuesta 20 créditos por participante de IA. Los participantes humanos que invitas con enlaces de test no consumen créditos. Consulta [Planes y créditos](/es/account/plans-and-credits).
+Los [enlaces de test](/es/test-links) no moderado cuestan 0 créditos. Los participantes de IA, las revisiones de accesibilidad y las [entrevistas moderadas por IA](/es/interviews/links) completadas tienen costes distintos. Consulta [Créditos de los tests](/es/account/plans-and-credits).
 
 <Card title="Siguiente: Inicio rápido" icon="arrow-right" href="/es/quickstart">
   Ejecuta tu primer test de principio a fin.

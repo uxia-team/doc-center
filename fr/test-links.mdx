@@ -1,15 +1,12 @@
 ---
 title: "Liens de test"
 description: "Invitez vos propres participants avec un lien de test, choisissez les paramètres d'enregistrement et de langue, et découvrez ce que vivent les participants."
+icon: "link-2"
 ---
 
 Les liens de test vous permettent d'inviter vos propres participants à un test : clients, utilisateurs, un panel que vous gérez ou des collègues. Envoyez le lien par le canal de votre choix, par exemple par e-mail, Slack ou dans une newsletter. Les participants n'ont pas besoin de compte, et les participants humains coûtent 0 crédit.
 
-Les liens de test sont disponibles avec les forfaits payants. Les participants passent les mêmes blocs que vos [participants IA](/fr/ai-participants), ce qui vous permet de comparer les deux groupes dans [Analyze](/fr/analyze-results).
-
-<Note>
-  Avec le forfait Starter, vous pouvez créer des liens de test, mais les résultats humains ne sont pas inclus. Pro affiche les 10 premières sessions par test, et Custom les affiche toutes. Consultez [Résultats des participants humains](/fr/human-insights#limites-selon-le-forfait).
-</Note>
+Les participants passent les mêmes blocs que vos [participants IA](/fr/ai-participants), ce qui vous permet de comparer les deux groupes dans [Results](/fr/analyze-results).
 
 ## Créer un lien de test
 
@@ -25,19 +22,23 @@ Les liens de test sont disponibles avec les forfaits payants. Les participants p
   </Step>
 </Steps>
 
-Créez un lien par groupe ou par canal, jusqu'à 10 liens par test. Chaque lien a ses propres paramètres, et dans Analyze vous pouvez filtrer les résultats par lien.
+Créez un lien par groupe ou par canal, jusqu'à 10 liens par test. Chaque lien a ses propres paramètres, et dans Results vous pouvez filtrer les résultats par lien.
 
 ## Paramètres du lien
 
 | Paramètre | Ce qu'il fait |
 |---|---|
-| **Link name** | Identifie le lien dans Recruit et dans le filtre d'Analyze. Obligatoire. |
+| **Link name** | Identifie le lien dans Recruit et dans le filtre d'Results. Obligatoire. |
 | **Show interactive areas after an invalid click** | Met en évidence les zones cliquables lorsqu'un participant clique en dehors. Affiché pour les prototypes multimédias comportant des zones interactives. Activé par défaut. |
-| **Face camera** | *"Screen recording is always required. Enable this to also require face camera permission before participants can start."* |
-| **Default language** | La langue que voient les participants. Uxia traduit automatiquement vos tâches, scénarios et questions. Choisissez parmi l'anglais, l'espagnol, le coréen, l'allemand, le français, le chinois, Português (Brasil), Português (Portugal) et l'italien. |
-| **Participants can choose language in the session** | Ajoute un sélecteur de langue à l'écran d'accueil. |
+| **Face camera** | Activez pour exiger une caméra. La capture d’écran fonctionne sur les appareils compatibles. |
+| **Languages** | Sélectionnez d’abord la langue par défaut. Utilisez **Add language** pour proposer d’autres langues à l’accueil. Uxia traduit tâches, scénarios et questions. |
+| **Devices** | Autorisez ordinateur, tablette ou mobile. Les tâches sur site en production exigent un ordinateur. |
 
-Si cette option est disponible dans votre espace de travail, **Allow 3rd Party human participants** permet aux participants issus d'un panel de recrutement externe d'enregistrer leur participation. Collez le **Completion link** de votre recruteur : les participants voient un bouton **Confirm your participation** lorsqu'ils terminent.
+Choisissez entre anglais, catalan, espagnol, coréen, allemand, français, chinois, portugais (Brésil ou Portugal) et italien.
+
+## Passer par un prestataire externe
+
+Activez **Use a completion link**. Collez l’adresse HTTP ou HTTPS du prestataire dans **Completion link URL**. Envoyez-lui le **lien de test**. À la fin, les participants cliquent sur **Confirm your participation** pour valider leur participation auprès du prestataire.
 
 ## Gérer vos liens
 
@@ -45,23 +46,23 @@ Le tableau **Test links** affiche pour chaque lien les colonnes **Link**, **Defa
 
 - **Stop** ferme le lien. Les participants qui l'ouvrent voient *"This test is unavailable"* et *"No longer accepting responses."*
 - **Activate** rouvre un lien arrêté.
-- **Edit settings** modifie les paramètres du lien. Les modifications s'appliquent aux futurs participants.
+- **Edit** modifie les paramètres du lien. Les modifications s'appliquent aux futurs participants.
 
 Si votre test comporte des [variantes A/B](/fr/ab-variants), chaque lien a une URL par variante.
 
 ## L'expérience des participants
 
-Les participants ont besoin d'un navigateur sur ordinateur qui prend en charge l'enregistrement d'écran.
+Utilisez un appareil autorisé par le lien. Pour un site en production, utilisez un navigateur sur ordinateur capable de partager tout l’écran. Seuls les appareils compatibles enregistrent l’écran.
 
 <Steps>
   <Step title="Accueil et consentement">
-    Les participants choisissent une langue, si le lien le permet. Ils acceptent les conditions générales et confirment que leur écran, leur microphone et leur caméra peuvent être enregistrés.
+    Les participants choisissent une langue, donnent les consentements requis et répondent aux éventuelles [questions de sélection](/fr/screener).
   </Step>
   <Step title="Avant de commencer">
     Ils lisent deux courtes instructions : **Think out loud** et **Device & permissions**.
   </Step>
   <Step title="Vérification de l'appareil">
-    Ils activent leur microphone et prononcent quelques mots pour le tester, ainsi que leur caméra si **Face camera** est activé. Ils cliquent ensuite sur **Start test** et partagent leur écran. Les tests comportant une tâche sur site web en production exigent le partage de l'écran entier.
+    Testez le micro et la caméra si **Face camera** est activée. Cliquez sur **Start test** et partagez l’écran à la demande.
   </Step>
   <Step title="Les blocs">
     Les participants parcourent vos blocs dans l'ordre. Pour une tâche, ils lisent la consigne et cliquent sur **Start task** ; un site web en production s'ouvre dans un autre onglet. Ils cliquent sur **Finish task** une fois terminé, ou sur **Abandon task** pour abandonner. Les enquêtes et les benchmarks se remplissent à l'écran, et les tris de cartes se font par glisser-déposer.
@@ -76,18 +77,17 @@ Bon à savoir :
 - Les sessions sont limitées à 60 minutes. Les participants sont avertis lorsqu'il reste 5 minutes et 1 minute, puis la session est envoyée automatiquement.
 - Les blocs de vérification de l'accessibilité sont ignorés. Ils ne nécessitent pas de participants.
 - Un même navigateur ne peut pas soumettre un lien de test deux fois. Une deuxième tentative affiche *"This test was already submitted."*
-- Avec le forfait Custom, le logo Uxia est masqué pendant la session.
 
 ## Ce qui est enregistré
 
-- L'**enregistrement d'écran** du test tel que le participant le voit.
+- Seuls les appareils compatibles enregistrent l’écran.
 - L'**audio du microphone**, avec les réflexions exprimées à voix haute.
 - La **webcam**, lorsque le lien l'exige.
 - Les **clics et la navigation** dans votre prototype.
 - Les **transcriptions**, générées automatiquement à partir de l'audio.
 
 <Tip>
-  Dans votre invitation, demandez aux participants d'utiliser un ordinateur, indiquez-leur la durée approximative du test et suggérez-leur un endroit calme pour penser à voix haute. Vous éviterez ainsi des enregistrements ratés ou silencieux.
+  Précisez les appareils requis et la durée estimée dans l’invitation et conseillez un endroit calme.
 </Tip>
 
 <Card title="Suivant : Résultats des participants humains" icon="arrow-right" href="/fr/human-insights">

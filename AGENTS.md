@@ -13,21 +13,21 @@ Uxia has **two test types**:
 
 - **Unmoderated test.** Participants complete the test on their own. You build it from **blocks**, then run it
   with **AI participants**, **human participants**, or both.
-- **AI-moderated test.** An AI moderator runs a live voice interview with real participants from a research
-  guide, asking follow-ups as it goes. Only the overview page is written so far.
+- **AI-moderated test.** An AI moderator interviews human participants using a research guide and asks
+  follow-up questions based on their answers.
 
-An unmoderated test moves through three phases, shown in the test header as **Build › Recruit › Analyze**:
+Match the app sidebar in every language. **Set up** contains **Build** and **Recruit** for both test types.
+Under **Analyze**, unmoderated tests have **Results**, **Chat** and **Report**. AI-moderated tests have
+**Recordings**, **Responses**, **Insights**, **Chat** and **Report**.
 
-1. **Build.** Add and configure blocks.
-2. **Recruit.** Choose AI participants, create test links for your own participants, or request a human panel.
-   Then launch.
-3. **Analyze.** Read the results block by block.
+For unmoderated tests, keep block configuration under **Build**. Put the human-only **Welcome Screen** and
+**Screener** last. Place the overview and block-specific results under **Results**.
 
 The blocks:
 
 | Block | Picker name(s) | What it does | Replaces (old docs) |
 |---|---|---|---|
-| Task | **Live website task**, **Figma prototype task**, **Media prototype task** | Participants complete a task in your product or prototype while thinking aloud | AI User Test |
+| Task | **Live website task**, **Figma prototype task**, **Media prototype task**, **Mobile app task** | Participants complete a task in your product or prototype while thinking aloud | AI User Test |
 | Survey | **Survey** | Participants answer questions (open-ended, multiple choice, rating scale, ranking, budget allocation). After a task, each question can be limited to AI participants who completed it ("Only ask testers who complete the flow") | AI User Research / AI User Surveys, post-test questions |
 | Card sorting | **Card sorting** | Participants group cards into categories (closed or open sort) | (new) |
 | Accessibility check | **Accessibility check** | Audits uploaded screens against WCAG 2.2 AA or AAA. No participants needed | AI Accessibility Test |
@@ -44,12 +44,12 @@ don't add pages or sections about legacy test types or older versions of Uxia.
 | Survey block | AI User Research, AI User Surveys, research study |
 | Accessibility check block | Accessibility Test (as a test type) |
 | **Task** (the field describing what participants do; formerly "mission") | Mission (except: "Task (formerly called *mission*)") |
-| AI participants | synthetic testers, AI testers, testers (you may say "synthetic" once to explain what AI participants are) |
-| human participants | Human Test, human testers |
+| AI participants or synthetic participants | synthetic testers, AI testers |
+| human participants | Human Test, human testers, or descriptions that imply only one participant type is real |
 | participants (covers both) | testers (the UI still says "testers" in some places; quote the UI label when it does) |
 | test link | Human Test link, share link (for participant invites) |
-| results / the Analyze phase | report, Results tab (except for the PDF report) |
-| **Start recruiting** / **Launch test** | Launch Test (as the Build button) |
+| **Results** for block results, **Report** for the test summary | using Analyze as the name of a results page |
+| **Recruit** / **Launch test** | Launch Test (as the Build button) |
 | benchmarks (SUS, UXIA-Q) | post-test questionnaire |
 
 The UI currently misspells the block as "Accesibility check". Write **Accessibility check**.
@@ -59,7 +59,7 @@ The UI currently misspells the block as "Accesibility check". Write **Accessibil
 - Second person, active voice, present tense. One idea per sentence. American English.
 - Frontmatter: always `title` and `description` (one sentence, under 160 characters). Add `sidebarTitle` when
   the title is long. Titles use Title Case; headings inside a page use sentence case.
-- Put UI labels in bold, spelled exactly as in the app: **Start recruiting**, **Add a block**,
+- Put UI labels in bold, spelled exactly as in the app: **Recruit**, **Add a block**,
   **Distribute evenly**. Don't invent labels; if you can't confirm one, describe the action instead.
 - Lead with what the reader wants to do, then how. Prefer short sections, `<Steps>` for procedures, and tables
   for options and limits.
@@ -67,7 +67,7 @@ The UI currently misspells the block as "Accesibility check". Write **Accessibil
   `<AccordionGroup>`, `<Frame>`. Icons come from the Lucide set.
 - End each page with a `<Card title="Next: …">`, or a small `<CardGroup cols={2}>` of related pages.
 - Link between pages with root-relative paths without the extension, e.g. `[Task](/mission)`.
-- Say which plans a limit applies to. Use "Free plan" and "paid plans" (Starter, Pro, Custom).
+- Document features and how to use them. Omit subscription tiers, plan comparisons, plan-specific limits and upgrade prompts. Keep technical requirements and explain where to check credit estimates.
 
 ## Content boundaries
 
@@ -93,35 +93,18 @@ The UI currently misspells the block as "Accesibility check". Write **Accessibil
 If a test is stopped, blocks that had not started are refunded 100% and the running block 50%. If every AI
 participant is blocked from a live website (anti-bot, access denied), 80% of the credits are refunded.
 
-**Plan limits**
-
-| | Free plan | Paid plans |
-|---|---|---|
-| Task blocks per test | 1 | 3 |
-| Survey blocks per test | 1 | 3 |
-| Survey questions per test | 5 | 30 |
-| Accessibility check | Not available | 1 block, up to 5 frames |
-| Benchmarks (SUS, UXIA-Q) | Not available | Available |
-| AI participants per test | 3 | 5–10 |
-| Audiences per test | up to 3 | up to 3 |
-| Human participants (test links, human panel) | Not available | Available |
-| Human sessions shown in results | Not available | Starter: not included; Pro: first 10 per test; Custom: unlimited |
-| PDF export | Not available | Pro and Custom |
-
 **Other facts**
 
-- Plans are Free, Starter, Pro and Custom. New Free organizations get their first test free.
-- Card sorting allows up to 100 cards and 30 categories. A closed sort needs at least 2 categories.
-- Media prototypes allow up to 35 frames.
+- Card sorting allows up to 25 cards and 10 categories. A closed sort needs at least 2 categories.
 - Tester files: up to 5 files of 100 MB each.
-- Accessibility frames: upload UI screenshots as PNG, JPEG, WebP or GIF, up to 100 MB each. The uploader also
+- Accessibility frames: upload UI screenshots as PNG, JPEG, WebP or GIF, up to 20 MB each. The uploader also
   accepts video, but the pre-launch test review rejects non-image files, so don't recommend video.
 - Once AI participants launch, the test's blocks are locked. Block tests can't be duplicated from the tests list.
 - Viewports: Desktop (1920×1080), Laptop (1366×768), Tablet (1024×768), Mobile (390×844).
-- Test links: up to 10 per test. Participant languages are English, Spanish, Korean, German, French, Chinese,
+- Test links: up to 10 per test. Participant languages are English, Catalan, Spanish, Korean, German, French, Chinese,
   Português (Brasil), Português (Portugal) and Italian.
 - Human sessions are recorded (screen and microphone; face camera optional) and capped at 60 minutes.
-  Participants need a desktop browser that supports screen sharing.
+  Live website tasks require a desktop browser that supports screen sharing.
 
 ## Translations
 
@@ -146,10 +129,10 @@ of truth: change the English page first, then update every language folder in th
 
 - MDX structure: every component, attribute other than `title`, icon, code block, table shape and image stays
   identical. Translate `title="..."` attributes, Badge text, table cells and Card text.
-- UI labels in bold (**Start recruiting**, **Add a block**, the **Build › Recruit › Analyze** phases, picker
+- UI labels in bold (**Recruit**, **Add a block**, **Results**, **Chat**, **Report**, picker
   names like **Live website task**). The app is English only, so readers must see the exact English label.
   Do not add translations in parentheses.
-- Product and plan names: Uxia, UXIA-Q, SUS, Figma, Jira, Free, Starter, Pro, Custom, MCP, SSO, SAML, SCIM.
+- Product names: Uxia, UXIA-Q, SUS, Figma, Jira, MCP, SSO, SAML, SCIM.
 - Code and configuration. Natural-language prompt examples inside code blocks may be translated.
 
 **Style**
@@ -191,7 +174,6 @@ of truth: change the English page first, then update every language folder in th
 | audience | audiencia | audiència | audience | Zielgruppe | público |
 | enrichment | enriquecimiento | enriquiment | enrichissement | Anreicherung | enriquecimento |
 | credits | créditos | crèdits | crédits | Credits | créditos |
-| paid plans | planes de pago | plans de pagament | forfaits payants | kostenpflichtige Pläne | planos pagos |
 | workspace | espacio de trabajo | espai de treball | espace de travail | Workspace | espaço de trabalho |
 | organization | organización | organització | organisation | Organisation | organização |
 | project | proyecto | projecte | projet | Projekt | projeto |

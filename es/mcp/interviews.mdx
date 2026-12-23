@@ -1,0 +1,39 @@
+---
+title: "Entrevistas moderadas por IA con MCP"
+sidebarTitle: "Herramientas de entrevista"
+description: "Crea una guía, revisa preguntas y recupera evidencias de las entrevistas desde un asistente conectado."
+---
+
+Tras [conectar Uxia](/es/integrations/mcp), prueba “Crea un borrador sobre gastos de envío inesperados. Filtra por compradores recientes. Haz una pregunta abierta, muestra mi imagen del pago y profundiza 30 segundos si algo sorprende. Devuélveme el enlace”.
+
+## Crea una guía
+
+| Herramientas MCP | Cuándo usarlas |
+|---|---|
+| `create_interview_study`, `get_interview_guide` | Crea con `title` y `objective`. Lee la guía para obtener identificadores, archivos y errores antes de editar. |
+| `set_interview_study`, `set_interview_screening` | Edita contexto, idioma, bienvenida y consentimiento. La herramienta de filtrado sustituye el filtro completo. |
+| `set_interview_goal`, `remove_interview_goal` | Añade un objetivo o usa su ID para sustituirlo. Una lista de preguntas sustituye la lista completa. Confirma antes de eliminar. |
+| `update_interview_question` | Edita por `questionId`. Combina `timeBudgetMinutes` (0,5 para 30 segundos) con `aiFollowUpInstruction`. |
+| `prepare_test_image_upload`, `attach_test_image` | Sube la imagen o el vídeo y adjúntalo al ID de la pregunta guardada. |
+| `add_interview_figma_task`, `update_interview_figma_task` | Indica la URL del primer prototipo y usa los ID de pantalla importados para las preguntas. |
+
+Abre el borrador en Uxia para probarlo, publicarlo e [invitar a participantes](/es/interviews/links).
+
+## Consulta la evidencia
+
+Busca el estudio con `list_tests`. Llama a `get_interview_study` con `testId` para obtener guía, participantes, estado y referencias. Usa esas referencias en las llamadas siguientes.
+
+| Herramientas MCP | Cuándo usarlas |
+|---|---|
+| `get_interview_question` | Usa `questionRef` para respuestas y resúmenes disponibles. |
+| `get_interview_insights` | Pasa `insightRefs` para hallazgos generados, recuentos y citas. |
+| `search_interview_transcripts`, `get_interview_transcript` | Busca `terms` en el idioma hablado. Lee por `participant` y filtra por pregunta incluso antes de generar insights. |
+
+<CardGroup cols={2}>
+  <Card title="Genera y verifica insights de entrevistas" icon="arrow-right" href="/es/interviews/insights">
+    Genera hallazgos de entrevistas completadas y comprueba quién mencionó cada problema con citas y clips.
+  </Card>
+  <Card title="Conecta Uxia a Claude, Cursor y otras herramientas de IA mediante MCP" icon="arrow-right" href="/es/integrations/mcp">
+    Usa el servidor MCP de Uxia para crear y lanzar tests, gestionar audiencias y ver resultados desde Claude Code, Cursor, Codex, v0 y otros clientes MCP.
+  </Card>
+</CardGroup>

@@ -1,21 +1,30 @@
 ---
 title: "Live-Website- und Figma-Links"
 sidebarTitle: "Website- und Figma-Links"
-description: "Fügen Sie die URL für eine Live-Website- oder Figma-Prototyp-Aufgabe hinzu, wählen Sie einen Viewport und lassen Sie Uxia den Link prüfen."
+description: "Prüfen Sie einen Website-Link und wählen Sie den Viewport oder importieren Sie Figma-Bildschirme und legen Sie den Start jeder Aufgabe fest."
+icon: "globe"
 ---
 
-Live-Website- und Figma-Prototyp-Aufgaben beginnen mit einem Link. Sie fügen ihn im Link-Dialog hinzu, und Uxia prüft vor dem Speichern, ob die Teilnehmenden ihn erreichen können.
+Verwenden Sie die Website-URL oder den Link zur Prototypansicht in Figma.
 
 Wenn Sie stattdessen Ihre eigenen Bilder testen möchten, verwenden Sie eine [Medienprototyp-Aufgabe](/de/media-canvas).
 
-## Link hinzufügen
+## Figma-Prototyp importieren
+
+1. Wählen Sie in Figma **Present** und dann **Share prototype**. Gewähren Sie mit **Anyone with the link** Lesezugriff und wählen Sie **Copy link**.
+
+2. Klicken Sie in der **Figma prototype task** auf **Add link** und fügen Sie die URL unter **Prototype link** ein. Wählen Sie bei Bedarf **Connect Figma** und dann **Import**.
+
+3. Prüfen Sie den **Start screen** und [legen Sie das Aufgabenende fest](/de/stop-condition). Alle Aufgaben einer Variante nutzen denselben Prototyp. Prüfen Sie nach einem Austausch jede Aufgabe erneut.
+
+## Website-Link hinzufügen
 
 <Steps>
   <Step title="Link-Dialog öffnen">
-    Klicken Sie in einer **Live website task** oder **Figma prototype task** auf **Add link**.
+    Klicken Sie in einer **Live website task** auf **Add link**.
   </Step>
   <Step title="URL einfügen">
-    Fügen Sie unter **URL** eine öffentliche Adresse ein, etwa `www.example.com` oder `https://example.com`. Bei einer Figma-Prototyp-Aufgabe fügen Sie den Prototyp-Link ein, der mit `https://www.figma.com/proto/` beginnt. Die Teilnehmenden öffnen genau die URL, die Sie eingeben.
+    Fügen Sie unter **URL** eine öffentliche Adresse ein, etwa `www.example.com` oder `https://example.com`.
   </Step>
   <Step title="Viewport wählen">
     Wählen Sie unter **Viewport** die Bildschirmgröße, die die Teilnehmenden verwenden. Siehe [Viewports](#viewports).
@@ -57,8 +66,6 @@ Die Prüfung beginnt, sobald Sie eine gültige URL einfügen, und läuft erneut,
 | *"Successfully verified. This page is navigable by testers."* | Die Teilnehmenden können die Seite erreichen. | Klicken Sie auf **Save**. |
 | *"This live page may not be navigable by testers."* | Uxia hat einen Bot-Schutz auf der Seite erkannt. Sie können den Link nicht speichern. | Klicken Sie auf **Contact us**. Siehe [Bot-Schutz](#bot-schutz). |
 | *"The URL is not accessible."* | Uxia konnte die Seite nicht laden. | Prüfen Sie, ob die URL öffentlich und richtig geschrieben ist, oder klicken Sie auf **Contact us**. |
-| *"Successfully verified. This Figma prototype is publicly accessible."* | Die Teilnehmenden können den Prototyp öffnen. | Klicken Sie auf **Save**. |
-| *"This Figma prototype is not publicly accessible."* | Die Freigabeeinstellungen des Prototyps sperren die Teilnehmenden aus. | Erlauben Sie in Figma allen mit dem Link, den Prototyp anzusehen, und klicken Sie dann auf **Verify again**. |
 
 <Note>
   Wenn Ihre Organisation für eine Website eine Integration mit Uxia eingerichtet hat, lässt sich eine passende URL ohne Vorschau speichern. Prüfen oder ergänzen Sie die Zugangsdaten über **+ Add credentials**. Siehe [Zugangsdaten für Teilnehmende](/de/tester-credentials#modus-wählen).

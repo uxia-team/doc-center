@@ -1,13 +1,15 @@
 ---
 title: "Résultats des participants humains"
-description: "Consultez dans Analyze les sessions des participants humains : indicateurs de réussite, enregistrements, transcriptions, notes et réponses aux enquêtes."
+sidebarTitle: "Résultats des participants humains"
+description: "Consultez dans Results les sessions des participants humains : indicateurs de réussite, enregistrements, transcriptions, notes et réponses aux enquêtes."
+icon: "video"
 ---
 
-Lorsque des personnes passent votre test via un [lien de test](/fr/test-links) ou un [panel humain](/fr/human-panel), leurs sessions apparaissent dans la phase [Analyze](/fr/analyze-results). Chaque session comprend un enregistrement d'écran, la voix du participant, une transcription automatique et ses réponses : vous pouvez ainsi voir le comportement réel à côté de ce qu'ont fait vos participants IA.
+Ouvrez **Recordings** pour la session complète. Dans **Screener**, consultez les réponses et voyez qui a été retenu ou écarté. Filtrez par lien pour comparer les groupes et ouvrez une tâche ou une enquête pour examiner une réponse.
 
 ## Passer aux résultats humains
 
-En haut d'Analyze, ouvrez le menu du type de participants et choisissez **Human participants**. Choisissez **AI participants** pour revenir en arrière. Les deux vues sont distinctes : il n'existe pas de vue fusionnée, basculez donc de l'une à l'autre pour comparer.
+En haut d'Results, ouvrez le menu du type de participants et choisissez **Human participants**. Choisissez **AI participants** pour revenir en arrière. Les deux vues sont distinctes : il n'existe pas de vue fusionnée, basculez donc de l'une à l'autre pour comparer.
 
 En mode humain, le filtre à côté du menu liste vos liens de test avec le nombre de participants de chacun. Sélectionnez les liens voulus et cliquez sur **Filter**. La sélection s'applique à tous les blocs.
 
@@ -43,6 +45,8 @@ Sous **Actions**, **Download clip** télécharge l'enregistrement **Screen view*
 
 Cliquez sur une session pour ouvrir le lecteur. L'onglet **Transcripts** suit la vidéo ; cliquez sur une ligne pour accéder à ce moment. Sélectionnez du texte pour le surligner et cliquez sur **Add note** pour l'enregistrer. Vos notes apparaissent dans l'onglet **Notes**.
 
+Pour partager le début d’une réponse, ouvrez-la dans le lecteur et copiez l’URL du navigateur. Consultez les [liens directs et mises à jour du rapport](/fr/unmoderated-report).
+
 Pour les tâches sur prototype multimédia, un onglet **Frames** affiche chaque écran avec les clics des participants sous forme de carte de chaleur, ainsi que le taux de clics erronés et le temps moyen passé sur cet écran.
 
 ## Blocs d'enquête
@@ -53,31 +57,24 @@ Les résultats d'enquête comportent deux onglets, comme pour les participants I
 
 Les tris de cartes humains utilisent les mêmes vues de résultats que les participants IA. Consultez [Résultats du tri de cartes](/fr/card-sorting-results).
 
-## Limites selon le forfait
-
-| Forfait | Sessions humaines dans les résultats |
-|---|---|
-| Free | Non disponible |
-| Starter | Non incluses |
-| Pro | Les 10 premières sessions par test |
-| Custom | Illimitées |
-
-Avec Pro, les sessions au-delà des 10 premières sont floutées avec la mention **Upgrade to unlock**.
+<Card title="Générer et actualiser le rapport d’un test non modéré" icon="arrow-right" href="/fr/unmoderated-report">
+  Examinez les constats de plusieurs blocs, ajoutez des réponses humaines et retrouvez une citation dans l’enregistrement.
+</Card>
 
 ## Pourquoi combiner participants IA et humains
 
 <Tip>
-  Les participants IA vous donnent des résultats en quelques minutes et vous permettent de mener autant de cycles que nécessaire. Les participants humains apportent la profondeur émotionnelle, le vécu et les comportements imprévisibles que seules de vraies personnes peuvent avoir. Utilisez les participants IA pour itérer vite et cerner les problèmes. Utilisez ensuite les sessions humaines pour confirmer les constats, faire émerger les cas limites et renforcer la confiance des parties prenantes.
+  Comparez la même tâche pour les deux groupes. Si les participants IA ont manqué un bouton, vérifiez si les participants humains l’ont vu et ce qu’ils en ont dit.
 </Tip>
 
 ## Questions fréquentes
 
 <AccordionGroup>
   <Accordion title="Dois-je d'abord lancer des participants IA ?">
-    Non. Vous pouvez recruter des participants humains sur n'importe quel test depuis la phase [Recruit](/fr/recruit-participants), avec ou sans participants IA.
+    Non. Utilisez [Recruit](/fr/recruit-participants) pour inviter directement des personnes. Les tests avec une tâche Android acceptent uniquement des participants IA. Un contrôle d’accessibilité seul ne nécessite aucun participant.
   </Accordion>
   <Accordion title="Les participants peuvent-ils utiliser n'importe quel appareil ?">
-    Les participants ont besoin d'un navigateur sur ordinateur qui prend en charge l'enregistrement d'écran. La capture de l'écran et du microphone se fait dans le navigateur, sans aucun téléchargement. La webcam n'est requise que lorsque le lien de test l'exige.
+    Utilisez un appareil autorisé par le lien. Pour un site en production, utilisez un navigateur sur ordinateur capable de partager tout l’écran. Seuls les appareils compatibles enregistrent l’écran.
   </Accordion>
   <Accordion title="Comment les transcriptions sont-elles générées ?">
     Automatiquement, à partir de l'audio de chaque session. Une session affiche **Processing** tant que son enregistrement et sa transcription ne sont pas prêts.

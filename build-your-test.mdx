@@ -1,5 +1,6 @@
 ---
 title: "Build Your Test"
+sidebarTitle: "Create a test"
 description: "Create an unmoderated test, add task, survey, card sorting, and accessibility blocks, and get it ready to recruit participants."
 ---
 
@@ -15,9 +16,15 @@ A test is a sequence of **blocks**. Participants go through the blocks in order 
     Pick **Unmoderated test** — participants complete the test on their own, and you get insights, paths, and clicks. (For live interviews led by an AI moderator, see [AI-moderated tests](/ai-moderated-tests).)
   </Step>
   <Step title="Name it and pick a project">
-    Enter a **Title** (up to 72 characters) and choose a **Project**, or **No project**. You can also create a new project from here. Click **Create test** to open the builder.
+    Enter a **Name** (up to 72 characters) and choose a **Project**, or **No project**. You can also create a new project from here. Use **Add tag** to [tag the test](/account/tags) if you want to find it by topic later. Click **Create test** to open the builder.
   </Step>
 </Steps>
+
+## Build with the study assistant
+
+Open **Study assistant** and describe the flow, audience and decision. Try “Ask shoppers to compare two shipping options. Add a survey about the reason for their choice and a welcome message.” Attach the designs or paste the test URL. Review the blocks, then ask for edits or adjust them yourself.
+
+Choose **Results language** for generated results. For human participants, set up the [welcome screen and consent](/human-setup) and add a [screener](/screener) before creating invitations.
 
 ## Add blocks
 
@@ -28,27 +35,18 @@ In an empty test, the **Add a block** picker opens automatically. Later, use **A
 | **Task** | **Live website task** | Test a live website, platform, or coded prototype by URL |
 | | **Figma prototype task** | Test a Figma prototype by its share link |
 | | **Media prototype task** | Build and test a prototype from your own images |
+| | [**Mobile app task**](/android-app) | Test an Android app with AI participants |
 | **Research** | **Survey** | Ask questions with different question types |
 | | **Card sorting** | See how participants group and label your content |
 | **Audits** | **Accessibility check** | Check your screens against WCAG 2.2 AA or AAA |
+| **Human-only blocks** | [**Welcome Screen**](/human-setup) | Introduce the test and collect consent |
+| | [**Screener**](/screener) | Check who qualifies |
 
 Each block has its own page: [Task block](/task-block), [Survey block](/survey-block), [Card sorting block](/card-sorting), and [Accessibility check block](/accessibility-block).
 
 <Tip>
   When you add a second block of the same type, Uxia pre-fills its source (URL or prototype) from the previous one, so testing several flows of the same product takes seconds.
 </Tip>
-
-### Limits per test
-
-| | Free plan | Paid plans |
-|---|---|---|
-| Task blocks (all three types combined) | 1 | 3 |
-| Survey blocks | 1 | 3 |
-| Survey questions (across the test) | 5 | 30 |
-| Accessibility check blocks | Not available | 1 (up to 5 frames) |
-| Card sorting blocks | No limit | No limit |
-
-When you reach a limit, the block is disabled in the picker. On the Free plan, locked blocks show an **Upgrade** badge.
 
 ## Organize your blocks
 
@@ -79,7 +77,7 @@ The red issues counter in the header lists every open issue by block. Click an i
 
 ## Start recruiting
 
-When your blocks are ready, click **Start recruiting**. Uxia checks every block; if something is missing, it takes you to the first issue. Otherwise, the **Recruit** phase opens, where you choose your participants.
+When your blocks are ready, click **Recruit**. Uxia checks every block; if something is missing, it takes you to the first issue. Otherwise, the **Recruit** phase opens, where you choose your participants.
 
 <Note>
   You can keep editing blocks until you launch AI participants. Before AI participants start, Uxia runs a quick [test review](/recruit-participants#test-review) to catch unclear tasks or questions.

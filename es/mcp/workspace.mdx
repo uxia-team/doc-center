@@ -1,0 +1,38 @@
+---
+title: "Gestiona tests y sube archivos con MCP"
+sidebarTitle: "Organización y archivos"
+description: "Organiza tests por proyecto y etiqueta, copia un borrador y adjunta archivos a preguntas guardadas."
+---
+
+Usa `list_tests` para buscar el test y `get_test` para comprobar ID, proyecto y etiquetas. Por ejemplo, “Copia el test de pago al proyecto de diciembre, conserva las etiquetas originales y deja la copia como borrador”.
+
+| Herramientas MCP | Cuándo usarlas |
+|---|---|
+| `duplicate_test`, `rename_test`, `move_test_to_project` | La copia excluye los resultados. Cambia el nombre o mueve tests en el espacio de trabajo. |
+| `list_projects`, `create_project`, `rename_project` | Busca o crea un proyecto antes de mover tests. |
+| `list_tags`, `create_tag`, `set_test_tags` | Envía todas las etiquetas que quieras conservar, hasta tres. Se sustituye la lista. |
+| `set_project_archived`, `delete_project` | Archivar oculta el proyecto y sus tests hasta restaurarlo. Solo puedes eliminar definitivamente proyectos vacíos. |
+
+## Adjunta un archivo
+
+Obtén los ID con `get_test_definition` o `get_interview_guide`. Hasta 2 MB, usa `upload_test_image` o `upload_test_document` con datos en base64. Para archivos mayores, prepara la subida, envía el archivo con las cabeceras devueltas y adjúntalo con la clave de subida.
+
+| Herramientas MCP | Cuándo usarlas |
+|---|---|
+| `prepare_test_image_upload`, `attach_test_image` | PNG, JPEG o WebP hasta 5 MB. MP4, WebM o MOV hasta 50 MB solo para estímulos de entrevista. |
+| `prepare_test_document_upload`, `attach_test_document` | PDF, Word, TXT o Markdown para encuestas, hasta 3 MB por MCP. Para documentos mayores usa el [editor](/es/question-types). |
+
+## Adjunta un archivo del chat
+
+En un chat conectado que admita adjuntos, añade el archivo al mensaje. Claude usa `attach_chat_file` y ChatGPT usa `attach_chatgpt_file`. Indica el borrador y el destino exacto. Por ejemplo, «Usa este vídeo como estímulo para la pregunta sobre el envío en mi entrevista sobre el pago. Muéstrame la pregunta actualizada».
+
+Comprueba primero el destino. Un nuevo estímulo o imagen de bienvenida sustituye al anterior. El test sigue en borrador.
+
+<CardGroup cols={2}>
+  <Card title="Tests no moderados con MCP" icon="arrow-right" href="/es/mcp/unmoderated">
+    Crea un borrador, aprueba el coste del lanzamiento y consulta resultados por bloque con el servidor MCP de Uxia.
+  </Card>
+  <Card title="Entrevistas moderadas por IA con MCP" icon="arrow-right" href="/es/mcp/interviews">
+    Crea una guía, revisa preguntas y recupera evidencias de las entrevistas desde un asistente conectado.
+  </Card>
+</CardGroup>

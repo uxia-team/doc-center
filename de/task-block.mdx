@@ -8,13 +8,14 @@ Ein **Aufgabenblock** fordert Teilnehmende auf, eine konkrete Aufgabe in Ihrem P
 
 ## Aufgabentyp wählen
 
-Unter **Add a block** enthält der Bereich **Task** drei Blöcke. Sie unterscheiden sich darin, worin die Teilnehmenden navigieren:
+Wählen Sie unter **Add a block** eine Quelle im Bereich **Task**.
 
 | Block | Damit testen Sie | Quelle | Abbruchbedingung | Zugangsdaten und Dateien |
 |---|---|---|---|---|
 | **Live website task** | Eine Live-Website, eine Web-App, einen Staging-Build oder einen programmierten Prototyp | Eine öffentliche URL | Erforderlich | Verfügbar |
 | **Figma prototype task** | Einen Figma-Prototyp | Ein Figma-Prototyp-Link (`figma.com/proto/…`) | Erforderlich | Verfügbar |
 | **Media prototype task** | Designs, die noch nicht umgesetzt sind | Bilder, die Sie hochladen und auf einem Canvas verbinden | Keine: Die Aufgabe endet am letzten Frame | Nicht verfügbar |
+| [**Mobile app task**](/de/android-app) | Android-App mit KI-Teilnehmenden testen | APK / XAPK | Erforderlich | Verfügbar |
 
 Eine Live-Website-Aufgabe funktioniert mit fast allem, was eine öffentliche URL hat:
 
@@ -31,15 +32,15 @@ Unter der Quelle hat jeder Block die Felder, die die Sitzung definieren:
 
 - **Task**: das eine Ziel, das die Teilnehmenden zu erreichen versuchen. Siehe [Aufgabe](/de/mission).
 - **Scenario**: die Situation und die Motivation dahinter. Siehe [Szenario](/de/test-scenario).
-- **Stop condition**: der Endzustand auf dem Bildschirm, mit dem der Durchlauf endet. Nur bei Live-Website- und Figma-Prototyp-Aufgaben. Siehe [Abbruchbedingung](/de/stop-condition).
+- [**Stop condition**](/de/stop-condition) legt fest, wann die Aufgabe auf einer Website, in Figma oder in einer Android-App endet.
 
-Jedes Feld ist ein Pflichtfeld und fasst bis zu 500 Zeichen. Jedes hat außerdem eine Schaltfläche **Tips**, die Umformulierungen vorschlägt.
+Jedes Feld ist ein Pflichtfeld und fasst bis zu 1000 Zeichen. Jedes hat außerdem eine Schaltfläche **Tips**, die Umformulierungen vorschlägt.
 
 Unter der Quelle können Sie mit **\+ Add research goal** außerdem ein optionales **Forschungsziel** hinzufügen: was Sie aus der Aufgabe lernen möchten. Die Teilnehmenden sehen es nie, und die Insights, die es beantworten, werden markiert und zuerst angezeigt. Siehe [Forschungsziel](/de/research-goal).
 
 ## Mehrere Flows in einem Test testen
 
-Beschränken Sie sich auf ein Ziel pro Aufgabe und fügen Sie für jeden Flow, den Sie testen möchten, einen eigenen Aufgabenblock hinzu. Ein Test enthält bei kostenpflichtigen Plänen bis zu 3 Aufgabenblöcke, beim Free-Plan 1. Die Teilnehmenden bearbeiten die Blöcke der Reihe nach.
+Beschränken Sie sich auf ein Ziel pro Aufgabe und fügen Sie für jeden Flow, den Sie testen möchten, einen eigenen Aufgabenblock hinzu. Die Teilnehmenden bearbeiten die Blöcke der Reihe nach.
 
 - Wenn Sie einen weiteren Block desselben Typs hinzufügen, übernimmt Uxia seine Quelle (die URL bzw. die Frames und den Flow) aus dem vorherigen Block.
 - Wenn eine Live-Website- oder Figma-Prototyp-Aufgabe dieselbe URL wie eine frühere Aufgabe verwendet, können Sie **Continue from where participants left the previous task** aktivieren. Die Teilnehmenden machen dann dort weiter, wo sie aufgehört haben, statt von vorn zu beginnen. Standardmäßig ist die Option deaktiviert.
@@ -51,16 +52,11 @@ Unten in jedem Aufgabenblock fügen zwei Schalter einen Benchmark hinzu: standar
 - **Measure usability with SUS**. Siehe [SUS](/de/sus).
 - **Measure user experience with UXIA-Q**. Siehe [UXIA-Q-Score](/de/uxia-q-score).
 
-Beide sind standardmäßig deaktiviert. Beim Free-Plan sind Benchmarks nicht verfügbar; dort zeigen die Schalter ein **Upgrade**-Badge.
+Beide sind standardmäßig deaktiviert.
 
-## Credits und Limits
+## Credits
 
 Ein Aufgabenblock kostet **20 Credits pro KI-teilnehmender Person**, plus 1 Credit pro KI-teilnehmender Person für jeden aktivierten Benchmark. Beispiel: 5 KI-Teilnehmende bei einer Aufgabe mit SUS und UXIA-Q kosten 5 × 22 = 110 Credits. Menschliche Teilnehmende, die Sie über Testlinks einladen, kosten keine Credits.
-
-| | Free-Plan | Kostenpflichtige Pläne |
-|---|---|---|
-| Aufgabenblöcke pro Test | 1 | 3 |
-| Benchmarks (SUS, UXIA-Q) | Nicht verfügbar | Verfügbar |
 
 Wenn alle KI-Teilnehmenden von einer Live-Website blockiert werden, werden 80 % der Credits erstattet. Siehe [Flows, die KI-Teilnehmende nicht abschließen können](/de/unsupported-flows).
 
@@ -79,7 +75,7 @@ Wenn Ihr Flow hinter einem Login beginnt oder die Teilnehmenden etwas hochladen 
 
 ## Was Sie erhalten
 
-In der Phase **Analyze** hat jeder Aufgabenblock eigene Tabs: **Insights**, **Transcripts**, **Analytics**, **Journeys** und **Benchmarks**, wenn ein Benchmark aktiviert ist.
+In der Phase **Results** hat jeder Aufgabenblock eigene Tabs: **Insights**, **Transcripts**, **Analytics**, **Journeys** und **Benchmarks**, wenn ein Benchmark aktiviert ist.
 
 <CardGroup cols={2}>
   <Card title="Insights und UOS" icon="lightbulb" href="/de/results">

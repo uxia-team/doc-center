@@ -1,0 +1,38 @@
+---
+title: "Manage Tests and Upload Files via MCP"
+sidebarTitle: "Workspace and files"
+description: "Organize tests by project and tag, copy a draft and attach files to saved questions."
+---
+
+Use `list_tests` to find the test, then `get_test` to check its ID, project and tags. For example, “Copy the checkout test into the December project, keep the original tags and leave the copy as a draft.”
+
+| MCP tools | When to use them |
+|---|---|
+| `duplicate_test`, `rename_test`, `move_test_to_project` | A copy excludes results. Rename or move tests within the workspace. |
+| `list_projects`, `create_project`, `rename_project` | Find or create a project before moving tests. |
+| `list_tags`, `create_tag`, `set_test_tags` | Send all tags to keep, up to three. Setting tags replaces the list. |
+| `set_project_archived`, `delete_project` | Archiving hides the project and its tests until restored. Only empty projects can be permanently deleted. |
+
+## Attach a file
+
+Read the target IDs from `get_test_definition` or `get_interview_guide`. For files up to 2 MB, use `upload_test_image` or `upload_test_document` with base64 data. For larger files, prepare an upload, send the file with the returned headers and attach it using the upload key.
+
+| MCP tools | When to use them |
+|---|---|
+| `prepare_test_image_upload`, `attach_test_image` | PNG, JPEG or WebP up to 5 MB. MP4, WebM or MOV up to 50 MB for interview stimuli only. |
+| `prepare_test_document_upload`, `attach_test_document` | PDF, Word, TXT or Markdown for surveys, up to 3 MB via MCP. For larger documents, use the [survey editor](/question-types). |
+
+## Attach a file from a chat
+
+In a connected chat that offers file attachments, add the file to your message. Claude uses `attach_chat_file` and ChatGPT uses `attach_chatgpt_file`. Name the draft and the exact destination. For example, “Use this video as the stimulus for the delivery question in my checkout interview. Show me the updated question.”
+
+Check the target first. A new stimulus or welcome image replaces the existing one. The upload leaves the test in draft.
+
+<CardGroup cols={2}>
+  <Card title="Unmoderated Tests via MCP" icon="arrow-right" href="/mcp/unmoderated">
+    Build a draft, approve launch costs and retrieve block results using the Uxia MCP server.
+  </Card>
+  <Card title="AI-Moderated Interviews via MCP" icon="arrow-right" href="/mcp/interviews">
+    Draft a guide, revise questions and retrieve interview evidence from a connected assistant.
+  </Card>
+</CardGroup>

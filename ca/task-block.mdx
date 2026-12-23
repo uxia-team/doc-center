@@ -8,13 +8,14 @@ Un **bloc de tasca** demana als participants que completin una tasca concreta al
 
 ## Tria un tipus de tasca
 
-A **Add a block**, la secció **Task** té tres blocs. Es diferencien pel tipus de contingut per on naveguen els participants:
+A **Add a block**, tria una font a **Task**.
 
 | Bloc | Serveix per provar | Font | Condició d'aturada | Credencials i fitxers |
 |---|---|---|---|---|
 | **Live website task** | Un lloc web en producció, una aplicació web, una versió de staging o un prototip programat | Un URL públic | Obligatòria | Disponibles |
 | **Figma prototype task** | Un prototip de Figma | Un enllaç de prototip de Figma (`figma.com/proto/…`) | Obligatòria | Disponibles |
 | **Media prototype task** | Dissenys que encara no estan construïts | Imatges que puges i connectes en un llenç | Cap: la tasca acaba al frame final | No disponibles |
+| [**Mobile app task**](/ca/android-app) | Prova una aplicació Android amb participants d’IA | APK / XAPK | Obligatòria | Disponibles |
 
 Una tasca de lloc web en producció funciona amb gairebé qualsevol cosa que tingui un URL públic:
 
@@ -31,15 +32,15 @@ A sota de la font, cada bloc té els camps que defineixen la sessió:
 
 - **Task**: l'única cosa que els participants intenten fer. Consulta [Tasca](/ca/mission).
 - **Scenario**: la situació i la motivació que hi ha darrere. Consulta [Escenari](/ca/test-scenario).
-- **Stop condition**: l'estat final a la pantalla que posa fi a l'execució. Només en les tasques de lloc web en producció i de prototip de Figma. Consulta [Condició d'aturada](/ca/stop-condition).
+- [**Stop condition**](/ca/stop-condition) indica quan cal aturar-se en un lloc web, a Figma o en una aplicació Android.
 
-Tots els camps són obligatoris i admeten fins a 500 caràcters. Cadascun té també un botó **Tips** que suggereix maneres de reescriure'l.
+Tots els camps són obligatoris i admeten fins a 1000 caràcters. Cadascun té també un botó **Tips** que suggereix maneres de reescriure'l.
 
 També pots afegir un **objectiu de recerca** opcional amb **\+ Add research goal**, a sota de la font: el que vols aprendre de la tasca. Els participants no el veuen mai, i els insights que hi responen s'etiqueten i surten primer. Consulta [Objectiu de recerca](/ca/research-goal).
 
 ## Prova diversos fluxos en un sol test
 
-Mantén un sol objectiu per tasca i afegeix un bloc de tasca per a cada flux que vulguis provar. Un test pot tenir fins a 3 blocs de tasca als plans de pagament, i 1 al pla Free. Els participants fan els blocs en ordre.
+Mantén un sol objectiu per tasca i afegeix un bloc de tasca per a cada flux que vulguis provar. Els participants fan els blocs en ordre.
 
 - Quan afegeixes un altre bloc del mateix tipus, Uxia n'emplena la font (l'URL, o els frames i el flux) a partir de l'anterior.
 - Quan una tasca de lloc web en producció o de prototip de Figma fa servir el mateix URL que una d'anterior, pots activar **Continue from where participants left the previous task**. Així, els participants continuen des d'on s'havien quedat en lloc de tornar a començar. Està desactivat per defecte.
@@ -51,16 +52,11 @@ A la part inferior de cada bloc de tasca, dos interruptors afegeixen un benchmar
 - **Measure usability with SUS**. Consulta [SUS](/ca/sus).
 - **Measure user experience with UXIA-Q**. Consulta [Puntuació UXIA-Q](/ca/uxia-q-score).
 
-Tots dos estan desactivats per defecte. Els benchmarks no estan disponibles al pla Free, on els interruptors mostren una etiqueta **Upgrade**.
+Tots dos estan desactivats per defecte.
 
-## Crèdits i límits
+## Crèdits
 
 Un bloc de tasca costa **20 crèdits per participant d'IA**, més 1 crèdit per participant d'IA per cada benchmark que activis. Per exemple, 5 participants d'IA en una tasca amb SUS i UXIA-Q costen 5 × 22 = 110 crèdits. Els participants humans convidats amb enllaços de test no costen crèdits.
-
-| | Pla Free | Plans de pagament |
-|---|---|---|
-| Blocs de tasca per test | 1 | 3 |
-| Benchmarks (SUS, UXIA-Q) | No disponibles | Disponibles |
 
 Si el lloc web en producció bloqueja tots els participants d'IA, es reemborsa el 80 % dels crèdits. Consulta [Fluxos que els participants d'IA no poden completar](/ca/unsupported-flows).
 
@@ -79,7 +75,7 @@ Si el teu flux comença darrere d'un inici de sessió o demana als participants 
 
 ## Què obtens
 
-A la fase **Analyze**, cada bloc de tasca té les seves pròpies pestanyes: **Insights**, **Transcripts**, **Analytics**, **Journeys** i, quan hi ha algun benchmark activat, **Benchmarks**.
+A la fase **Results**, cada bloc de tasca té les seves pròpies pestanyes: **Insights**, **Transcripts**, **Analytics**, **Journeys** i, quan hi ha algun benchmark activat, **Benchmarks**.
 
 <CardGroup cols={2}>
   <Card title="Insights i UOS" icon="lightbulb" href="/ca/results">

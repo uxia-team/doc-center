@@ -1,0 +1,53 @@
+---
+title: "Unmoderierte Tests über MCP"
+sidebarTitle: "Blocktools"
+description: "Erstellen Sie einen Entwurf, bestätigen Sie die Kosten und rufen Sie Blockergebnisse über den MCP-Server von Uxia ab."
+---
+
+Nach dem [Verbinden des Clients](/de/integrations/mcp) versuchen Sie „Erstelle einen Kassen-Test für meine Staging-URL. Stoppe bei der Bestellübersicht. Ergänze eine Umfrage zu Versandkosten. Zeige vor dem Start Zielgruppe und Kosten.“
+
+## Entwurf und Start
+
+| MCP-Tools | Einsatz |
+|---|---|
+| `create_block_test`, `get_test_definition` | Entwurf erstellen oder vor Änderungen Blöcke, IDs und Revision prüfen. |
+| `add_task`, `update_task`, `set_survey` | Website oder Prototyp hinzufügen, Aufgabe ändern und Folgefragen festlegen. |
+| `add_test_block`, `reorder_test_blocks`, `remove_test_block` | Card Sorting oder Barrierefreiheitsprüfung ergänzen. Beim Sortieren jede Block-ID einmal angeben. |
+| `prepare_test_block`, `set_test_construction` | Ergänzen Sie fehlende Anweisungen und halten Sie Entscheidungen zum Entwurf fest. Speichern Sie den vereinbarten Text mit `update_task`. |
+| `set_block_continuation` | Setzen Sie die letzte vorherige Website-Aufgabe mit derselben URL fort. |
+| `update_test_block`, `update_test_definition` | Behalten Sie beim Ersetzen eines Blocks unveränderte Felder bei. Senden Sie bei einem A/B-Test nur `variantB`, um die zweite Version zu ändern. |
+| `review_test` | Öffnen Sie den gespeicherten Entwurf zur Prüfung, ohne den Test zu starten. |
+| `list_audiences`, `create_audience`, `set_test_audience` | Zielgruppe wählen oder erstellen und Personenzahl festlegen. |
+| `get_credits`, `preview_test_launch` | Guthaben, Hindernisse und Gesamtkosten der gespeicherten Revision prüfen. |
+| `launch_test` | Nach ausdrücklicher Freigabe `testId`, `definitionRevision` und genehmigten `maximumCharge` übergeben. Nach Änderungen Vorschau erneuern. |
+| `get_test_progress`, `get_test_stop_link` | Lauf verfolgen. Das zweite Tool liefert einen Link zum Prüfen und Stoppen in Uxia. |
+
+## Blockergebnisse finden
+
+Nutzen Sie `list_tests` und dann `list_test_blocks`. Verwenden Sie `runId` und `blockId` bei der Belegsuche zusammen.
+
+| MCP-Tools | Einsatz |
+|---|---|
+| `get_test_summary`, `get_test_report` | Usability-Metriken oder gespeicherten Bericht lesen. |
+| `list_insights`, `get_insight`, `search_quotes` | Über eine Referenz Zitate, Auswirkungen und Vorschläge abrufen. |
+| `list_transcripts`, `get_transcript`, `list_paths` | Verhalten und Wege von KI-Teilnehmenden prüfen. |
+| `list_human_sessions`, `get_human_session` | Einzelne Sitzungen von Menschen prüfen. |
+| `list_test_questions`, `get_test_question_responses` | Antworten auf eine Frage lesen. |
+| `get_card_sorting_results`, `get_ab_test_results` | Gruppierungen prüfen oder Varianten vergleichen. |
+| `get_test_setup`, `get_audience`, `get_tester` | Prüfen Sie Aufgabe, Szenario, Zusammensetzung der Zielgruppe und einzelne Profile. |
+| `get_optimization_score`, `get_satisfaction_score`, `get_strengths` | Prüfen Sie die Faktoren hinter den Bewertungen und was gut funktioniert hat. |
+| `get_navigation_summary`, `get_human_navigation_summary` | Vergleichen Sie die Navigationsdaten von KI- und menschlichen Teilnehmenden. |
+| `list_dropoff_points`, `list_loop_screens` | Finden Sie Abbruchstellen und wiederholt besuchte Bildschirme. |
+| `list_screen_metrics`, `get_screen_details`, `get_frame_details` | Verwenden Sie `frameIndex` für Klicks und Heatmaps oder `frameNumber` für eine im Ergebnis zitierte Aufnahme. |
+| `get_market_research_summary`, `get_question_responses` | Rufen Sie bei einer Marktforschungsumfrage mit der `questionId` aus der Übersicht einzelne Antworten ab. |
+| `list_accessibility_tests` | Ermitteln Sie die ID des Barrierefreiheitstests, bevor Sie die Kriterien prüfen. |
+| `list_success_criteria`, `get_success_criterion` | Barrierefreiheit nach Kriterium prüfen. |
+
+<CardGroup cols={2}>
+  <Card title="KI-moderierte Interviews über MCP" icon="arrow-right" href="/de/mcp/interviews">
+    Erstellen Sie Leitfäden, ändern Sie Fragen und rufen Sie Interviewbelege über einen verbundenen Assistenten ab.
+  </Card>
+  <Card title="Ergebnisse analysieren" icon="arrow-right" href="/de/analyze-results">
+    Verfolgen Sie Ihren Test live und lesen Sie die Ergebnisse Block für Block: Fortschritt, KI- und menschliche Teilnehmende, Filter, Testabbruch, Erstattungen.
+  </Card>
+</CardGroup>

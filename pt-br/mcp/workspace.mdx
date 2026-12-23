@@ -1,0 +1,38 @@
+---
+title: "Gerencie testes e envie arquivos via MCP"
+sidebarTitle: "Organização e arquivos"
+description: "Organize testes por projeto e tag, copie um rascunho e anexe arquivos a perguntas salvas."
+---
+
+Use `list_tests` para localizar o teste e `get_test` para conferir ID, projeto e tags. Por exemplo, “Copie o teste de pagamento para o projeto de dezembro, mantenha as tags originais e deixe a cópia como rascunho”.
+
+| Ferramentas MCP | Quando usar |
+|---|---|
+| `duplicate_test`, `rename_test`, `move_test_to_project` | A cópia exclui os resultados. Renomeie ou mova testes no espaço de trabalho. |
+| `list_projects`, `create_project`, `rename_project` | Busque ou crie um projeto antes de mover testes. |
+| `list_tags`, `create_tag`, `set_test_tags` | Envie todas as tags que deseja manter, até três. A lista é substituída. |
+| `set_project_archived`, `delete_project` | Arquivar oculta o projeto e os testes até a restauração. Só é possível excluir definitivamente projetos vazios. |
+
+## Anexe um arquivo
+
+Obtenha os IDs com `get_test_definition` ou `get_interview_guide`. Até 2 MB, use `upload_test_image` ou `upload_test_document` com dados em base64. Para arquivos maiores, prepare o envio, envie o arquivo com os cabeçalhos retornados e anexe com a chave de envio.
+
+| Ferramentas MCP | Quando usar |
+|---|---|
+| `prepare_test_image_upload`, `attach_test_image` | PNG, JPEG ou WebP até 5 MB. MP4, WebM ou MOV até 50 MB apenas para estímulos de entrevista. |
+| `prepare_test_document_upload`, `attach_test_document` | PDF, Word, TXT ou Markdown para pesquisas, até 3 MB via MCP. Para documentos maiores, use o [editor](/pt-br/question-types). |
+
+## Anexe um arquivo do chat
+
+Em um chat conectado que aceite anexos, adicione o arquivo à mensagem. O Claude usa `attach_chat_file` e o ChatGPT usa `attach_chatgpt_file`. Indique o rascunho e o destino exato. Por exemplo, “Use este vídeo como estímulo para a pergunta sobre entrega na minha entrevista sobre pagamento. Mostre a pergunta atualizada.”
+
+Confira o destino antes de enviar. Um novo estímulo ou uma nova imagem de boas-vindas substitui o conteúdo anterior. O teste continua como rascunho.
+
+<CardGroup cols={2}>
+  <Card title="Testes não moderados via MCP" icon="arrow-right" href="/pt-br/mcp/unmoderated">
+    Crie um rascunho, aprove o custo do lançamento e consulte resultados por bloco com o servidor MCP da Uxia.
+  </Card>
+  <Card title="Entrevistas moderadas por IA via MCP" icon="arrow-right" href="/pt-br/mcp/interviews">
+    Crie um roteiro, revise perguntas e recupere evidências das entrevistas com um assistente conectado.
+  </Card>
+</CardGroup>
