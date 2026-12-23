@@ -1,13 +1,15 @@
 ---
 title: "Ergebnisse menschlicher Teilnehmender"
-description: "Werten Sie Sitzungen menschlicher Teilnehmender in Analyze aus: Erfolgskennzahlen, Aufzeichnungen, Transkripte, Notizen und Umfrageantworten."
+sidebarTitle: "Ergebnisse menschlicher Teilnehmender"
+description: "Werten Sie Sitzungen menschlicher Teilnehmender in Results aus: Erfolgskennzahlen, Aufzeichnungen, Transkripte, Notizen und Umfrageantworten."
+icon: "video"
 ---
 
-Wenn Menschen Ihren Test über einen [Testlink](/de/test-links) oder ein [menschliches Panel](/de/human-panel) absolvieren, erscheinen ihre Sitzungen in der Phase [Analyze](/de/analyze-results). Jede Sitzung enthält eine Bildschirmaufzeichnung, die Stimme der teilnehmenden Person, ein automatisches Transkript und ihre Antworten. So sehen Sie reales Verhalten direkt neben dem, was Ihre KI-Teilnehmenden getan haben.
+Öffnen Sie unter **Recordings** die gesamte Sitzung. Unter **Screener** sehen Sie Antworten, zugelassene und ausgeschlossene Personen. Vergleichen Sie Gruppen per Linkfilter und öffnen Sie eine Aufgabe oder Umfrage für einzelne Antworten.
 
 ## Zu menschlichen Ergebnissen wechseln
 
-Öffnen Sie oben in Analyze das Menü für den Teilnehmendentyp und wählen Sie **Human participants**. Mit **AI participants** wechseln Sie zurück. Die beiden Ansichten sind getrennt: Es gibt keine zusammengeführte Ansicht, wechseln Sie also zwischen ihnen, um zu vergleichen.
+Öffnen Sie oben in Results das Menü für den Teilnehmendentyp und wählen Sie **Human participants**. Mit **AI participants** wechseln Sie zurück. Die beiden Ansichten sind getrennt: Es gibt keine zusammengeführte Ansicht, wechseln Sie also zwischen ihnen, um zu vergleichen.
 
 Im menschlichen Modus listet der Filter neben dem Menü Ihre Testlinks mit der Anzahl der Teilnehmenden pro Link auf. Wählen Sie die gewünschten Links aus und klicken Sie auf **Filter**. Die Auswahl gilt für jeden Block.
 
@@ -43,6 +45,8 @@ Unter **Actions** speichert **Download clip** die Aufzeichnung **Screen view** o
 
 Klicken Sie auf eine Sitzung, um den Player zu öffnen. Der Tab **Transcripts** folgt dem Video; klicken Sie auf eine Zeile, um zu diesem Moment zu springen. Markieren Sie Text, um ihn hervorzuheben, und klicken Sie auf **Add note**, um ihn zu speichern. Ihre Notizen erscheinen im Tab **Notes**.
 
+Um den Anfang einer Antwort zu teilen, öffnen Sie sie im Player und kopieren Sie die Browser-URL. Siehe [Direktlinks und Berichtsaktualisierungen](/de/unmoderated-report).
+
 Bei Medienprototyp-Aufgaben zeigt ein Tab **Frames** jeden Screen mit den Klicks der Teilnehmenden als Heatmap sowie die Fehlklickrate und die durchschnittliche Verweildauer auf diesem Screen.
 
 ## Umfrageblöcke
@@ -53,31 +57,24 @@ Umfrageergebnisse haben zwei Tabs, genau wie bei KI-Teilnehmenden. **Responses**
 
 Card Sorts von Menschen verwenden dieselben Ergebnisansichten wie bei KI-Teilnehmenden. Siehe [Card-Sorting-Ergebnisse](/de/card-sorting-results).
 
-## Planlimits
-
-| Plan | Menschliche Sitzungen in den Ergebnissen |
-|---|---|
-| Free | Nicht verfügbar |
-| Starter | Nicht enthalten |
-| Pro | Die ersten 10 Sitzungen pro Test |
-| Custom | Unbegrenzt |
-
-Im Pro-Plan werden Sitzungen nach den ersten 10 mit **Upgrade to unlock** unscharf dargestellt.
+<Card title="Bericht zum unmoderierten Test aktualisieren" icon="arrow-right" href="/de/unmoderated-report">
+  Prüfen Sie blockübergreifende Befunde, ergänzen Sie neue Antworten und folgen Sie einem Zitat zur Aufnahme.
+</Card>
 
 ## Warum KI- und menschliche Teilnehmende kombinieren?
 
 <Tip>
-  KI-Teilnehmende liefern Ergebnisse in Minuten und ermöglichen so viele Runden, wie Sie brauchen. Menschliche Teilnehmende bringen emotionale Tiefe, gelebten Kontext und das unvorhersehbare Verhalten, das nur echte Menschen zeigen. Nutzen Sie KI-Teilnehmende, um schnell zu iterieren und Probleme einzugrenzen. Nutzen Sie dann Sitzungen mit Menschen, um Erkenntnisse zu bestätigen, Grenzfälle aufzudecken und das Vertrauen der Stakeholder zu stärken.
+  Vergleichen Sie dieselbe Aufgabe in beiden Gruppen. Wenn KI-Teilnehmende eine Schaltfläche übersehen haben, prüfen Sie, ob menschliche Teilnehmende sie bemerkt haben und was sie dazu sagten.
 </Tip>
 
 ## Häufig gestellte Fragen
 
 <AccordionGroup>
   <Accordion title="Muss ich zuerst KI-Teilnehmende einsetzen?">
-    Nein. Sie können für jeden Test in der Phase [Recruit](/de/recruit-participants) menschliche Teilnehmende rekrutieren, mit oder ohne KI-Teilnehmende.
+    Nein. Über [Recruit](/de/recruit-participants) können Sie direkt Personen einladen. Tests mit Android-Aufgaben lassen nur KI-Teilnehmende zu. Eine reine Barrierefreiheitsprüfung erfordert keine Teilnehmenden.
   </Accordion>
   <Accordion title="Können Teilnehmende jedes Gerät verwenden?">
-    Teilnehmende brauchen einen Desktop-Browser, der Bildschirmaufzeichnung unterstützt. Bildschirm und Mikrofon werden im Browser aufgezeichnet, ohne Downloads. Die Gesichtskamera ist nur erforderlich, wenn der Testlink sie verlangt.
+    Nutzen Sie ein für den Link zugelassenes Gerät. Live-Websites erfordern einen Desktopbrowser mit Freigabe des gesamten Bildschirms. Bildschirmaufnahmen sind nur auf unterstützten Geräten möglich.
   </Accordion>
   <Accordion title="Wie werden Transkripte erstellt?">
     Automatisch, aus dem Audio jeder Sitzung. Eine Sitzung zeigt **Processing**, bis Aufzeichnung und Transkript bereit sind.

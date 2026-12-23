@@ -1,6 +1,7 @@
 ---
 title: "Variantes A/B"
 description: "Soumettez le même test à deux versions de votre produit et obtenez un rapport indiquant laquelle est la plus performante."
+icon: "git-compare-arrows"
 ---
 
 Une variante A/B soumet votre test à deux versions de votre produit, par exemple deux prototypes ou deux URL, et vous indique laquelle est la plus performante. **Variant #2** utilise les mêmes blocs, tâches, questions, audience, participants et paramètres que **Variant #1**. Seule la source change.
@@ -25,7 +26,7 @@ Passez d'une variante à l'autre avec les onglets **Variant #1** et **Variant #2
   Variant #2 part d'une copie des blocs de Variant #1 : terminez donc la construction de vos blocs avant de la créer.
 </Tip>
 
-Vous pouvez aussi ajouter Variant #2 après l'exécution de Variant #1, depuis la même barre dans la phase **Analyze**.
+Vous pouvez aussi ajouter Variant #2 après l'exécution de Variant #1, depuis la même barre dans la phase **Results**.
 
 Pour supprimer Variant #2 avant son lancement, cliquez sur **Remove Variant #2** (le × de son onglet), puis sur **Delete Variant #2**. Cela supprime définitivement Variant #2 et sa source. Variant #1 n'est pas affectée.
 
@@ -42,13 +43,13 @@ Pour supprimer Variant #2 avant son lancement, cliquez sur **Remove Variant #2**
 | Coût des blocs | Doublé, car chaque bloc est exécuté une fois par variante |
 | Comparaison (**A/B test setup** dans le détail) | 100 |
 
-Si Variant #1 a déjà été exécutée, seuls Variant #2 et la comparaison vous sont facturés. Consultez [Forfaits et crédits](/fr/account/plans-and-credits).
+Si Variant #1 a déjà été exécutée, seuls Variant #2 et la comparaison vous sont facturés. Consultez [Crédits des tests](/fr/account/plans-and-credits).
 
 ## Analyser et comparer
 
-Dans la phase **Analyze**, les onglets **Variant #1** et **Variant #2** en bas de la page permettent de passer des résultats d'une variante à l'autre, bloc par bloc. Pendant l'exécution du test, la barre de progression indique à quelle variante elle se rapporte.
+Dans la phase **Results**, les onglets **Variant #1** et **Variant #2** en bas de la page permettent de passer des résultats d'une variante à l'autre, bloc par bloc. Pendant l'exécution du test, la barre de progression indique à quelle variante elle se rapporte.
 
-Un test comportant Variant #2 obtient aussi une phase **Report** après **Analyze** dans l'en-tête. Elle reste grisée jusqu'à ce que les deux variantes aient fini d'être traitées et que le rapport soit généré. Le rapport comporte deux onglets :
+Une fois les deux variantes traitées, ouvrez **Report** dans la barre latérale pour les comparer. La comparaison comporte deux onglets.
 
 - **Executive Summary.** Un verdict ("Variant #1 performs better", "Variant #2 performs better" ou "No conclusive winner"), un résumé, les principaux constats reliés aux insights qui les fondent, des KPI côte à côte comme le taux d'abandon, le taux de clics erronés et l'UOS, et une **Recommendation**.
 - **Surveys.** Les réponses aux enquêtes des deux variantes côte à côte, lorsque votre test comprend un bloc d'enquête.
@@ -60,6 +61,6 @@ Pour exporter, choisissez **Export** dans le menu du titre du test. Le PDF couvr
     Ajoutez et configurez les blocs que partagent les deux variantes.
   </Card>
   <Card title="Analyser les résultats" icon="chart-bar" href="/fr/analyze-results">
-    Repérez-vous dans la phase Analyze.
+    Repérez-vous dans la phase Results.
   </Card>
 </CardGroup>

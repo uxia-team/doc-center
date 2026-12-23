@@ -15,9 +15,15 @@ Un test est une séquence de **blocs**. Les participants parcourent les blocs da
     Sélectionnez **Unmoderated test** : les participants réalisent le test en autonomie, et vous obtenez des insights, des chemins et des clics. (Pour des entretiens en direct menés par un modérateur IA, consultez [Tests modérés par IA](/fr/ai-moderated-tests).)
   </Step>
   <Step title="Le nommer et choisir un projet">
-    Saisissez un **Title** (72 caractères maximum) et choisissez un **Project**, ou **No project**. Vous pouvez aussi créer un nouveau projet depuis cette fenêtre. Cliquez sur **Create test** pour ouvrir l'éditeur.
+    Saisissez un **Name** (72 caractères maximum) et choisissez un **Project**, ou **No project**. Vous pouvez aussi créer un nouveau projet depuis cette fenêtre. Utilisez **Add tag** pour [étiqueter le test](/fr/account/tags) afin de le retrouver par thème. Cliquez sur **Create test** pour ouvrir l'éditeur.
   </Step>
 </Steps>
+
+## Créer avec l’assistant d’étude
+
+Ouvrez **Study assistant** et décrivez le parcours, l’audience et la décision. Essayez “Demande de comparer deux modes de livraison. Ajoute une enquête sur le motif du choix et un message d’accueil.” Joignez les maquettes ou collez l’URL du test. Vérifiez les blocs, demandez des modifications ou faites-les vous-même.
+
+Choisissez **Results language** pour les résultats générés. Pour les participants humains, configurez [l’accueil et le consentement](/fr/human-setup) et ajoutez des [questions de sélection](/fr/screener) avant de créer les invitations.
 
 ## Ajouter des blocs
 
@@ -28,27 +34,18 @@ Dans un test vide, le sélecteur **Add a block** s'ouvre automatiquement. Ensuit
 | **Task** | **Live website task** | Tester un site web, une plateforme ou un prototype codé via son URL |
 | | **Figma prototype task** | Tester un prototype Figma via son lien de partage |
 | | **Media prototype task** | Construire et tester un prototype à partir de vos propres images |
+| | [**Mobile app task**](/fr/android-app) | Testez une application Android avec des participants IA |
 | **Research** | **Survey** | Poser des questions de différents types |
 | | **Card sorting** | Voir comment les participants regroupent et nomment vos contenus |
 | **Audits** | **Accessibility check** | Vérifier vos écrans selon les WCAG 2.2 AA ou AAA |
+| **Human-only blocks** | [**Welcome Screen**](/fr/human-setup) | Présenter le test et recueillir le consentement |
+| | [**Screener**](/fr/screener) | Vérifier qui peut participer |
 
 Chaque bloc a sa propre page : [Bloc de tâche](/fr/task-block), [Bloc d'enquête](/fr/survey-block), [Bloc de tri de cartes](/fr/card-sorting) et [Bloc de vérification de l'accessibilité](/fr/accessibility-block).
 
 <Tip>
   Lorsque vous ajoutez un deuxième bloc du même type, Uxia préremplit sa source (URL ou prototype) à partir du précédent : tester plusieurs parcours d'un même produit ne prend que quelques secondes.
 </Tip>
-
-### Limites par test
-
-| | Forfait Free | Forfaits payants |
-|---|---|---|
-| Blocs de tâche (les trois types confondus) | 1 | 3 |
-| Blocs d'enquête | 1 | 3 |
-| Questions d'enquête (sur l'ensemble du test) | 5 | 30 |
-| Blocs de vérification de l'accessibilité | Non disponible | 1 (jusqu'à 5 frames) |
-| Blocs de tri de cartes | Illimité | Illimité |
-
-Lorsque vous atteignez une limite, le bloc est désactivé dans le sélecteur. Avec le forfait Free, les blocs verrouillés affichent un badge **Upgrade**.
 
 ## Organiser vos blocs
 
@@ -79,7 +76,7 @@ Le compteur rouge de problèmes dans l'en-tête liste tous les problèmes en sus
 
 ## Lancer le recrutement
 
-Lorsque vos blocs sont prêts, cliquez sur **Start recruiting**. Uxia vérifie chaque bloc ; s'il manque quelque chose, il vous amène au premier problème. Sinon, la phase **Recruit** s'ouvre, et vous pouvez y choisir vos participants.
+Lorsque vos blocs sont prêts, cliquez sur **Recruit**. Uxia vérifie chaque bloc ; s'il manque quelque chose, il vous amène au premier problème. Sinon, la phase **Recruit** s'ouvre, et vous pouvez y choisir vos participants.
 
 <Note>
   Vous pouvez continuer à modifier les blocs jusqu'au lancement des participants IA. Avant que les participants IA ne commencent, Uxia effectue une rapide [revue du test](/fr/recruit-participants#revue-du-test) pour repérer les tâches ou questions peu claires.

@@ -11,7 +11,7 @@ This page explains the main concepts in Uxia and how they fit together. To jump 
   <Card title="Projects" icon="folder" href="/account/projects">
     Folders that group related tests, such as all the tests for a product launch.
   </Card>
-  <Card title="Tests" icon="flask-conical" href="/unmoderated-tests">
+  <Card title="Tests" icon="/images/test-unmoderated.svg" href="/unmoderated-tests">
     A study you run with participants. A test is either **unmoderated** or **AI-moderated**.
   </Card>
   <Card title="Blocks" icon="blocks" href="/build-your-test">
@@ -25,7 +25,7 @@ This page explains the main concepts in Uxia and how they fit together. To jump 
 ## Two test types
 
 - **Unmoderated tests** — participants complete the test on their own. You combine blocks into a single test and run it with AI participants, human participants, or both. See [Unmoderated tests](/unmoderated-tests).
-- **AI-moderated tests** — an AI moderator interviews real participants live, following your research guide and asking follow-up questions. See [AI-moderated tests](/ai-moderated-tests).
+- **AI-moderated tests** — an AI moderator interviews human participants live, following your research guide and asking follow-up questions. See [AI-moderated tests](/ai-moderated-tests).
 
 ## Blocks
 
@@ -39,7 +39,7 @@ This page explains the main concepts in Uxia and how they fit together. To jump 
 ## Participants
 
 - **AI participants** are AI-generated people built from an [audience](/audiences/overview): demographics, a psychological profile, and optionally your own research data. They're available on demand, and a test with AI participants usually finishes within minutes.
-- **Human participants** are real people. Invite your own users with [test links](/test-links), or ask our team to recruit a [human panel](/human-panel). Their sessions are recorded so you can watch them back.
+- **Human participants** are people you invite through [test links](/test-links) or recruit through a [human panel](/human-panel). Recruit directly or ask Uxia for help finding a specific audience.
 
 Both take exactly the same test, so you can combine them in one study and review their results side by side.
 
@@ -61,15 +61,26 @@ Uxia then analyzes all sessions together to produce insights, metrics, and fix s
 
 ## The test lifecycle
 
-Every unmoderated test moves through **Build › Recruit › Analyze**:
+**Build** → **Recruit** → **Results** → **Chat** → **Report**
 
 1. **[Build](/build-your-test)** — add and configure blocks.
 2. **[Recruit](/recruit-participants)** — choose participants and launch.
-3. **[Analyze](/analyze-results)** — review results block by block, chat with your results, and share them.
+3. [**Results**](/analyze-results) displays progress for each block as responses arrive. Switch between AI participants and human participants to compare results.
+4. [**Chat**](/ask-ai) lets you ask about the whole test and inspect the quotes behind an answer.
+5. [**Report**](/unmoderated-report) brings findings from different blocks together. Check the evidence and [share the results](/share-and-export).
+
+<CardGroup cols={2}>
+  <Card title="Generate and Update an Unmoderated Test Report" icon="chart-column" href="/unmoderated-report">
+    Review findings across blocks, add new human responses and follow a quote to the recording.
+  </Card>
+  <Card title="Read and Share an Interview Report" icon="mic" href="/interviews/report">
+    Check the study scope, inspect supporting interviews and return to an earlier report version.
+  </Card>
+</CardGroup>
 
 ## Credits
 
-AI participants and accessibility checks use credits. The cost depends on the blocks in your test and the number of AI participants — for example, each task costs 20 credits per AI participant. Human participants you invite with test links don't use credits. See [Plans and credits](/account/plans-and-credits).
+Unmoderated [test links](/test-links) cost 0 credits. AI participants, accessibility checks and completed [AI-moderated interviews](/interviews/links) have separate costs. See [Test Credits](/account/plans-and-credits).
 
 <Card title="Next: Quickstart" icon="arrow-right" href="/quickstart">
   Run your first test end to end.

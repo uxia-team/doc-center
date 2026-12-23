@@ -1,8 +1,8 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "almond",
+  "theme": "mint",
   "name": "Uxia",
-  "description": "AI-powered user testing and research platform. Get actionable UX insights from synthetic testers in minutes — no recruiting needed.",
+  "description": "Build unmoderated tests and AI-moderated interviews in Uxia, recruit participants, analyze responses, and connect your workspace to MCP clients.",
   "colors": {
     "primary": "#18463c",
     "light": "#ffffff",
@@ -28,20 +28,6 @@
     ]
   },
   "navigation": {
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Platform",
-          "icon": "house",
-          "href": "https://platform.uxia.app/"
-        },
-        {
-          "anchor": "Website",
-          "icon": "globe",
-          "href": "https://uxia.app"
-        }
-      ]
-    },
     "directory": "card",
     "languages": [
       {
@@ -49,9 +35,8 @@
         "default": true,
         "tabs": [
           {
-            "tab": "Help Center",
-            "icon": "book-open",
-            "pages": [
+            "tab": "Overview",
+            "groups": [
               {
                 "group": "Get Started",
                 "icon": "rocket",
@@ -64,120 +49,11 @@
                 ]
               },
               {
-                "group": "Unmoderated Tests",
-                "icon": "mouse-pointer-click",
+                "group": "Platform",
+                "icon": "layout-grid",
                 "pages": [
-                  "unmoderated-tests",
-                  "build-your-test",
-                  {
-                    "group": "Recruit Participants",
-                    "pages": [
-                      "recruit-participants",
-                      "ai-participants",
-                      "test-links",
-                      "human-panel"
-                    ]
-                  },
-                  {
-                    "group": "Analyze Results",
-                    "pages": [
-                      "analyze-results",
-                      "human-insights",
-                      "ask-ai",
-                      "chat-with-testers",
-                      "share-and-export"
-                    ]
-                  },
-                  "ab-variants"
-                ]
-              },
-              {
-                "group": "Blocks",
-                "icon": "blocks",
-                "pages": [
-                  {
-                    "group": "Task Block",
-                    "icon": "mouse-pointer-click",
-                    "pages": [
-                      "task-block",
-                      "source",
-                      "media-canvas",
-                      "mission",
-                      "test-scenario",
-                      "stop-condition",
-                      "research-goal",
-                      "sus",
-                      "uxia-q-score",
-                      "tester-credentials",
-                      "tester-files",
-                      "unsupported-flows",
-                      {
-                        "group": "Task Results",
-                        "pages": [
-                          "results",
-                          "test-transcripts",
-                          "analytics",
-                          "benchmark-results"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "group": "Survey Block",
-                    "icon": "clipboard-list",
-                    "pages": [
-                      "survey-block",
-                      "question-types",
-                      "survey-results"
-                    ]
-                  },
-                  {
-                    "group": "Card Sorting Block",
-                    "icon": "layers",
-                    "pages": [
-                      "card-sorting",
-                      "card-sorting-results"
-                    ]
-                  },
-                  {
-                    "group": "Accessibility Check Block",
-                    "icon": "person-standing",
-                    "pages": [
-                      "accessibility-block",
-                      "wcag-conformance-level",
-                      "frame-upload",
-                      {
-                        "group": "Accessibility Results",
-                        "pages": [
-                          "criteria-evaluation",
-                          "vision-simulation"
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "group": "AI-Moderated Tests",
-                "icon": "mic",
-                "pages": [
-                  "ai-moderated-tests"
-                ]
-              },
-              {
-                "group": "Audiences",
-                "icon": "users-round",
-                "pages": [
-                  "audiences/overview",
-                  "audiences/building-an-audience",
-                  "audiences/enrichment"
-                ]
-              },
-              "account/projects",
-              {
-                "group": "Account & Plans",
-                "icon": "settings",
-                "pages": [
+                  "account/projects",
+                  "account/tags",
                   "account/plans-and-credits",
                   "account/workspaces",
                   "account/people",
@@ -195,19 +71,7 @@
                   "integrations/jira",
                   "integrations/notion",
                   "integrations/linear",
-                  "integrations/slack",
-                  {
-                    "group": "MCP",
-                    "pages": [
-                      "integrations/mcp",
-                      "guides/claude-code",
-                      "guides/chatgpt-codex",
-                      "guides/lovable",
-                      "guides/antigravity",
-                      "guides/cursor",
-                      "guides/microsoft-copilot"
-                    ]
-                  }
+                  "integrations/slack"
                 ]
               },
               {
@@ -223,8 +87,210 @@
             ]
           },
           {
+            "tab": "Unmoderated tests",
+            "pages": [
+              "unmoderated-tests",
+              {
+                "group": "Audiences",
+                "icon": "users-round",
+                "pages": [
+                  "audiences/overview",
+                  "audiences/building-an-audience",
+                  "audiences/enrichment"
+                ]
+              },
+              {
+                "group": "Set up",
+                "pages": [
+                  {
+                    "group": "Build",
+                    "icon": "pencil-ruler",
+                    "pages": [
+                      "build-your-test",
+                      "ab-variants",
+                      {
+                        "group": "Task block",
+                        "icon": "mouse-pointer-click",
+                        "pages": [
+                          "task-block",
+                          "source",
+                          "media-canvas",
+                          "android-app",
+                          "mission",
+                          "test-scenario",
+                          "stop-condition",
+                          "research-goal",
+                          "sus",
+                          "uxia-q-score",
+                          "tester-credentials",
+                          "tester-files",
+                          "unsupported-flows"
+                        ]
+                      },
+                      {
+                        "group": "Survey block",
+                        "icon": "clipboard-list",
+                        "pages": [
+                          "survey-block",
+                          "question-types"
+                        ]
+                      },
+                      {
+                        "group": "Card sorting block",
+                        "icon": "layers",
+                        "pages": [
+                          "card-sorting"
+                        ]
+                      },
+                      {
+                        "group": "Accessibility check",
+                        "icon": "person-standing",
+                        "pages": [
+                          "accessibility-block",
+                          "wcag-conformance-level",
+                          "frame-upload"
+                        ]
+                      },
+                      "human-setup",
+                      "screener"
+                    ]
+                  },
+                  {
+                    "group": "Recruit",
+                    "icon": "users",
+                    "pages": [
+                      "recruit-participants",
+                      "ai-participants",
+                      "test-links",
+                      "human-panel"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Analyze",
+                "pages": [
+                  {
+                    "group": "Results",
+                    "icon": "chart-column",
+                    "pages": [
+                      "analyze-results",
+                      {
+                        "group": "Task results",
+                        "pages": [
+                          "results",
+                          "test-transcripts",
+                          "analytics",
+                          "benchmark-results"
+                        ],
+                        "icon": "globe"
+                      },
+                      "survey-results",
+                      "card-sorting-results",
+                      {
+                        "group": "Accessibility results",
+                        "pages": [
+                          "criteria-evaluation",
+                          "vision-simulation"
+                        ],
+                        "icon": "person-standing"
+                      },
+                      "screener-results",
+                      "human-insights"
+                    ]
+                  },
+                  {
+                    "group": "Chat",
+                    "icon": "messages-square",
+                    "pages": [
+                      "ask-ai",
+                      "chat-with-testers"
+                    ]
+                  },
+                  {
+                    "group": "Report",
+                    "icon": "file-text",
+                    "pages": [
+                      "unmoderated-report",
+                      "share-and-export"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "AI-moderated tests",
+            "pages": [
+              "ai-moderated-tests",
+              {
+                "group": "Set up",
+                "pages": [
+                  {
+                    "group": "Build",
+                    "pages": [
+                      "interviews/guide",
+                      "interviews/create",
+                      "interviews/welcome",
+                      "interviews/screener",
+                      "interviews/goals",
+                      "interviews/questions",
+                      "interviews/follow-ups",
+                      "interviews/stimuli",
+                      "interviews/tasks",
+                      "interviews/settings"
+                    ],
+                    "icon": "pencil-ruler"
+                  },
+                  {
+                    "group": "Recruit",
+                    "pages": [
+                      "interviews/links",
+                      "interviews/panel"
+                    ],
+                    "icon": "users"
+                  }
+                ]
+              },
+              {
+                "group": "Analyze",
+                "pages": [
+                  "interviews/recordings",
+                  "interviews/responses",
+                  "interviews/insights",
+                  "interviews/chat",
+                  "interviews/report"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "MCP reference",
+            "groups": [
+              {
+                "group": "Using MCP",
+                "pages": [
+                  "integrations/mcp",
+                  "mcp/unmoderated",
+                  "mcp/interviews",
+                  "mcp/workspace"
+                ]
+              },
+              {
+                "group": "Client setup",
+                "pages": [
+                  "guides/claude-code",
+                  "guides/chatgpt-codex",
+                  "guides/lovable",
+                  "guides/antigravity",
+                  "guides/cursor",
+                  "guides/microsoft-copilot"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "Trust Center",
-            "icon": "shield-check",
             "groups": [
               {
                 "group": "Trust Center",
@@ -260,9 +326,8 @@
         "language": "es",
         "tabs": [
           {
-            "tab": "Centro de ayuda",
-            "icon": "book-open",
-            "pages": [
+            "tab": "Resumen",
+            "groups": [
               {
                 "group": "Primeros pasos",
                 "icon": "rocket",
@@ -275,120 +340,11 @@
                 ]
               },
               {
-                "group": "Tests no moderados",
-                "icon": "mouse-pointer-click",
+                "group": "Plataforma",
+                "icon": "layout-grid",
                 "pages": [
-                  "es/unmoderated-tests",
-                  "es/build-your-test",
-                  {
-                    "group": "Reclutar participantes",
-                    "pages": [
-                      "es/recruit-participants",
-                      "es/ai-participants",
-                      "es/test-links",
-                      "es/human-panel"
-                    ]
-                  },
-                  {
-                    "group": "Analizar resultados",
-                    "pages": [
-                      "es/analyze-results",
-                      "es/human-insights",
-                      "es/ask-ai",
-                      "es/chat-with-testers",
-                      "es/share-and-export"
-                    ]
-                  },
-                  "es/ab-variants"
-                ]
-              },
-              {
-                "group": "Bloques",
-                "icon": "blocks",
-                "pages": [
-                  {
-                    "group": "Bloque de tarea",
-                    "icon": "mouse-pointer-click",
-                    "pages": [
-                      "es/task-block",
-                      "es/source",
-                      "es/media-canvas",
-                      "es/mission",
-                      "es/test-scenario",
-                      "es/stop-condition",
-                      "es/research-goal",
-                      "es/sus",
-                      "es/uxia-q-score",
-                      "es/tester-credentials",
-                      "es/tester-files",
-                      "es/unsupported-flows",
-                      {
-                        "group": "Resultados de la tarea",
-                        "pages": [
-                          "es/results",
-                          "es/test-transcripts",
-                          "es/analytics",
-                          "es/benchmark-results"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "group": "Bloque de encuesta",
-                    "icon": "clipboard-list",
-                    "pages": [
-                      "es/survey-block",
-                      "es/question-types",
-                      "es/survey-results"
-                    ]
-                  },
-                  {
-                    "group": "Bloque de card sorting",
-                    "icon": "layers",
-                    "pages": [
-                      "es/card-sorting",
-                      "es/card-sorting-results"
-                    ]
-                  },
-                  {
-                    "group": "Bloque de revisión de accesibilidad",
-                    "icon": "person-standing",
-                    "pages": [
-                      "es/accessibility-block",
-                      "es/wcag-conformance-level",
-                      "es/frame-upload",
-                      {
-                        "group": "Resultados de accesibilidad",
-                        "pages": [
-                          "es/criteria-evaluation",
-                          "es/vision-simulation"
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "group": "Tests moderados por IA",
-                "icon": "mic",
-                "pages": [
-                  "es/ai-moderated-tests"
-                ]
-              },
-              {
-                "group": "Audiencias",
-                "icon": "users-round",
-                "pages": [
-                  "es/audiences/overview",
-                  "es/audiences/building-an-audience",
-                  "es/audiences/enrichment"
-                ]
-              },
-              "es/account/projects",
-              {
-                "group": "Cuenta y planes",
-                "icon": "settings",
-                "pages": [
+                  "es/account/projects",
+                  "es/account/tags",
                   "es/account/plans-and-credits",
                   "es/account/workspaces",
                   "es/account/people",
@@ -406,19 +362,7 @@
                   "es/integrations/jira",
                   "es/integrations/notion",
                   "es/integrations/linear",
-                  "es/integrations/slack",
-                  {
-                    "group": "MCP",
-                    "pages": [
-                      "es/integrations/mcp",
-                      "es/guides/claude-code",
-                      "es/guides/chatgpt-codex",
-                      "es/guides/lovable",
-                      "es/guides/antigravity",
-                      "es/guides/cursor",
-                      "es/guides/microsoft-copilot"
-                    ]
-                  }
+                  "es/integrations/slack"
                 ]
               },
               {
@@ -434,8 +378,210 @@
             ]
           },
           {
+            "tab": "Tests no moderados",
+            "pages": [
+              "es/unmoderated-tests",
+              {
+                "group": "Audiencias",
+                "icon": "users-round",
+                "pages": [
+                  "es/audiences/overview",
+                  "es/audiences/building-an-audience",
+                  "es/audiences/enrichment"
+                ]
+              },
+              {
+                "group": "Configuración",
+                "pages": [
+                  {
+                    "group": "Crear",
+                    "icon": "pencil-ruler",
+                    "pages": [
+                      "es/build-your-test",
+                      "es/ab-variants",
+                      {
+                        "group": "Bloque de tarea",
+                        "icon": "mouse-pointer-click",
+                        "pages": [
+                          "es/task-block",
+                          "es/source",
+                          "es/media-canvas",
+                          "es/android-app",
+                          "es/mission",
+                          "es/test-scenario",
+                          "es/stop-condition",
+                          "es/research-goal",
+                          "es/sus",
+                          "es/uxia-q-score",
+                          "es/tester-credentials",
+                          "es/tester-files",
+                          "es/unsupported-flows"
+                        ]
+                      },
+                      {
+                        "group": "Bloque de encuesta",
+                        "icon": "clipboard-list",
+                        "pages": [
+                          "es/survey-block",
+                          "es/question-types"
+                        ]
+                      },
+                      {
+                        "group": "Bloque de card sorting",
+                        "icon": "layers",
+                        "pages": [
+                          "es/card-sorting"
+                        ]
+                      },
+                      {
+                        "group": "Bloque de revisión de accesibilidad",
+                        "icon": "person-standing",
+                        "pages": [
+                          "es/accessibility-block",
+                          "es/wcag-conformance-level",
+                          "es/frame-upload"
+                        ]
+                      },
+                      "es/human-setup",
+                      "es/screener"
+                    ]
+                  },
+                  {
+                    "group": "Reclutar",
+                    "icon": "users",
+                    "pages": [
+                      "es/recruit-participants",
+                      "es/ai-participants",
+                      "es/test-links",
+                      "es/human-panel"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Analizar",
+                "pages": [
+                  {
+                    "group": "Resultados",
+                    "icon": "chart-column",
+                    "pages": [
+                      "es/analyze-results",
+                      {
+                        "group": "Resultados de la tarea",
+                        "pages": [
+                          "es/results",
+                          "es/test-transcripts",
+                          "es/analytics",
+                          "es/benchmark-results"
+                        ],
+                        "icon": "globe"
+                      },
+                      "es/survey-results",
+                      "es/card-sorting-results",
+                      {
+                        "group": "Resultados de accesibilidad",
+                        "pages": [
+                          "es/criteria-evaluation",
+                          "es/vision-simulation"
+                        ],
+                        "icon": "person-standing"
+                      },
+                      "es/screener-results",
+                      "es/human-insights"
+                    ]
+                  },
+                  {
+                    "group": "Chat",
+                    "icon": "messages-square",
+                    "pages": [
+                      "es/ask-ai",
+                      "es/chat-with-testers"
+                    ]
+                  },
+                  {
+                    "group": "Informe",
+                    "icon": "file-text",
+                    "pages": [
+                      "es/unmoderated-report",
+                      "es/share-and-export"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Tests moderados por IA",
+            "pages": [
+              "es/ai-moderated-tests",
+              {
+                "group": "Configuración",
+                "pages": [
+                  {
+                    "group": "Crear",
+                    "pages": [
+                      "es/interviews/guide",
+                      "es/interviews/create",
+                      "es/interviews/welcome",
+                      "es/interviews/screener",
+                      "es/interviews/goals",
+                      "es/interviews/questions",
+                      "es/interviews/follow-ups",
+                      "es/interviews/stimuli",
+                      "es/interviews/tasks",
+                      "es/interviews/settings"
+                    ],
+                    "icon": "pencil-ruler"
+                  },
+                  {
+                    "group": "Reclutar",
+                    "pages": [
+                      "es/interviews/links",
+                      "es/interviews/panel"
+                    ],
+                    "icon": "users"
+                  }
+                ]
+              },
+              {
+                "group": "Analizar",
+                "pages": [
+                  "es/interviews/recordings",
+                  "es/interviews/responses",
+                  "es/interviews/insights",
+                  "es/interviews/chat",
+                  "es/interviews/report"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Referencia de MCP",
+            "groups": [
+              {
+                "group": "Uso de MCP",
+                "pages": [
+                  "es/integrations/mcp",
+                  "es/mcp/unmoderated",
+                  "es/mcp/interviews",
+                  "es/mcp/workspace"
+                ]
+              },
+              {
+                "group": "Configurar clientes",
+                "pages": [
+                  "es/guides/claude-code",
+                  "es/guides/chatgpt-codex",
+                  "es/guides/lovable",
+                  "es/guides/antigravity",
+                  "es/guides/cursor",
+                  "es/guides/microsoft-copilot"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "Centro de confianza",
-            "icon": "shield-check",
             "groups": [
               {
                 "group": "Centro de confianza",
@@ -479,9 +625,8 @@
         "language": "ca",
         "tabs": [
           {
-            "tab": "Centre d'ajuda",
-            "icon": "book-open",
-            "pages": [
+            "tab": "Visió general",
+            "groups": [
               {
                 "group": "Primers passos",
                 "icon": "rocket",
@@ -494,120 +639,11 @@
                 ]
               },
               {
-                "group": "Tests no moderats",
-                "icon": "mouse-pointer-click",
+                "group": "Plataforma",
+                "icon": "layout-grid",
                 "pages": [
-                  "ca/unmoderated-tests",
-                  "ca/build-your-test",
-                  {
-                    "group": "Reclutar participants",
-                    "pages": [
-                      "ca/recruit-participants",
-                      "ca/ai-participants",
-                      "ca/test-links",
-                      "ca/human-panel"
-                    ]
-                  },
-                  {
-                    "group": "Analitzar resultats",
-                    "pages": [
-                      "ca/analyze-results",
-                      "ca/human-insights",
-                      "ca/ask-ai",
-                      "ca/chat-with-testers",
-                      "ca/share-and-export"
-                    ]
-                  },
-                  "ca/ab-variants"
-                ]
-              },
-              {
-                "group": "Blocs",
-                "icon": "blocks",
-                "pages": [
-                  {
-                    "group": "Bloc de tasca",
-                    "icon": "mouse-pointer-click",
-                    "pages": [
-                      "ca/task-block",
-                      "ca/source",
-                      "ca/media-canvas",
-                      "ca/mission",
-                      "ca/test-scenario",
-                      "ca/stop-condition",
-                      "ca/research-goal",
-                      "ca/sus",
-                      "ca/uxia-q-score",
-                      "ca/tester-credentials",
-                      "ca/tester-files",
-                      "ca/unsupported-flows",
-                      {
-                        "group": "Resultats de la tasca",
-                        "pages": [
-                          "ca/results",
-                          "ca/test-transcripts",
-                          "ca/analytics",
-                          "ca/benchmark-results"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "group": "Bloc d'enquesta",
-                    "icon": "clipboard-list",
-                    "pages": [
-                      "ca/survey-block",
-                      "ca/question-types",
-                      "ca/survey-results"
-                    ]
-                  },
-                  {
-                    "group": "Bloc de card sorting",
-                    "icon": "layers",
-                    "pages": [
-                      "ca/card-sorting",
-                      "ca/card-sorting-results"
-                    ]
-                  },
-                  {
-                    "group": "Bloc de revisió d'accessibilitat",
-                    "icon": "person-standing",
-                    "pages": [
-                      "ca/accessibility-block",
-                      "ca/wcag-conformance-level",
-                      "ca/frame-upload",
-                      {
-                        "group": "Resultats d'accessibilitat",
-                        "pages": [
-                          "ca/criteria-evaluation",
-                          "ca/vision-simulation"
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "group": "Tests moderats per IA",
-                "icon": "mic",
-                "pages": [
-                  "ca/ai-moderated-tests"
-                ]
-              },
-              {
-                "group": "Audiències",
-                "icon": "users-round",
-                "pages": [
-                  "ca/audiences/overview",
-                  "ca/audiences/building-an-audience",
-                  "ca/audiences/enrichment"
-                ]
-              },
-              "ca/account/projects",
-              {
-                "group": "Compte i plans",
-                "icon": "settings",
-                "pages": [
+                  "ca/account/projects",
+                  "ca/account/tags",
                   "ca/account/plans-and-credits",
                   "ca/account/workspaces",
                   "ca/account/people",
@@ -625,19 +661,7 @@
                   "ca/integrations/jira",
                   "ca/integrations/notion",
                   "ca/integrations/linear",
-                  "ca/integrations/slack",
-                  {
-                    "group": "MCP",
-                    "pages": [
-                      "ca/integrations/mcp",
-                      "ca/guides/claude-code",
-                      "ca/guides/chatgpt-codex",
-                      "ca/guides/lovable",
-                      "ca/guides/antigravity",
-                      "ca/guides/cursor",
-                      "ca/guides/microsoft-copilot"
-                    ]
-                  }
+                  "ca/integrations/slack"
                 ]
               },
               {
@@ -653,8 +677,210 @@
             ]
           },
           {
+            "tab": "Tests no moderats",
+            "pages": [
+              "ca/unmoderated-tests",
+              {
+                "group": "Audiències",
+                "icon": "users-round",
+                "pages": [
+                  "ca/audiences/overview",
+                  "ca/audiences/building-an-audience",
+                  "ca/audiences/enrichment"
+                ]
+              },
+              {
+                "group": "Configuració",
+                "pages": [
+                  {
+                    "group": "Crea",
+                    "icon": "pencil-ruler",
+                    "pages": [
+                      "ca/build-your-test",
+                      "ca/ab-variants",
+                      {
+                        "group": "Bloc de tasca",
+                        "icon": "mouse-pointer-click",
+                        "pages": [
+                          "ca/task-block",
+                          "ca/source",
+                          "ca/media-canvas",
+                          "ca/android-app",
+                          "ca/mission",
+                          "ca/test-scenario",
+                          "ca/stop-condition",
+                          "ca/research-goal",
+                          "ca/sus",
+                          "ca/uxia-q-score",
+                          "ca/tester-credentials",
+                          "ca/tester-files",
+                          "ca/unsupported-flows"
+                        ]
+                      },
+                      {
+                        "group": "Bloc d'enquesta",
+                        "icon": "clipboard-list",
+                        "pages": [
+                          "ca/survey-block",
+                          "ca/question-types"
+                        ]
+                      },
+                      {
+                        "group": "Bloc de card sorting",
+                        "icon": "layers",
+                        "pages": [
+                          "ca/card-sorting"
+                        ]
+                      },
+                      {
+                        "group": "Bloc de revisió d'accessibilitat",
+                        "icon": "person-standing",
+                        "pages": [
+                          "ca/accessibility-block",
+                          "ca/wcag-conformance-level",
+                          "ca/frame-upload"
+                        ]
+                      },
+                      "ca/human-setup",
+                      "ca/screener"
+                    ]
+                  },
+                  {
+                    "group": "Recluta",
+                    "icon": "users",
+                    "pages": [
+                      "ca/recruit-participants",
+                      "ca/ai-participants",
+                      "ca/test-links",
+                      "ca/human-panel"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Analitza",
+                "pages": [
+                  {
+                    "group": "Resultats",
+                    "icon": "chart-column",
+                    "pages": [
+                      "ca/analyze-results",
+                      {
+                        "group": "Resultats de la tasca",
+                        "pages": [
+                          "ca/results",
+                          "ca/test-transcripts",
+                          "ca/analytics",
+                          "ca/benchmark-results"
+                        ],
+                        "icon": "globe"
+                      },
+                      "ca/survey-results",
+                      "ca/card-sorting-results",
+                      {
+                        "group": "Resultats d'accessibilitat",
+                        "pages": [
+                          "ca/criteria-evaluation",
+                          "ca/vision-simulation"
+                        ],
+                        "icon": "person-standing"
+                      },
+                      "ca/screener-results",
+                      "ca/human-insights"
+                    ]
+                  },
+                  {
+                    "group": "Xat",
+                    "icon": "messages-square",
+                    "pages": [
+                      "ca/ask-ai",
+                      "ca/chat-with-testers"
+                    ]
+                  },
+                  {
+                    "group": "Informe",
+                    "icon": "file-text",
+                    "pages": [
+                      "ca/unmoderated-report",
+                      "ca/share-and-export"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Tests moderats per IA",
+            "pages": [
+              "ca/ai-moderated-tests",
+              {
+                "group": "Configuració",
+                "pages": [
+                  {
+                    "group": "Crea",
+                    "pages": [
+                      "ca/interviews/guide",
+                      "ca/interviews/create",
+                      "ca/interviews/welcome",
+                      "ca/interviews/screener",
+                      "ca/interviews/goals",
+                      "ca/interviews/questions",
+                      "ca/interviews/follow-ups",
+                      "ca/interviews/stimuli",
+                      "ca/interviews/tasks",
+                      "ca/interviews/settings"
+                    ],
+                    "icon": "pencil-ruler"
+                  },
+                  {
+                    "group": "Recluta",
+                    "pages": [
+                      "ca/interviews/links",
+                      "ca/interviews/panel"
+                    ],
+                    "icon": "users"
+                  }
+                ]
+              },
+              {
+                "group": "Analitza",
+                "pages": [
+                  "ca/interviews/recordings",
+                  "ca/interviews/responses",
+                  "ca/interviews/insights",
+                  "ca/interviews/chat",
+                  "ca/interviews/report"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Referència de MCP",
+            "groups": [
+              {
+                "group": "Ús de MCP",
+                "pages": [
+                  "ca/integrations/mcp",
+                  "ca/mcp/unmoderated",
+                  "ca/mcp/interviews",
+                  "ca/mcp/workspace"
+                ]
+              },
+              {
+                "group": "Configura els clients",
+                "pages": [
+                  "ca/guides/claude-code",
+                  "ca/guides/chatgpt-codex",
+                  "ca/guides/lovable",
+                  "ca/guides/antigravity",
+                  "ca/guides/cursor",
+                  "ca/guides/microsoft-copilot"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "Centre de confiança",
-            "icon": "shield-check",
             "groups": [
               {
                 "group": "Centre de confiança",
@@ -698,9 +924,8 @@
         "language": "fr",
         "tabs": [
           {
-            "tab": "Centre d'aide",
-            "icon": "book-open",
-            "pages": [
+            "tab": "Vue d’ensemble",
+            "groups": [
               {
                 "group": "Premiers pas",
                 "icon": "rocket",
@@ -713,120 +938,11 @@
                 ]
               },
               {
-                "group": "Tests non modérés",
-                "icon": "mouse-pointer-click",
+                "group": "Plateforme",
+                "icon": "layout-grid",
                 "pages": [
-                  "fr/unmoderated-tests",
-                  "fr/build-your-test",
-                  {
-                    "group": "Recruter des participants",
-                    "pages": [
-                      "fr/recruit-participants",
-                      "fr/ai-participants",
-                      "fr/test-links",
-                      "fr/human-panel"
-                    ]
-                  },
-                  {
-                    "group": "Analyser les résultats",
-                    "pages": [
-                      "fr/analyze-results",
-                      "fr/human-insights",
-                      "fr/ask-ai",
-                      "fr/chat-with-testers",
-                      "fr/share-and-export"
-                    ]
-                  },
-                  "fr/ab-variants"
-                ]
-              },
-              {
-                "group": "Blocs",
-                "icon": "blocks",
-                "pages": [
-                  {
-                    "group": "Bloc de tâche",
-                    "icon": "mouse-pointer-click",
-                    "pages": [
-                      "fr/task-block",
-                      "fr/source",
-                      "fr/media-canvas",
-                      "fr/mission",
-                      "fr/test-scenario",
-                      "fr/stop-condition",
-                      "fr/research-goal",
-                      "fr/sus",
-                      "fr/uxia-q-score",
-                      "fr/tester-credentials",
-                      "fr/tester-files",
-                      "fr/unsupported-flows",
-                      {
-                        "group": "Résultats de la tâche",
-                        "pages": [
-                          "fr/results",
-                          "fr/test-transcripts",
-                          "fr/analytics",
-                          "fr/benchmark-results"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "group": "Bloc d'enquête",
-                    "icon": "clipboard-list",
-                    "pages": [
-                      "fr/survey-block",
-                      "fr/question-types",
-                      "fr/survey-results"
-                    ]
-                  },
-                  {
-                    "group": "Bloc de tri de cartes",
-                    "icon": "layers",
-                    "pages": [
-                      "fr/card-sorting",
-                      "fr/card-sorting-results"
-                    ]
-                  },
-                  {
-                    "group": "Bloc de vérification de l'accessibilité",
-                    "icon": "person-standing",
-                    "pages": [
-                      "fr/accessibility-block",
-                      "fr/wcag-conformance-level",
-                      "fr/frame-upload",
-                      {
-                        "group": "Résultats d'accessibilité",
-                        "pages": [
-                          "fr/criteria-evaluation",
-                          "fr/vision-simulation"
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "group": "Tests modérés par IA",
-                "icon": "mic",
-                "pages": [
-                  "fr/ai-moderated-tests"
-                ]
-              },
-              {
-                "group": "Audiences",
-                "icon": "users-round",
-                "pages": [
-                  "fr/audiences/overview",
-                  "fr/audiences/building-an-audience",
-                  "fr/audiences/enrichment"
-                ]
-              },
-              "fr/account/projects",
-              {
-                "group": "Compte et forfaits",
-                "icon": "settings",
-                "pages": [
+                  "fr/account/projects",
+                  "fr/account/tags",
                   "fr/account/plans-and-credits",
                   "fr/account/workspaces",
                   "fr/account/people",
@@ -844,19 +960,7 @@
                   "fr/integrations/jira",
                   "fr/integrations/notion",
                   "fr/integrations/linear",
-                  "fr/integrations/slack",
-                  {
-                    "group": "MCP",
-                    "pages": [
-                      "fr/integrations/mcp",
-                      "fr/guides/claude-code",
-                      "fr/guides/chatgpt-codex",
-                      "fr/guides/lovable",
-                      "fr/guides/antigravity",
-                      "fr/guides/cursor",
-                      "fr/guides/microsoft-copilot"
-                    ]
-                  }
+                  "fr/integrations/slack"
                 ]
               },
               {
@@ -872,8 +976,210 @@
             ]
           },
           {
+            "tab": "Tests non modérés",
+            "pages": [
+              "fr/unmoderated-tests",
+              {
+                "group": "Audiences",
+                "icon": "users-round",
+                "pages": [
+                  "fr/audiences/overview",
+                  "fr/audiences/building-an-audience",
+                  "fr/audiences/enrichment"
+                ]
+              },
+              {
+                "group": "Configuration",
+                "pages": [
+                  {
+                    "group": "Conception",
+                    "icon": "pencil-ruler",
+                    "pages": [
+                      "fr/build-your-test",
+                      "fr/ab-variants",
+                      {
+                        "group": "Bloc de tâche",
+                        "icon": "mouse-pointer-click",
+                        "pages": [
+                          "fr/task-block",
+                          "fr/source",
+                          "fr/media-canvas",
+                          "fr/android-app",
+                          "fr/mission",
+                          "fr/test-scenario",
+                          "fr/stop-condition",
+                          "fr/research-goal",
+                          "fr/sus",
+                          "fr/uxia-q-score",
+                          "fr/tester-credentials",
+                          "fr/tester-files",
+                          "fr/unsupported-flows"
+                        ]
+                      },
+                      {
+                        "group": "Bloc d'enquête",
+                        "icon": "clipboard-list",
+                        "pages": [
+                          "fr/survey-block",
+                          "fr/question-types"
+                        ]
+                      },
+                      {
+                        "group": "Bloc de tri de cartes",
+                        "icon": "layers",
+                        "pages": [
+                          "fr/card-sorting"
+                        ]
+                      },
+                      {
+                        "group": "Bloc de vérification de l'accessibilité",
+                        "icon": "person-standing",
+                        "pages": [
+                          "fr/accessibility-block",
+                          "fr/wcag-conformance-level",
+                          "fr/frame-upload"
+                        ]
+                      },
+                      "fr/human-setup",
+                      "fr/screener"
+                    ]
+                  },
+                  {
+                    "group": "Recrutement",
+                    "icon": "users",
+                    "pages": [
+                      "fr/recruit-participants",
+                      "fr/ai-participants",
+                      "fr/test-links",
+                      "fr/human-panel"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Analyse",
+                "pages": [
+                  {
+                    "group": "Résultats",
+                    "icon": "chart-column",
+                    "pages": [
+                      "fr/analyze-results",
+                      {
+                        "group": "Résultats de la tâche",
+                        "pages": [
+                          "fr/results",
+                          "fr/test-transcripts",
+                          "fr/analytics",
+                          "fr/benchmark-results"
+                        ],
+                        "icon": "globe"
+                      },
+                      "fr/survey-results",
+                      "fr/card-sorting-results",
+                      {
+                        "group": "Résultats d'accessibilité",
+                        "pages": [
+                          "fr/criteria-evaluation",
+                          "fr/vision-simulation"
+                        ],
+                        "icon": "person-standing"
+                      },
+                      "fr/screener-results",
+                      "fr/human-insights"
+                    ]
+                  },
+                  {
+                    "group": "Chat",
+                    "icon": "messages-square",
+                    "pages": [
+                      "fr/ask-ai",
+                      "fr/chat-with-testers"
+                    ]
+                  },
+                  {
+                    "group": "Rapport",
+                    "icon": "file-text",
+                    "pages": [
+                      "fr/unmoderated-report",
+                      "fr/share-and-export"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Tests modérés par IA",
+            "pages": [
+              "fr/ai-moderated-tests",
+              {
+                "group": "Configuration",
+                "pages": [
+                  {
+                    "group": "Conception",
+                    "pages": [
+                      "fr/interviews/guide",
+                      "fr/interviews/create",
+                      "fr/interviews/welcome",
+                      "fr/interviews/screener",
+                      "fr/interviews/goals",
+                      "fr/interviews/questions",
+                      "fr/interviews/follow-ups",
+                      "fr/interviews/stimuli",
+                      "fr/interviews/tasks",
+                      "fr/interviews/settings"
+                    ],
+                    "icon": "pencil-ruler"
+                  },
+                  {
+                    "group": "Recrutement",
+                    "pages": [
+                      "fr/interviews/links",
+                      "fr/interviews/panel"
+                    ],
+                    "icon": "users"
+                  }
+                ]
+              },
+              {
+                "group": "Analyse",
+                "pages": [
+                  "fr/interviews/recordings",
+                  "fr/interviews/responses",
+                  "fr/interviews/insights",
+                  "fr/interviews/chat",
+                  "fr/interviews/report"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Référence MCP",
+            "groups": [
+              {
+                "group": "Utiliser MCP",
+                "pages": [
+                  "fr/integrations/mcp",
+                  "fr/mcp/unmoderated",
+                  "fr/mcp/interviews",
+                  "fr/mcp/workspace"
+                ]
+              },
+              {
+                "group": "Configuration des clients",
+                "pages": [
+                  "fr/guides/claude-code",
+                  "fr/guides/chatgpt-codex",
+                  "fr/guides/lovable",
+                  "fr/guides/antigravity",
+                  "fr/guides/cursor",
+                  "fr/guides/microsoft-copilot"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "Centre de confiance",
-            "icon": "shield-check",
             "groups": [
               {
                 "group": "Centre de confiance",
@@ -917,9 +1223,8 @@
         "language": "de",
         "tabs": [
           {
-            "tab": "Hilfe-Center",
-            "icon": "book-open",
-            "pages": [
+            "tab": "Übersicht",
+            "groups": [
               {
                 "group": "Erste Schritte",
                 "icon": "rocket",
@@ -932,120 +1237,11 @@
                 ]
               },
               {
-                "group": "Unmoderierte Tests",
-                "icon": "mouse-pointer-click",
+                "group": "Plattform",
+                "icon": "layout-grid",
                 "pages": [
-                  "de/unmoderated-tests",
-                  "de/build-your-test",
-                  {
-                    "group": "Teilnehmende rekrutieren",
-                    "pages": [
-                      "de/recruit-participants",
-                      "de/ai-participants",
-                      "de/test-links",
-                      "de/human-panel"
-                    ]
-                  },
-                  {
-                    "group": "Ergebnisse analysieren",
-                    "pages": [
-                      "de/analyze-results",
-                      "de/human-insights",
-                      "de/ask-ai",
-                      "de/chat-with-testers",
-                      "de/share-and-export"
-                    ]
-                  },
-                  "de/ab-variants"
-                ]
-              },
-              {
-                "group": "Blöcke",
-                "icon": "blocks",
-                "pages": [
-                  {
-                    "group": "Aufgabenblock",
-                    "icon": "mouse-pointer-click",
-                    "pages": [
-                      "de/task-block",
-                      "de/source",
-                      "de/media-canvas",
-                      "de/mission",
-                      "de/test-scenario",
-                      "de/stop-condition",
-                      "de/research-goal",
-                      "de/sus",
-                      "de/uxia-q-score",
-                      "de/tester-credentials",
-                      "de/tester-files",
-                      "de/unsupported-flows",
-                      {
-                        "group": "Aufgabenergebnisse",
-                        "pages": [
-                          "de/results",
-                          "de/test-transcripts",
-                          "de/analytics",
-                          "de/benchmark-results"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "group": "Umfrageblock",
-                    "icon": "clipboard-list",
-                    "pages": [
-                      "de/survey-block",
-                      "de/question-types",
-                      "de/survey-results"
-                    ]
-                  },
-                  {
-                    "group": "Card-Sorting-Block",
-                    "icon": "layers",
-                    "pages": [
-                      "de/card-sorting",
-                      "de/card-sorting-results"
-                    ]
-                  },
-                  {
-                    "group": "Block zur Barrierefreiheitsprüfung",
-                    "icon": "person-standing",
-                    "pages": [
-                      "de/accessibility-block",
-                      "de/wcag-conformance-level",
-                      "de/frame-upload",
-                      {
-                        "group": "Ergebnisse zur Barrierefreiheit",
-                        "pages": [
-                          "de/criteria-evaluation",
-                          "de/vision-simulation"
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "group": "KI-moderierte Tests",
-                "icon": "mic",
-                "pages": [
-                  "de/ai-moderated-tests"
-                ]
-              },
-              {
-                "group": "Zielgruppen",
-                "icon": "users-round",
-                "pages": [
-                  "de/audiences/overview",
-                  "de/audiences/building-an-audience",
-                  "de/audiences/enrichment"
-                ]
-              },
-              "de/account/projects",
-              {
-                "group": "Konto und Pläne",
-                "icon": "settings",
-                "pages": [
+                  "de/account/projects",
+                  "de/account/tags",
                   "de/account/plans-and-credits",
                   "de/account/workspaces",
                   "de/account/people",
@@ -1063,19 +1259,7 @@
                   "de/integrations/jira",
                   "de/integrations/notion",
                   "de/integrations/linear",
-                  "de/integrations/slack",
-                  {
-                    "group": "MCP",
-                    "pages": [
-                      "de/integrations/mcp",
-                      "de/guides/claude-code",
-                      "de/guides/chatgpt-codex",
-                      "de/guides/lovable",
-                      "de/guides/antigravity",
-                      "de/guides/cursor",
-                      "de/guides/microsoft-copilot"
-                    ]
-                  }
+                  "de/integrations/slack"
                 ]
               },
               {
@@ -1091,8 +1275,210 @@
             ]
           },
           {
+            "tab": "Unmoderierte Tests",
+            "pages": [
+              "de/unmoderated-tests",
+              {
+                "group": "Zielgruppen",
+                "icon": "users-round",
+                "pages": [
+                  "de/audiences/overview",
+                  "de/audiences/building-an-audience",
+                  "de/audiences/enrichment"
+                ]
+              },
+              {
+                "group": "Einrichtung",
+                "pages": [
+                  {
+                    "group": "Erstellen",
+                    "icon": "pencil-ruler",
+                    "pages": [
+                      "de/build-your-test",
+                      "de/ab-variants",
+                      {
+                        "group": "Aufgabenblock",
+                        "icon": "mouse-pointer-click",
+                        "pages": [
+                          "de/task-block",
+                          "de/source",
+                          "de/media-canvas",
+                          "de/android-app",
+                          "de/mission",
+                          "de/test-scenario",
+                          "de/stop-condition",
+                          "de/research-goal",
+                          "de/sus",
+                          "de/uxia-q-score",
+                          "de/tester-credentials",
+                          "de/tester-files",
+                          "de/unsupported-flows"
+                        ]
+                      },
+                      {
+                        "group": "Umfrageblock",
+                        "icon": "clipboard-list",
+                        "pages": [
+                          "de/survey-block",
+                          "de/question-types"
+                        ]
+                      },
+                      {
+                        "group": "Card-Sorting-Block",
+                        "icon": "layers",
+                        "pages": [
+                          "de/card-sorting"
+                        ]
+                      },
+                      {
+                        "group": "Block zur Barrierefreiheitsprüfung",
+                        "icon": "person-standing",
+                        "pages": [
+                          "de/accessibility-block",
+                          "de/wcag-conformance-level",
+                          "de/frame-upload"
+                        ]
+                      },
+                      "de/human-setup",
+                      "de/screener"
+                    ]
+                  },
+                  {
+                    "group": "Rekrutieren",
+                    "icon": "users",
+                    "pages": [
+                      "de/recruit-participants",
+                      "de/ai-participants",
+                      "de/test-links",
+                      "de/human-panel"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Auswerten",
+                "pages": [
+                  {
+                    "group": "Ergebnisse",
+                    "icon": "chart-column",
+                    "pages": [
+                      "de/analyze-results",
+                      {
+                        "group": "Aufgabenergebnisse",
+                        "pages": [
+                          "de/results",
+                          "de/test-transcripts",
+                          "de/analytics",
+                          "de/benchmark-results"
+                        ],
+                        "icon": "globe"
+                      },
+                      "de/survey-results",
+                      "de/card-sorting-results",
+                      {
+                        "group": "Ergebnisse zur Barrierefreiheit",
+                        "pages": [
+                          "de/criteria-evaluation",
+                          "de/vision-simulation"
+                        ],
+                        "icon": "person-standing"
+                      },
+                      "de/screener-results",
+                      "de/human-insights"
+                    ]
+                  },
+                  {
+                    "group": "Chat",
+                    "icon": "messages-square",
+                    "pages": [
+                      "de/ask-ai",
+                      "de/chat-with-testers"
+                    ]
+                  },
+                  {
+                    "group": "Bericht",
+                    "icon": "file-text",
+                    "pages": [
+                      "de/unmoderated-report",
+                      "de/share-and-export"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "KI-moderierte Tests",
+            "pages": [
+              "de/ai-moderated-tests",
+              {
+                "group": "Einrichtung",
+                "pages": [
+                  {
+                    "group": "Erstellen",
+                    "pages": [
+                      "de/interviews/guide",
+                      "de/interviews/create",
+                      "de/interviews/welcome",
+                      "de/interviews/screener",
+                      "de/interviews/goals",
+                      "de/interviews/questions",
+                      "de/interviews/follow-ups",
+                      "de/interviews/stimuli",
+                      "de/interviews/tasks",
+                      "de/interviews/settings"
+                    ],
+                    "icon": "pencil-ruler"
+                  },
+                  {
+                    "group": "Rekrutieren",
+                    "pages": [
+                      "de/interviews/links",
+                      "de/interviews/panel"
+                    ],
+                    "icon": "users"
+                  }
+                ]
+              },
+              {
+                "group": "Auswerten",
+                "pages": [
+                  "de/interviews/recordings",
+                  "de/interviews/responses",
+                  "de/interviews/insights",
+                  "de/interviews/chat",
+                  "de/interviews/report"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "MCP-Referenz",
+            "groups": [
+              {
+                "group": "MCP verwenden",
+                "pages": [
+                  "de/integrations/mcp",
+                  "de/mcp/unmoderated",
+                  "de/mcp/interviews",
+                  "de/mcp/workspace"
+                ]
+              },
+              {
+                "group": "Clients einrichten",
+                "pages": [
+                  "de/guides/claude-code",
+                  "de/guides/chatgpt-codex",
+                  "de/guides/lovable",
+                  "de/guides/antigravity",
+                  "de/guides/cursor",
+                  "de/guides/microsoft-copilot"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "Trust Center",
-            "icon": "shield-check",
             "groups": [
               {
                 "group": "Trust Center",
@@ -1136,9 +1522,8 @@
         "language": "pt-BR",
         "tabs": [
           {
-            "tab": "Central de ajuda",
-            "icon": "book-open",
-            "pages": [
+            "tab": "Visão geral",
+            "groups": [
               {
                 "group": "Primeiros passos",
                 "icon": "rocket",
@@ -1151,120 +1536,11 @@
                 ]
               },
               {
-                "group": "Testes não moderados",
-                "icon": "mouse-pointer-click",
+                "group": "Plataforma",
+                "icon": "layout-grid",
                 "pages": [
-                  "pt-br/unmoderated-tests",
-                  "pt-br/build-your-test",
-                  {
-                    "group": "Recrutar participantes",
-                    "pages": [
-                      "pt-br/recruit-participants",
-                      "pt-br/ai-participants",
-                      "pt-br/test-links",
-                      "pt-br/human-panel"
-                    ]
-                  },
-                  {
-                    "group": "Analisar resultados",
-                    "pages": [
-                      "pt-br/analyze-results",
-                      "pt-br/human-insights",
-                      "pt-br/ask-ai",
-                      "pt-br/chat-with-testers",
-                      "pt-br/share-and-export"
-                    ]
-                  },
-                  "pt-br/ab-variants"
-                ]
-              },
-              {
-                "group": "Blocos",
-                "icon": "blocks",
-                "pages": [
-                  {
-                    "group": "Bloco de tarefa",
-                    "icon": "mouse-pointer-click",
-                    "pages": [
-                      "pt-br/task-block",
-                      "pt-br/source",
-                      "pt-br/media-canvas",
-                      "pt-br/mission",
-                      "pt-br/test-scenario",
-                      "pt-br/stop-condition",
-                      "pt-br/research-goal",
-                      "pt-br/sus",
-                      "pt-br/uxia-q-score",
-                      "pt-br/tester-credentials",
-                      "pt-br/tester-files",
-                      "pt-br/unsupported-flows",
-                      {
-                        "group": "Resultados da tarefa",
-                        "pages": [
-                          "pt-br/results",
-                          "pt-br/test-transcripts",
-                          "pt-br/analytics",
-                          "pt-br/benchmark-results"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "group": "Bloco de pesquisa",
-                    "icon": "clipboard-list",
-                    "pages": [
-                      "pt-br/survey-block",
-                      "pt-br/question-types",
-                      "pt-br/survey-results"
-                    ]
-                  },
-                  {
-                    "group": "Bloco de card sorting",
-                    "icon": "layers",
-                    "pages": [
-                      "pt-br/card-sorting",
-                      "pt-br/card-sorting-results"
-                    ]
-                  },
-                  {
-                    "group": "Bloco de verificação de acessibilidade",
-                    "icon": "person-standing",
-                    "pages": [
-                      "pt-br/accessibility-block",
-                      "pt-br/wcag-conformance-level",
-                      "pt-br/frame-upload",
-                      {
-                        "group": "Resultados de acessibilidade",
-                        "pages": [
-                          "pt-br/criteria-evaluation",
-                          "pt-br/vision-simulation"
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "group": "Testes moderados por IA",
-                "icon": "mic",
-                "pages": [
-                  "pt-br/ai-moderated-tests"
-                ]
-              },
-              {
-                "group": "Públicos",
-                "icon": "users-round",
-                "pages": [
-                  "pt-br/audiences/overview",
-                  "pt-br/audiences/building-an-audience",
-                  "pt-br/audiences/enrichment"
-                ]
-              },
-              "pt-br/account/projects",
-              {
-                "group": "Conta e planos",
-                "icon": "settings",
-                "pages": [
+                  "pt-br/account/projects",
+                  "pt-br/account/tags",
                   "pt-br/account/plans-and-credits",
                   "pt-br/account/workspaces",
                   "pt-br/account/people",
@@ -1282,19 +1558,7 @@
                   "pt-br/integrations/jira",
                   "pt-br/integrations/notion",
                   "pt-br/integrations/linear",
-                  "pt-br/integrations/slack",
-                  {
-                    "group": "MCP",
-                    "pages": [
-                      "pt-br/integrations/mcp",
-                      "pt-br/guides/claude-code",
-                      "pt-br/guides/chatgpt-codex",
-                      "pt-br/guides/lovable",
-                      "pt-br/guides/antigravity",
-                      "pt-br/guides/cursor",
-                      "pt-br/guides/microsoft-copilot"
-                    ]
-                  }
+                  "pt-br/integrations/slack"
                 ]
               },
               {
@@ -1310,8 +1574,210 @@
             ]
           },
           {
+            "tab": "Testes não moderados",
+            "pages": [
+              "pt-br/unmoderated-tests",
+              {
+                "group": "Públicos",
+                "icon": "users-round",
+                "pages": [
+                  "pt-br/audiences/overview",
+                  "pt-br/audiences/building-an-audience",
+                  "pt-br/audiences/enrichment"
+                ]
+              },
+              {
+                "group": "Configuração",
+                "pages": [
+                  {
+                    "group": "Criação",
+                    "icon": "pencil-ruler",
+                    "pages": [
+                      "pt-br/build-your-test",
+                      "pt-br/ab-variants",
+                      {
+                        "group": "Bloco de tarefa",
+                        "icon": "mouse-pointer-click",
+                        "pages": [
+                          "pt-br/task-block",
+                          "pt-br/source",
+                          "pt-br/media-canvas",
+                          "pt-br/android-app",
+                          "pt-br/mission",
+                          "pt-br/test-scenario",
+                          "pt-br/stop-condition",
+                          "pt-br/research-goal",
+                          "pt-br/sus",
+                          "pt-br/uxia-q-score",
+                          "pt-br/tester-credentials",
+                          "pt-br/tester-files",
+                          "pt-br/unsupported-flows"
+                        ]
+                      },
+                      {
+                        "group": "Bloco de pesquisa",
+                        "icon": "clipboard-list",
+                        "pages": [
+                          "pt-br/survey-block",
+                          "pt-br/question-types"
+                        ]
+                      },
+                      {
+                        "group": "Bloco de card sorting",
+                        "icon": "layers",
+                        "pages": [
+                          "pt-br/card-sorting"
+                        ]
+                      },
+                      {
+                        "group": "Bloco de verificação de acessibilidade",
+                        "icon": "person-standing",
+                        "pages": [
+                          "pt-br/accessibility-block",
+                          "pt-br/wcag-conformance-level",
+                          "pt-br/frame-upload"
+                        ]
+                      },
+                      "pt-br/human-setup",
+                      "pt-br/screener"
+                    ]
+                  },
+                  {
+                    "group": "Recrutamento",
+                    "icon": "users",
+                    "pages": [
+                      "pt-br/recruit-participants",
+                      "pt-br/ai-participants",
+                      "pt-br/test-links",
+                      "pt-br/human-panel"
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Análise",
+                "pages": [
+                  {
+                    "group": "Resultados",
+                    "icon": "chart-column",
+                    "pages": [
+                      "pt-br/analyze-results",
+                      {
+                        "group": "Resultados da tarefa",
+                        "pages": [
+                          "pt-br/results",
+                          "pt-br/test-transcripts",
+                          "pt-br/analytics",
+                          "pt-br/benchmark-results"
+                        ],
+                        "icon": "globe"
+                      },
+                      "pt-br/survey-results",
+                      "pt-br/card-sorting-results",
+                      {
+                        "group": "Resultados de acessibilidade",
+                        "pages": [
+                          "pt-br/criteria-evaluation",
+                          "pt-br/vision-simulation"
+                        ],
+                        "icon": "person-standing"
+                      },
+                      "pt-br/screener-results",
+                      "pt-br/human-insights"
+                    ]
+                  },
+                  {
+                    "group": "Chat",
+                    "icon": "messages-square",
+                    "pages": [
+                      "pt-br/ask-ai",
+                      "pt-br/chat-with-testers"
+                    ]
+                  },
+                  {
+                    "group": "Relatório",
+                    "icon": "file-text",
+                    "pages": [
+                      "pt-br/unmoderated-report",
+                      "pt-br/share-and-export"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Testes moderados por IA",
+            "pages": [
+              "pt-br/ai-moderated-tests",
+              {
+                "group": "Configuração",
+                "pages": [
+                  {
+                    "group": "Criação",
+                    "pages": [
+                      "pt-br/interviews/guide",
+                      "pt-br/interviews/create",
+                      "pt-br/interviews/welcome",
+                      "pt-br/interviews/screener",
+                      "pt-br/interviews/goals",
+                      "pt-br/interviews/questions",
+                      "pt-br/interviews/follow-ups",
+                      "pt-br/interviews/stimuli",
+                      "pt-br/interviews/tasks",
+                      "pt-br/interviews/settings"
+                    ],
+                    "icon": "pencil-ruler"
+                  },
+                  {
+                    "group": "Recrutamento",
+                    "pages": [
+                      "pt-br/interviews/links",
+                      "pt-br/interviews/panel"
+                    ],
+                    "icon": "users"
+                  }
+                ]
+              },
+              {
+                "group": "Análise",
+                "pages": [
+                  "pt-br/interviews/recordings",
+                  "pt-br/interviews/responses",
+                  "pt-br/interviews/insights",
+                  "pt-br/interviews/chat",
+                  "pt-br/interviews/report"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Referência do MCP",
+            "groups": [
+              {
+                "group": "Uso do MCP",
+                "pages": [
+                  "pt-br/integrations/mcp",
+                  "pt-br/mcp/unmoderated",
+                  "pt-br/mcp/interviews",
+                  "pt-br/mcp/workspace"
+                ]
+              },
+              {
+                "group": "Configurar clientes",
+                "pages": [
+                  "pt-br/guides/claude-code",
+                  "pt-br/guides/chatgpt-codex",
+                  "pt-br/guides/lovable",
+                  "pt-br/guides/antigravity",
+                  "pt-br/guides/cursor",
+                  "pt-br/guides/microsoft-copilot"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "Central de confiança",
-            "icon": "shield-check",
             "groups": [
               {
                 "group": "Central de confiança",

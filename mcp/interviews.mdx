@@ -1,0 +1,39 @@
+---
+title: "AI-Moderated Interviews via MCP"
+sidebarTitle: "Interview tools"
+description: "Draft a guide, revise questions and retrieve interview evidence from a connected assistant."
+---
+
+After [connecting Uxia](/integrations/mcp), try “Draft a study about unexpected delivery costs. Screen for recent buyers. Ask one open question, then show my checkout image and explore any surprise for 30 seconds. Return the draft link.”
+
+## Build a guide
+
+| MCP tools | When to use them |
+|---|---|
+| `create_interview_study`, `get_interview_guide` | Create with `title` and `objective`. Read the guide for IDs, uploads and issues before editing. |
+| `set_interview_study`, `set_interview_screening` | Edit the brief, language, welcome and consent. The screening tool replaces the screener. |
+| `set_interview_goal`, `remove_interview_goal` | Add a goal or pass its ID to replace it. A supplied question list replaces the whole list. Confirm removals first. |
+| `update_interview_question` | Edit by `questionId`. Pair `timeBudgetMinutes` (0.5 for 30 seconds) with `aiFollowUpInstruction`. |
+| `prepare_test_image_upload`, `attach_test_image` | Upload the image or video, then attach it to the saved question ID. |
+| `add_interview_figma_task`, `update_interview_figma_task` | Supply the first prototype URL, then use imported screen IDs for task questions. |
+
+Open the returned draft in Uxia to preview, publish and [invite people](/interviews/links).
+
+## Read the evidence
+
+Find the study with `list_tests`. Call `get_interview_study` with `testId` for the guide, participants, analysis status and references. Use the returned references in the following calls.
+
+| MCP tools | When to use them |
+|---|---|
+| `get_interview_question` | Pass `questionRef` for answers and available summaries. |
+| `get_interview_insights` | Pass `insightRefs` for generated findings, counts and quotes. |
+| `search_interview_transcripts`, `get_interview_transcript` | Search `terms` in the spoken language. Read by `participant`, optionally narrowed to a question, even before generating insights. |
+
+<CardGroup cols={2}>
+  <Card title="Generate and Verify Interview Insights" icon="arrow-right" href="/interviews/insights">
+    Generate findings from completed interviews and check who raised each issue against quotes and clips.
+  </Card>
+  <Card title="Connect Uxia to Claude, Cursor, and Other AI Tools via MCP" icon="arrow-right" href="/integrations/mcp">
+    Use the Uxia MCP server to create and launch tests, manage audiences, and read results from Claude Code, Cursor, Codex, v0, and other MCP-compatible tools.
+  </Card>
+</CardGroup>

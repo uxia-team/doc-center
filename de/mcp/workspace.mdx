@@ -1,0 +1,38 @@
+---
+title: "Tests verwalten und Dateien per MCP hochladen"
+sidebarTitle: "Verwaltung und Dateien"
+description: "Ordnen Sie Tests nach Projekt und Tag, kopieren Sie Entwürfe und hängen Sie Dateien an gespeicherte Fragen an."
+---
+
+Finden Sie mit `list_tests` den Test und prüfen Sie mit `get_test` ID, Projekt und Tags. Etwa „Kopiere den Kassentest in das Dezemberprojekt, behalte die Tags bei und lass die Kopie als Entwurf stehen.“
+
+| MCP-Tools | Einsatz |
+|---|---|
+| `duplicate_test`, `rename_test`, `move_test_to_project` | Kopien enthalten keine Ergebnisse. Tests im Workspace umbenennen oder verschieben. |
+| `list_projects`, `create_project`, `rename_project` | Vor dem Verschieben Projekt suchen oder erstellen. |
+| `list_tags`, `create_tag`, `set_test_tags` | Alle gewünschten Tags angeben, höchstens drei. Die Liste wird ersetzt. |
+| `set_project_archived`, `delete_project` | Archivieren blendet das Projekt samt Tests bis zur Wiederherstellung aus. Nur leere Projekte lassen sich dauerhaft löschen. |
+
+## Datei anhängen
+
+Lesen Sie die Ziel-IDs mit `get_test_definition` oder `get_interview_guide`. Nutzen Sie bis 2 MB `upload_test_image` oder `upload_test_document` mit Base64-Daten. Bereiten Sie bei größeren Dateien den Upload vor, senden Sie die Datei mit den erhaltenen Headern und verknüpfen Sie sie über den Upload-Schlüssel.
+
+| MCP-Tools | Einsatz |
+|---|---|
+| `prepare_test_image_upload`, `attach_test_image` | PNG, JPEG oder WebP bis 5 MB. MP4, WebM oder MOV bis 50 MB nur für Interviewstimuli. |
+| `prepare_test_document_upload`, `attach_test_document` | PDF, Word, TXT oder Markdown für Umfragen bis 3 MB per MCP. Für größere Dokumente nutzen Sie den [Umfrageeditor](/de/question-types). |
+
+## Datei aus einem Chat anhängen
+
+Hängen Sie die Datei in einem verbundenen Chat mit Dateifunktion an Ihre Nachricht an. Claude verwendet `attach_chat_file` und ChatGPT `attach_chatgpt_file`. Nennen Sie den Entwurf und das genaue Ziel. Beispiel „Verwende dieses Video als Stimulus für die Frage zum Versand in meinem Checkout-Interview. Zeig mir die aktualisierte Frage.“
+
+Prüfen Sie zuerst das Ziel. Ein neuer Stimulus oder ein neues Begrüßungsbild ersetzt den bisherigen Inhalt. Der Test bleibt ein Entwurf.
+
+<CardGroup cols={2}>
+  <Card title="Unmoderierte Tests über MCP" icon="arrow-right" href="/de/mcp/unmoderated">
+    Erstellen Sie einen Entwurf, bestätigen Sie die Kosten und rufen Sie Blockergebnisse über den MCP-Server von Uxia ab.
+  </Card>
+  <Card title="KI-moderierte Interviews über MCP" icon="arrow-right" href="/de/mcp/interviews">
+    Erstellen Sie Leitfäden, ändern Sie Fragen und rufen Sie Interviewbelege über einen verbundenen Assistenten ab.
+  </Card>
+</CardGroup>

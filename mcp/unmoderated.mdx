@@ -1,0 +1,53 @@
+---
+title: "Unmoderated Tests via MCP"
+sidebarTitle: "Block tools"
+description: "Build a draft, approve launch costs and retrieve block results using the Uxia MCP server."
+---
+
+After [connecting your client](/integrations/mcp), try “Draft a checkout test on my staging URL. Stop at order review. Add a survey about shipping costs. Show the audience and cost before launch.”
+
+## Draft and launch
+
+| MCP tools | When to use them |
+|---|---|
+| `create_block_test`, `get_test_definition` | Create a draft or read the saved blocks, IDs and revision before editing. |
+| `add_task`, `update_task`, `set_survey` | Add a website or prototype, edit task instructions and define follow-up questions. |
+| `add_test_block`, `reorder_test_blocks`, `remove_test_block` | Add card sorting or accessibility. Reorder with every block ID exactly once. |
+| `prepare_test_block`, `set_test_construction` | Collect missing task wording and record draft decisions. Save the agreed wording with `update_task`. |
+| `set_block_continuation` | Resume from the nearest earlier website task with the same URL. |
+| `update_test_block`, `update_test_definition` | Preserve unchanged fields when replacing a block. For an A/B test, send only `variantB` to change the second version. |
+| `review_test` | Open the saved draft for review without launching it. |
+| `list_audiences`, `create_audience`, `set_test_audience` | Select or create an audience and set participant counts. |
+| `get_credits`, `preview_test_launch` | Check the balance, blockers and total cost for the saved revision. |
+| `launch_test` | After explicit approval, pass `testId`, `definitionRevision` and the approved `maximumCharge`. Preview again after edits. |
+| `get_test_progress`, `get_test_stop_link` | Monitor the run. The stop tool returns a link to review and stop the run in Uxia. |
+
+## Find results by block
+
+Use `list_tests`, then `list_test_blocks`. Keep the returned `runId` and `blockId` together when inspecting evidence.
+
+| MCP tools | When to use them |
+|---|---|
+| `get_test_summary`, `get_test_report` | Start with usability metrics or read the saved report. |
+| `list_insights`, `get_insight`, `search_quotes` | Follow a finding reference to quotes, impact and suggested fixes. |
+| `list_transcripts`, `get_transcript`, `list_paths` | Inspect AI participant behavior and navigation. |
+| `list_human_sessions`, `get_human_session` | Review individual human sessions. |
+| `list_test_questions`, `get_test_question_responses` | Read answers to a selected question. |
+| `get_card_sorting_results`, `get_ab_test_results` | Inspect groupings or compare variants. |
+| `get_test_setup`, `get_audience`, `get_tester` | Check the task and scenario, audience breakdown and individual profiles. |
+| `get_optimization_score`, `get_satisfaction_score`, `get_strengths` | Inspect the factors behind each score and what worked well. |
+| `get_navigation_summary`, `get_human_navigation_summary` | Compare navigation metrics for AI and human sessions. |
+| `list_dropoff_points`, `list_loop_screens` | Identify exits and screens people returned to. |
+| `list_screen_metrics`, `get_screen_details`, `get_frame_details` | Use `frameIndex` for clicks and heatmaps or `frameNumber` for a capture cited in a finding. |
+| `get_market_research_summary`, `get_question_responses` | For a market research survey, use the summary’s `questionId` to retrieve individual answers. |
+| `list_accessibility_tests` | Find the accessibility test ID before inspecting criteria. |
+| `list_success_criteria`, `get_success_criterion` | Check accessibility findings by criterion. |
+
+<CardGroup cols={2}>
+  <Card title="AI-Moderated Interviews via MCP" icon="arrow-right" href="/mcp/interviews">
+    Draft a guide, revise questions and retrieve interview evidence from a connected assistant.
+  </Card>
+  <Card title="Analyze Results" icon="arrow-right" href="/analyze-results">
+    Follow your test live and read its results block by block: progress, AI and human participants, filters, stopping a test, and refunds.
+  </Card>
+</CardGroup>

@@ -1,13 +1,15 @@
 ---
 title: "Human Participant Results"
-description: "Review sessions from human participants in Analyze: success metrics, recordings, transcripts, notes, and survey answers."
+sidebarTitle: "Human participant results"
+description: "Review sessions from human participants in Results: success metrics, recordings, transcripts, notes, and survey answers."
+icon: "video"
 ---
 
-When people take your test through a [test link](/test-links) or a [human panel](/human-panel), their sessions appear in the [Analyze](/analyze-results) phase. Each session includes a screen recording, the participant's voice, an automatic transcript, and their answers, so you can see real behavior next to what your AI participants did.
+Open **Recordings** for a full session across blocks. Use **Screener** to check answers, who qualified and who was screened out. Filter by link to compare groups and open a task or survey to inspect a specific response.
 
 ## Switch to human results
 
-At the top of Analyze, open the participant type menu and choose **Human participants**. Choose **AI participants** to switch back. The two views are separate: there's no merged view, so switch between them to compare.
+At the top of Results, open the participant type menu and choose **Human participants**. Choose **AI participants** to switch back. The two views are separate: there's no merged view, so switch between them to compare.
 
 In human mode, the filter next to the menu lists your test links with the number of participants from each. Select the links you want and click **Filter**. The selection applies to every block.
 
@@ -43,6 +45,8 @@ Under **Actions**, **Download clip** saves the **Screen view** or **Camera view*
 
 Click a session to open the player. The **Transcripts** tab follows the video; click a line to jump to that moment. Select text to highlight it and click **Add note** to save it. Your notes appear in the **Notes** tab.
 
+To send a colleague to the start of an answer, open it in the player and copy the browser URL. See [deep links and report updates](/unmoderated-report).
+
 For media prototype tasks, a **Frames** tab shows each screen with participants' clicks as a heatmap, plus the misclick rate and average time on that screen.
 
 ## Survey blocks
@@ -53,31 +57,24 @@ Survey results have two tabs, as they do for AI participants. **Responses** grou
 
 Human card sorts use the same results views as AI participants. See [Card sorting results](/card-sorting-results).
 
-## Plan limits
-
-| Plan | Human sessions in results |
-|---|---|
-| Free | Not available |
-| Starter | Not included |
-| Pro | The first 10 sessions per test |
-| Custom | Unlimited |
-
-On Pro, sessions after the first 10 are blurred with **Upgrade to unlock**.
+<Card title="Generate and Update an Unmoderated Test Report" icon="arrow-right" href="/unmoderated-report">
+  Review findings across blocks, add new human responses and follow a quote to the recording.
+</Card>
 
 ## Why combine AI and human participants
 
 <Tip>
-  AI participants give you results in minutes and let you run as many rounds as you need. Human participants add emotional depth, lived context, and the unpredictable behavior only real people bring. Use AI participants to iterate fast and narrow down issues. Then use human sessions to confirm findings, surface edge cases, and build stakeholder confidence.
+  Compare the same task across groups. If AI participants missed a button, check whether human participants noticed it and what they said about it.
 </Tip>
 
 ## Frequently asked questions
 
 <AccordionGroup>
   <Accordion title="Do I need to run AI participants first?">
-    No. You can recruit human participants on any test from the [Recruit](/recruit-participants) phase, with or without AI participants.
+    No. Use [Recruit](/recruit-participants) to invite people directly. Tests with an Android task accept only AI participants. An accessibility check alone needs no participants.
   </Accordion>
   <Accordion title="Can participants use any device?">
-    Participants need a desktop browser that supports screen recording. Screen and microphone capture happen in the browser, with no downloads. The face camera is only required when the test link asks for it.
+    Use a device allowed by the link. For a live website task, use a desktop browser that can share the entire screen. Screen recordings are available only on supported devices.
   </Accordion>
   <Accordion title="How are transcripts generated?">
     Automatically, from the audio of each session. A session shows **Processing** until its recording and transcript are ready.

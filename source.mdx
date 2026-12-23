@@ -1,21 +1,30 @@
 ---
 title: "Live Website and Figma Links"
 sidebarTitle: "Website and Figma Links"
-description: "Add the URL participants navigate in a live website or Figma prototype task, pick a viewport, and let Uxia verify the link."
+description: "Verify a website link and choose a viewport, or import Figma screens and choose where each task starts."
+icon: "globe"
 ---
 
-Live website and Figma prototype tasks start from a link. You add it in the link modal, and Uxia checks that participants can reach it before you save.
+Start with the website URL or a link to the prototype player in Figma.
 
 To test your own images instead, use a [Media prototype task](/media-canvas).
 
-## Add a link
+## Import a Figma prototype
+
+1. In Figma, choose **Present**, then **Share prototype**. Allow **Anyone with the link** to view the prototype and select **Copy link**.
+
+2. In your **Figma prototype task**, click **Add link** and paste the URL into **Prototype link**. Choose **Connect Figma** if prompted, then **Import**.
+
+3. Check the **Start screen** and [choose how the task ends](/stop-condition). Tasks in the same variant share the prototype. If you replace it, check each task again.
+
+## Add a website link
 
 <Steps>
   <Step title="Open the link modal">
-    On a **Live website task** or **Figma prototype task**, click **Add link**.
+    On a **Live website task**, click **Add link**.
   </Step>
   <Step title="Paste the URL">
-    In **URL**, paste a public address, such as `www.example.com` or `https://example.com`. For a Figma prototype task, paste the prototype link, which starts with `https://www.figma.com/proto/`. Participants open the exact URL you enter.
+    In **URL**, paste a public address, such as `www.example.com` or `https://example.com`.
   </Step>
   <Step title="Choose a viewport">
     In **Viewport**, pick the screen size participants use. See [Viewports](#viewports).
@@ -57,8 +66,6 @@ Verification starts as soon as you paste a valid URL, and runs again if you chan
 | *"Successfully verified. This page is navigable by testers."* | Participants can reach the page. | Click **Save**. |
 | *"This live page may not be navigable by testers."* | Uxia detected bot protection on the page. You can't save the link. | Click **Contact us**. See [Bot protection](#bot-protection). |
 | *"The URL is not accessible."* | Uxia couldn't load the page. | Check that the URL is public and spelled correctly, or click **Contact us**. |
-| *"Successfully verified. This Figma prototype is publicly accessible."* | Participants can open the prototype. | Click **Save**. |
-| *"This Figma prototype is not publicly accessible."* | The prototype's sharing settings block participants. | In Figma, let anyone with the link view the prototype, then click **Verify again**. |
 
 <Note>
   If your organization has an integration set up with Uxia for a website, a matching URL can be saved without a preview. Check or add its credentials with **+ Add credentials**. See [Tester credentials](/tester-credentials#choose-a-mode).

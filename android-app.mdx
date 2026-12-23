@@ -1,0 +1,27 @@
+---
+title: "Test an Android App"
+sidebarTitle: "Mobile app task"
+description: "Upload an APK or XAPK and give AI participants a task to complete on an Android phone."
+icon: "smartphone"
+---
+
+A **Mobile app task** lets AI participants install and use your app. A test containing this block accepts only AI participants. To recruit people, put a [Figma prototype](/source) or a [media prototype](/media-canvas) in a separate test.
+
+1. In **Build**, select **Add a block**, then **Task** → **Mobile app task**. Click **Upload app** and choose one `.apk` or `.xapk` up to 500 MB.
+
+2. Verify the app and click **Save**. Write the **Task**, **Scenario** and **Stop condition**. For example, ask participants to save a book and stop when it appears in their reading list.
+
+3. Choose an [AI audience](/ai-participants), review the cost and launch. Open the [task results](/results) and check where participants stopped in their transcripts.
+
+<Note>
+  If installation fails, use a test build compatible with Android 14 that runs outside Google Play. Supply a universal APK or a complete XAPK. A single split APK or an `.aab` bundle won’t work.
+</Note>
+
+<CardGroup cols={2}>
+  <Card title="Task" icon="arrow-right" href="/mission">
+    Write the Task field: the one concrete thing participants try to do in a Task block, with tips, warnings, and a worked example.
+  </Card>
+  <Card title="Stop Condition" icon="arrow-right" href="/stop-condition">
+    Set a visible end point for website, Figma and Android tasks.
+  </Card>
+</CardGroup>

@@ -1,0 +1,27 @@
+---
+title: "Tester une application Android"
+sidebarTitle: "Tâche sur mobile"
+description: "Importez un APK ou XAPK et confiez une tâche aux participants IA sur un téléphone Android."
+icon: "smartphone"
+---
+
+Avec **Mobile app task**, les participants IA installent et utilisent votre application. Tout test contenant ce bloc est réservé aux participants IA. Pour recruter des personnes, créez un autre test avec un [prototype Figma](/fr/source) ou [multimédia](/fr/media-canvas).
+
+1. Dans **Build**, sélectionnez **Add a block** puis **Task** → **Mobile app task**. Cliquez sur **Upload app** et choisissez un fichier `.apk` ou `.xapk` de 500 Mo maximum.
+
+2. Vérifiez l’application et cliquez sur **Save**. Renseignez **Task**, **Scenario** et **Stop condition**. Par exemple, demandez d’enregistrer un livre et de s’arrêter à son apparition dans la liste de lecture.
+
+3. Choisissez une [audience IA](/fr/ai-participants), vérifiez le coût et lancez le test. Dans les [résultats](/fr/results), consultez les transcriptions pour repérer les arrêts.
+
+<Note>
+  Si l’installation échoue, utilisez une version de test compatible Android 14 fonctionnant hors Google Play. Fournissez un APK universel ou un XAPK complet. Un APK fractionné isolé ou un bundle `.aab` ne fonctionne pas.
+</Note>
+
+<CardGroup cols={2}>
+  <Card title="Tâche" icon="arrow-right" href="/fr/mission">
+    Rédigez le champ Task : la seule action concrète que les participants tentent dans un bloc de tâche, avec conseils, alertes et un exemple.
+  </Card>
+  <Card title="Condition d'arrêt" icon="arrow-right" href="/fr/stop-condition">
+    Définissez une fin visible pour les tâches web, Figma et Android.
+  </Card>
+</CardGroup>

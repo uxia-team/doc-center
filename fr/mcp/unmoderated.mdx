@@ -1,0 +1,53 @@
+---
+title: "Tests non modérés avec MCP"
+sidebarTitle: "Outils de blocs"
+description: "Créez un brouillon, approuvez le coût du lancement et consultez les résultats par bloc avec le serveur MCP d’Uxia."
+---
+
+Après avoir [connecté votre client](/fr/integrations/mcp), essayez “Prépare un test d’achat sur mon URL de préproduction. Arrête-toi au récapitulatif. Ajoute une enquête sur les frais de livraison. Montre l’audience et le coût avant lancement.”
+
+## Préparer et lancer
+
+| Outils MCP | Utilisation |
+|---|---|
+| `create_block_test`, `get_test_definition` | Créez un brouillon ou lisez les blocs, ID et la révision avant modification. |
+| `add_task`, `update_task`, `set_survey` | Ajoutez un site ou prototype, modifiez la tâche et définissez les questions suivantes. |
+| `add_test_block`, `reorder_test_blocks`, `remove_test_block` | Ajoutez un tri de cartes ou un contrôle d’accessibilité. Pour réordonner, indiquez chaque ID une fois. |
+| `prepare_test_block`, `set_test_construction` | Recueillez les consignes manquantes et consignez les choix du brouillon. Enregistrez le texte retenu avec `update_task`. |
+| `set_block_continuation` | Reprenez à partir de la dernière tâche web qui utilise la même URL. |
+| `update_test_block`, `update_test_definition` | Conservez les champs inchangés quand vous remplacez un bloc. Pour un test A/B, envoyez uniquement `variantB` pour modifier la deuxième version. |
+| `review_test` | Ouvrez le brouillon enregistré pour le relire sans lancer le test. |
+| `list_audiences`, `create_audience`, `set_test_audience` | Choisissez ou créez une audience et fixez l’effectif. |
+| `get_credits`, `preview_test_launch` | Vérifiez solde, blocages et coût total de la révision enregistrée. |
+| `launch_test` | Après accord explicite, passez `testId`, `definitionRevision` et le `maximumCharge` approuvé. Répétez l’aperçu après modification. |
+| `get_test_progress`, `get_test_stop_link` | Suivez l’exécution. Le second fournit un lien pour vérifier et arrêter le test dans Uxia. |
+
+## Trouver les résultats par bloc
+
+Utilisez `list_tests` puis `list_test_blocks`. Conservez ensemble `runId` et `blockId` pour examiner les preuves.
+
+| Outils MCP | Utilisation |
+|---|---|
+| `get_test_summary`, `get_test_report` | Consultez les métriques d’utilisabilité ou le rapport enregistré. |
+| `list_insights`, `get_insight`, `search_quotes` | Retrouvez citations, impact et corrections proposées à partir d’une référence. |
+| `list_transcripts`, `get_transcript`, `list_paths` | Examinez le comportement et les parcours des participants IA. |
+| `list_human_sessions`, `get_human_session` | Consultez les sessions humaines individuelles. |
+| `list_test_questions`, `get_test_question_responses` | Lisez les réponses à une question. |
+| `get_card_sorting_results`, `get_ab_test_results` | Examinez les regroupements ou comparez les variantes. |
+| `get_test_setup`, `get_audience`, `get_tester` | Consultez la tâche, le scénario, la composition de l’audience et les profils individuels. |
+| `get_optimization_score`, `get_satisfaction_score`, `get_strengths` | Examinez les facteurs de chaque score et ce qui a bien fonctionné. |
+| `get_navigation_summary`, `get_human_navigation_summary` | Comparez les métriques de navigation des sessions IA et humaines. |
+| `list_dropoff_points`, `list_loop_screens` | Identifiez les abandons et les écrans revisités. |
+| `list_screen_metrics`, `get_screen_details`, `get_frame_details` | Utilisez `frameIndex` pour les clics et cartes de chaleur ou `frameNumber` pour une capture citée dans un constat. |
+| `get_market_research_summary`, `get_question_responses` | Pour une étude de marché, utilisez le `questionId` de la synthèse pour lire les réponses individuelles. |
+| `list_accessibility_tests` | Repérez l’identifiant du test d’accessibilité avant d’examiner les critères. |
+| `list_success_criteria`, `get_success_criterion` | Consultez les constats d’accessibilité par critère. |
+
+<CardGroup cols={2}>
+  <Card title="Entretiens modérés par IA avec MCP" icon="arrow-right" href="/fr/mcp/interviews">
+    Préparez un guide, révisez les questions et retrouvez des preuves depuis un assistant connecté.
+  </Card>
+  <Card title="Analyser les résultats" icon="arrow-right" href="/fr/analyze-results">
+    Suivez votre test en direct et lisez ses résultats bloc par bloc : progression, participants IA et humains, filtres, arrêt d'un test et remboursements.
+  </Card>
+</CardGroup>

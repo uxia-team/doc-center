@@ -8,13 +8,14 @@ Um **bloco de tarefa** pede aos participantes que concluam uma tarefa concreta n
 
 ## Escolha um tipo de tarefa
 
-Em **Add a block**, a seção **Task** tem três blocos. A diferença está no que os participantes navegam:
+Em **Add a block**, escolha uma fonte em **Task**.
 
 | Bloco | Use para testar | Fonte | Condição de parada | Credenciais e arquivos |
 |---|---|---|---|---|
 | **Live website task** | Um site em produção, um aplicativo web, uma versão de staging ou um protótipo em código | Uma URL pública | Obrigatória | Disponíveis |
 | **Figma prototype task** | Um protótipo do Figma | Um link de protótipo do Figma (`figma.com/proto/…`) | Obrigatória | Disponíveis |
 | **Media prototype task** | Designs que ainda não foram desenvolvidos | Imagens que você envia e conecta em um canvas | Nenhuma: a tarefa termina no frame final | Não disponíveis |
+| [**Mobile app task**](/pt-br/android-app) | Teste um app Android com participantes de IA | APK / XAPK | Obrigatória | Disponíveis |
 
 Uma tarefa de site em produção funciona com quase tudo que tenha uma URL pública:
 
@@ -31,15 +32,15 @@ Abaixo da fonte, cada bloco tem os campos que definem a sessão:
 
 - **Task**: a única coisa que os participantes tentam fazer. Consulte [Tarefa](/pt-br/mission).
 - **Scenario**: a situação e a motivação por trás dela. Consulte [Cenário](/pt-br/test-scenario).
-- **Stop condition**: o estado final na tela que encerra a execução. Somente em tarefas de site em produção e de protótipo do Figma. Consulte [Condição de parada](/pt-br/stop-condition).
+- [**Stop condition**](/pt-br/stop-condition) define quando parar em um site, no Figma ou em um app Android.
 
-Todos os campos são obrigatórios e aceitam até 500 caracteres. Cada um também tem um botão **Tips**, que sugere novas versões do texto.
+Todos os campos são obrigatórios e aceitam até 1000 caracteres. Cada um também tem um botão **Tips**, que sugere novas versões do texto.
 
 Você também pode adicionar um **objetivo de pesquisa** opcional com **\+ Add research goal**, abaixo da fonte: o que você quer aprender com a tarefa. Os participantes nunca o veem, e os insights que respondem a ele são marcados e aparecem primeiro. Consulte [Objetivo de pesquisa](/pt-br/research-goal).
 
 ## Teste vários fluxos em um só teste
 
-Mantenha um único objetivo por tarefa e adicione um bloco de tarefa para cada fluxo que quiser testar. Um teste comporta até 3 blocos de tarefa nos planos pagos e 1 no plano Free. Os participantes fazem os blocos em ordem.
+Mantenha um único objetivo por tarefa e adicione um bloco de tarefa para cada fluxo que quiser testar. Os participantes fazem os blocos em ordem.
 
 - Quando você adiciona outro bloco do mesmo tipo, a Uxia preenche a fonte dele (a URL, ou os frames e o fluxo) com base no anterior.
 - Quando uma tarefa de site em produção ou de protótipo do Figma usa a mesma URL de uma anterior, você pode ativar **Continue from where participants left the previous task**. Assim, os participantes continuam de onde pararam em vez de começar de novo. A opção vem desativada por padrão.
@@ -51,16 +52,11 @@ Na parte inferior de cada bloco de tarefa, dois botões de ativação adicionam 
 - **Measure usability with SUS**. Consulte [SUS](/pt-br/sus).
 - **Measure user experience with UXIA-Q**. Consulte [Pontuação UXIA-Q](/pt-br/uxia-q-score).
 
-Os dois vêm desativados por padrão. Os benchmarks não estão disponíveis no plano Free, em que os botões mostram o selo **Upgrade**.
+Os dois vêm desativados por padrão.
 
-## Créditos e limites
+## Créditos
 
 Um bloco de tarefa custa **20 créditos por participante de IA**, mais 1 crédito por participante de IA para cada benchmark ativado. Por exemplo, 5 participantes de IA em uma tarefa com SUS e UXIA-Q custam 5 × 22 = 110 créditos. Participantes humanos convidados com links de teste não custam créditos.
-
-| | Plano Free | Planos pagos |
-|---|---|---|
-| Blocos de tarefa por teste | 1 | 3 |
-| Benchmarks (SUS, UXIA-Q) | Não disponíveis | Disponíveis |
 
 Se todos os participantes de IA forem bloqueados em um site em produção, 80% dos créditos serão reembolsados. Consulte [Fluxos que os participantes de IA não conseguem concluir](/pt-br/unsupported-flows).
 
@@ -79,7 +75,7 @@ Se o seu fluxo começa depois de um login ou pede que os participantes enviem al
 
 ## O que você recebe
 
-Na fase **Analyze**, cada bloco de tarefa tem as próprias abas: **Insights**, **Transcripts**, **Analytics**, **Journeys** e, quando há um benchmark ativado, **Benchmarks**.
+Na fase **Results**, cada bloco de tarefa tem as próprias abas: **Insights**, **Transcripts**, **Analytics**, **Journeys** e, quando há um benchmark ativado, **Benchmarks**.
 
 <CardGroup cols={2}>
   <Card title="Insights e UOS" icon="lightbulb" href="/pt-br/results">

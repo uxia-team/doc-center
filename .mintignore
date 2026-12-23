@@ -9,3 +9,6 @@ drafts/
 # Not help-center content: scraped uxia.app source material and agent instructions
 sources/
 AGENTS.md
+
+# Writer context
+.mintlify/

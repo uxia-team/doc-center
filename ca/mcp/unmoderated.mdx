@@ -1,0 +1,53 @@
+---
+title: "Tests no moderats amb MCP"
+sidebarTitle: "Eines de blocs"
+description: "Crea un esborrany, aprova el cost del llançament i consulta resultats per bloc amb el servidor MCP d’Uxia."
+---
+
+Després de [connectar el client](/ca/integrations/mcp), prova “Prepara un test de compra al meu URL de proves. Atura’t en revisar la comanda. Afegeix una enquesta sobre despeses d’enviament. Mostra l’audiència i el cost abans de llançar”.
+
+## Prepara i llança
+
+| Eines MCP | Quan fer-les servir |
+|---|---|
+| `create_block_test`, `get_test_definition` | Crea un esborrany o llegeix els blocs, ID i revisió abans d’editar. |
+| `add_task`, `update_task`, `set_survey` | Afegeix un lloc web o prototip, edita la tasca i defineix preguntes posteriors. |
+| `add_test_block`, `reorder_test_blocks`, `remove_test_block` | Afegeix card sorting o accessibilitat. En reordenar, inclou cada ID de bloc un cop. |
+| `prepare_test_block`, `set_test_construction` | Recull el text que falta a la tasca i registra les decisions de l’esborrany. Desa el text acordat amb `update_task`. |
+| `set_block_continuation` | Continua des de la tasca web anterior més propera amb el mateix URL. |
+| `update_test_block`, `update_test_definition` | Conserva els camps que no canvien en substituir un bloc. En un test A/B, envia només `variantB` per canviar la segona versió. |
+| `review_test` | Obre l’esborrany desat per revisar-lo sense llançar el test. |
+| `list_audiences`, `create_audience`, `set_test_audience` | Tria o crea una audiència i defineix el nombre de participants. |
+| `get_credits`, `preview_test_launch` | Comprova saldo, bloquejos i cost total de la revisió desada. |
+| `launch_test` | Amb aprovació expressa, passa `testId`, `definitionRevision` i el `maximumCharge` aprovat. Repeteix la previsualització si edites. |
+| `get_test_progress`, `get_test_stop_link` | Segueix l’execució. El segon torna un enllaç per revisar i aturar el test a Uxia. |
+
+## Cerca resultats per bloc
+
+Fes servir `list_tests` i després `list_test_blocks`. Mantén junts `runId` i `blockId` quan consultis evidències.
+
+| Eines MCP | Quan fer-les servir |
+|---|---|
+| `get_test_summary`, `get_test_report` | Consulta mètriques d’usabilitat o llegeix l’informe desat. |
+| `list_insights`, `get_insight`, `search_quotes` | Segueix la referència d’una troballa fins a les cites, l’impacte i les millores. |
+| `list_transcripts`, `get_transcript`, `list_paths` | Examina el comportament i les rutes dels participants d’IA. |
+| `list_human_sessions`, `get_human_session` | Revisa sessions humanes individuals. |
+| `list_test_questions`, `get_test_question_responses` | Llegeix respostes a una pregunta. |
+| `get_card_sorting_results`, `get_ab_test_results` | Examina agrupacions o compara variants. |
+| `get_test_setup`, `get_audience`, `get_tester` | Consulta la tasca i l’escenari, la composició de l’audiència i els perfils individuals. |
+| `get_optimization_score`, `get_satisfaction_score`, `get_strengths` | Revisa els factors de cada puntuació i què ha funcionat bé. |
+| `get_navigation_summary`, `get_human_navigation_summary` | Compara les mètriques de navegació de les sessions d’IA i humanes. |
+| `list_dropoff_points`, `list_loop_screens` | Identifica els punts d’abandonament i les pantalles a les quals s’ha tornat. |
+| `list_screen_metrics`, `get_screen_details`, `get_frame_details` | Fes servir `frameIndex` per a clics i mapes de calor o `frameNumber` per a una captura citada en una troballa. |
+| `get_market_research_summary`, `get_question_responses` | En una enquesta de mercat, fes servir el `questionId` del resum per obtenir les respostes individuals. |
+| `list_accessibility_tests` | Cerca l’ID del test d’accessibilitat abans de consultar els criteris. |
+| `list_success_criteria`, `get_success_criterion` | Revisa troballes d’accessibilitat per criteri. |
+
+<CardGroup cols={2}>
+  <Card title="Entrevistes moderades per IA amb MCP" icon="arrow-right" href="/ca/mcp/interviews">
+    Crea una guia, revisa preguntes i recupera evidències de les entrevistes des d’un assistent connectat.
+  </Card>
+  <Card title="Analitza els resultats" icon="arrow-right" href="/ca/analyze-results">
+    Segueix el test en directe i consulta'n els resultats bloc per bloc: progrés, participants d'IA i humans, filtres, aturada del test i reemborsaments.
+  </Card>
+</CardGroup>

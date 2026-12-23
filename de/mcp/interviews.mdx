@@ -1,0 +1,39 @@
+---
+title: "KI-moderierte Interviews über MCP"
+sidebarTitle: "Interviewtools"
+description: "Erstellen Sie Leitfäden, ändern Sie Fragen und rufen Sie Interviewbelege über einen verbundenen Assistenten ab."
+---
+
+Nach dem [Verbinden von Uxia](/de/integrations/mcp) versuchen Sie „Entwirf eine Studie zu unerwarteten Versandkosten. Wähle Personen mit kürzlichen Käufen aus. Stelle eine offene Frage, zeige mein Kassenbild und frage bei Überraschungen 30 Sekunden nach. Gib mir den Entwurfslink.“
+
+## Leitfaden erstellen
+
+| MCP-Tools | Einsatz |
+|---|---|
+| `create_interview_study`, `get_interview_guide` | Mit `title` und `objective` erstellen. Vor Änderungen IDs, Dateien und Fehler im Leitfaden prüfen. |
+| `set_interview_study`, `set_interview_screening` | Beschreibung, Sprache, Begrüßung und Einwilligung ändern. Die Auswahlfragen werden als Ganzes ersetzt. |
+| `set_interview_goal`, `remove_interview_goal` | Ziel hinzufügen oder per ID ersetzen. Eine übergebene Fragenliste ersetzt die ganze Liste. Löschungen vorab bestätigen. |
+| `update_interview_question` | Per `questionId` ändern. `timeBudgetMinutes` (0,5 für 30 Sekunden) mit `aiFollowUpInstruction` kombinieren. |
+| `prepare_test_image_upload`, `attach_test_image` | Bild oder Video hochladen und über die gespeicherte Fragen-ID zuordnen. |
+| `add_interview_figma_task`, `update_interview_figma_task` | Erste Prototyp-URL angeben, dann importierte Bildschirm-IDs für Fragen nutzen. |
+
+Öffnen Sie den Entwurf in Uxia für Vorschau, Veröffentlichung und [Einladungen](/de/interviews/links).
+
+## Belege abrufen
+
+Suchen Sie die Studie mit `list_tests`. Rufen Sie `get_interview_study` mit `testId` für Leitfaden, Teilnehmende, Status und Referenzen auf. Nutzen Sie diese Referenzen in den folgenden Aufrufen.
+
+| MCP-Tools | Einsatz |
+|---|---|
+| `get_interview_question` | Mit `questionRef` Antworten und verfügbare Zusammenfassungen abrufen. |
+| `get_interview_insights` | Mit `insightRefs` erstellte Befunde, Anzahl und Zitate abrufen. |
+| `search_interview_transcripts`, `get_interview_transcript` | Mit `terms` in der gesprochenen Sprache suchen. Nach `participant` und optional Frage lesen, auch vor der Erstellung von Insights. |
+
+<CardGroup cols={2}>
+  <Card title="Interview-Insights erstellen und prüfen" icon="arrow-right" href="/de/interviews/insights">
+    Ermitteln Sie Erkenntnisse aus abgeschlossenen Interviews und prüfen Sie Aussagen anhand von Zitaten und Clips.
+  </Card>
+  <Card title="Uxia über MCP mit Claude, Cursor und anderen KI-Tools verbinden" icon="arrow-right" href="/de/integrations/mcp">
+    Mit dem Uxia-MCP-Server erstellen und starten Sie Tests, verwalten Zielgruppen und lesen Ergebnisse aus Claude Code, Cursor, Codex, v0 und mehr.
+  </Card>
+</CardGroup>

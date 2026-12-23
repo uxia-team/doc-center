@@ -1,0 +1,38 @@
+---
+title: "Gérer les tests et importer des fichiers via MCP"
+sidebarTitle: "Organisation et fichiers"
+description: "Classez les tests par projet et étiquette, copiez un brouillon et joignez des fichiers aux questions enregistrées."
+---
+
+Utilisez `list_tests` pour trouver le test puis `get_test` pour vérifier son ID, son projet et ses étiquettes. Par exemple “Copie le test de paiement dans le projet de décembre, conserve les étiquettes et laisse la copie en brouillon.”
+
+| Outils MCP | Utilisation |
+|---|---|
+| `duplicate_test`, `rename_test`, `move_test_to_project` | La copie exclut les résultats. Renommez ou déplacez les tests dans l’espace de travail. |
+| `list_projects`, `create_project`, `rename_project` | Trouvez ou créez un projet avant de déplacer des tests. |
+| `list_tags`, `create_tag`, `set_test_tags` | Envoyez toutes les étiquettes à conserver, trois au maximum. La liste est remplacée. |
+| `set_project_archived`, `delete_project` | L’archivage masque le projet et ses tests jusqu’à restauration. Seuls les projets vides peuvent être supprimés définitivement. |
+
+## Joindre un fichier
+
+Récupérez les ID avec `get_test_definition` ou `get_interview_guide`. Jusqu’à 2 Mo, utilisez `upload_test_image` ou `upload_test_document` avec les données en base64. Pour les fichiers plus grands, préparez l’import, envoyez le fichier avec les en-têtes reçus et joignez-le avec la clé d’import.
+
+| Outils MCP | Utilisation |
+|---|---|
+| `prepare_test_image_upload`, `attach_test_image` | PNG, JPEG ou WebP jusqu’à 5 Mo. MP4, WebM ou MOV jusqu’à 50 Mo uniquement pour les stimuli d’entretien. |
+| `prepare_test_document_upload`, `attach_test_document` | PDF, Word, TXT ou Markdown pour les enquêtes, jusqu’à 3 Mo via MCP. Pour les documents plus volumineux, utilisez l’[éditeur](/fr/question-types). |
+
+## Joindre un fichier depuis le chat
+
+Dans un chat connecté qui accepte les pièces jointes, ajoutez le fichier à votre message. Claude utilise `attach_chat_file` et ChatGPT utilise `attach_chatgpt_file`. Indiquez le brouillon et la destination précise. Par exemple, « Utilise cette vidéo comme stimulus pour la question sur la livraison dans mon entretien sur le paiement. Montre-moi la question mise à jour. »
+
+Vérifiez d’abord la destination. Un nouveau stimulus ou une nouvelle image d’accueil remplace le contenu précédent. Le test reste à l’état de brouillon.
+
+<CardGroup cols={2}>
+  <Card title="Tests non modérés avec MCP" icon="arrow-right" href="/fr/mcp/unmoderated">
+    Créez un brouillon, approuvez le coût du lancement et consultez les résultats par bloc avec le serveur MCP d’Uxia.
+  </Card>
+  <Card title="Entretiens modérés par IA avec MCP" icon="arrow-right" href="/fr/mcp/interviews">
+    Préparez un guide, révisez les questions et retrouvez des preuves depuis un assistant connecté.
+  </Card>
+</CardGroup>
